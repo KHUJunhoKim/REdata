@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MarketBeat · CoreData</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{
+    --navy:#2a2185; --ink:#1a1a1a; --sub:#666; --line:#e5e5e5;
+    --deal:#22c55e; --dev:#f97316;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:#fff}
+  .wrap{max-width:1300px;margin:0 auto;padding:60px 24px;display:grid;grid-template-columns:520px 1fr;gap:32px}
+  @media(max-width:960px){.wrap{grid-template-columns:1fr}}
+
+  /* 섹션 제목 */
+  .head{display:flex;align-items:baseline;gap:8px;margin-bottom:14px}
+  .head h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-.5px}
+  .head h2 b{color:var(--navy)}
+  .head span{font-size:13px;color:var(--sub)}
+  .live{margin-left:auto;font-size:13px;color:var(--deal);display:flex;align-items:center;gap:6px}
+  .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--deal)}
+
+  /* MarketBeat 리스트 */
+  .list{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0;padding:0;list-style:none}
+  .item{border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer}
+  .item:last-child{border-bottom:0}
+  .row{display:flex;align-items:center;gap:10px}
+  .tag{flex:none;background:var(--navy);color:#fff;font-size:13px;font-weight:600;width:50px;text-align:center;padding:4px 0;border-radius:3px}
+  .title{flex:1;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .date{flex:none;font-size:12px;color:var(--sub)}
+  .sum{display:none;margin:10px 0 2px;font-size:13px;line-height:1.6;color:var(--sub)}
+  .item.open .sum{display:block}
+  .item.open .title{white-space:normal}
+  .tag.dev{background:#c2410c}
+  .sum a,.links a{color:var(--navy);font-weight:600;text-decoration:none}
+  .links{margin-top:8px;border-top:1px solid var(--line);padding-top:6px;display:grid;gap:4px}
+  .links a{font-size:11px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dots{display:flex;justify-content:center;gap:6px;margin-top:10px}
+  .dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#ddd;cursor:pointer}
+  .dots button.on{background:var(--navy)}
+
+  /* CoreData 지도 */
+  .mapbox{position:relative;height:358px;border-radius:16px;overflow:hidden;background:#d4dadc}
+  #map{position:absolute;inset:0}
+  .chips{position:absolute;top:14px;left:16px;z-index:500;display:flex;gap:8px}
+  .chip{border:1px solid #ddd;background:#fff;border-radius:20px;padding:7px 14px;font:500 14px Pretendard,sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px;color:#333}
+  .chip i{width:8px;height:8px;border-radius:50%}
+  .chip.on{border-color:var(--navy);background:#eef0fb;color:var(--navy)}
+  .card{position:absolute;left:16px;bottom:16px;z-index:500;width:260px;background:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+  .card[hidden]{display:none}
+  .card .top{display:flex;justify-content:space-between;align-items:center}
+  .badge{font-size:12px;font-weight:600;padding:4px 8px;border-radius:4px}
+  .badge.deal{background:#e8f8ee;color:#16a34a}.badge.dev{background:#fff1e6;color:#ea580c}
+  .new{font-size:11px;font-weight:700;color:var(--deal)}
+  .card h3{margin:12px 0 6px;font-size:15px}
+  .card p{margin:2px 0;font-size:11px;color:var(--sub)}
+  .card .x{position:absolute;top:-8px;right:-8px;width:22px;height:22px;border-radius:50%;border:0;background:#333;color:#fff;font-size:12px;cursor:pointer}
+  .sample{margin-top:8px;font-size:12px;color:#999}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ========== MarketBeat ========== -->
+  <section>
+    <div class="head"><h2>Market<b>Beat</b></h2><span>오늘의 시장 체크리스트</span></div>
+    <ul class="list" id="news"></ul>
+    <div class="dots" id="dots"></div>
+    <div class="sample" id="note">※ 수집 데이터를 찾지 못해 예시 데이터를 보여주고 있습니다.</div>
+  </section>
+
+  <!-- ========== CoreData ========== -->
+  <section>
+    <div class="head"><h2>Core<b>Data</b></h2><span>지도로 읽는 실시간 거래·개발</span><div class="live" id="updated">실시간</div></div>
+    <div class="mapbox">
+      <div id="map"></div>
+      <div class="chips" id="chips">
+        <button class="chip on" data-f="all">전체</button>
+        <button class="chip" data-f="deal"><i style="background:var(--deal)"></i>매매거래</button>
+        <button class="chip" data-f="dev"><i style="background:var(--dev)"></i>개발</button>
+      </div>
+      <div class="card" id="card" hidden></div>
+    </div>
+  </section>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+{
+/* =========================================================
+   1) 데이터 — data/ 폴더의 JSON을 읽음 (collect.py가 매일 갱신)
+   JSON을 못 읽으면(파일을 더블클릭해서 연 경우 등) 아래 예시 데이터를 보여줌
+   ========================================================= */
+const SAMPLE_DEALS = [
+  {id:"s1", name:"메종 글래드 제주", type:"deal", status:"딜클로징", lat:33.4890, lng:126.4890, date:"2026-12-04", precise:true},
+  {id:"s2", name:"여의도 A오피스", type:"deal", status:"매각 추진", lat:37.5250, lng:126.9250, date:"2026-12-07", precise:true},
+  {id:"s3", name:"성수동 오피스 부지", type:"dev", status:"인허가", lat:37.5440, lng:127.0560, date:"2026-12-07", precise:true},
+  {id:"s4", name:"이천 C물류센터", type:"deal", status:"우선협상자 선정", lat:37.2720, lng:127.4350, date:"2026-12-02", precise:true},
+  {id:"s5", name:"강릉 E리조트", type:"dev", status:"착공", lat:37.7700, lng:128.9100, date:"2026-11-30", precise:true},
+];
+const SAMPLE_NEWS = [
+  {tag:"매매", title:"예시) 이천 C물류센터 매각, 우선협상대상자 선정", date:"2026-12-07", dealId:"s4", sum:"예시 요약입니다.", url:""},
+  {tag:"개발", title:"예시) 성수동 오피스 부지 건축 조건부 인가", date:"2026-12-07", dealId:"s3", sum:"", url:""},
+  {tag:"매매", title:"예시) 여의도 A오피스 매각 본격화", date:"2026-12-07", dealId:"s2", sum:"", url:""},
+  {tag:"매매", title:"예시) 메종 글래드 제주 딜클로징 완료", date:"2026-12-04", dealId:"s1", sum:"", url:""},
+  {tag:"개발", title:"예시) 강릉 E리조트 착공", date:"2026-11-30", dealId:"s5", sum:"", url:""},
+];
+
+const PER_PAGE = 6;      // MarketBeat 한 페이지 기사 수
+const NEW_DAYS = 7;      // 며칠 이내 업데이트면 NEW 표시
+
+/* =========================================================
+   2) 공통 함수
+   ========================================================= */
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mmdd = d => d.slice(5).replace("-", ".");                 // 2026-12-04 → 12.04
+const dot  = d => d.replace(/-/g, ".");                          // 2026-12-04 → 2026.12.04
+const isNew = d => {
+  const t = new Date(); t.setHours(0,0,0,0);
+  const [y,m,dd] = d.split("-").map(Number);
+  return (t - new Date(y, m-1, dd)) / 864e5 <= NEW_DAYS;
+};
+const LABEL = {deal:"매매거래", dev:"개발"};
+const COLOR = {deal:"#22c55e", dev:"#f97316"};
+
+/* =========================================================
+   3) 지도 (Leaflet + CARTO Positron 무료 배경지도)
+   ========================================================= */
+const map = L.map("map", {zoomControl:false, attributionControl:true}).setView([36.4, 128.0], 6);
+
+// CARTO 무료 키(carto.com/basemaps/apikey)를 받으면 아래 따옴표 안에 붙여넣으세요.
+// 비워두면 키가 필요 없는 Esri 회색 지도를 대신 씁니다.
+const CARTO_KEY = "";
+
+if (CARTO_KEY) {
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=" + CARTO_KEY, {
+    attribution:'&copy; <a href="https://carto.com/">CARTO</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    subdomains:"abcd", maxZoom:19
+  }).addTo(map);
+} else {
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    attribution:'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors', maxZoom:16
+  }).addTo(map);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom:16
+  }).addTo(map);
+}
+L.control.zoom({position:"bottomright"}).addTo(map);
+
+const markers = {};
+let selected = null, filter = "all";
+function drawDeals(DEALS){
+  DEALS.forEach(d => {
+    const m = L.circleMarker([d.lat, d.lng], {
+      radius:7, color:"#fff", weight:2, fillColor:COLOR[d.type], fillOpacity: d.precise === false ? .45 : 1
+    }).addTo(map);
+    m.bindTooltip(esc(d.name), {direction:"top", offset:[0,-6]});
+    m.on("click", () => select(d.id));
+    markers[d.id] = {m, d};
+  });
+}
+
+const card = document.getElementById("card");
+const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "";
+function select(id, fly){
+  const o = markers[id]; if(!o) return;
+  if (selected && markers[selected]) markers[selected].m.setStyle({radius:7});
+  selected = id;
+  o.m.setStyle({radius:11}).bringToFront();
+  if (fly) map.flyTo([o.d.lat, o.d.lng], 12, {duration:.8});
+  const d = o.d;
+  const links = (d.links || []).slice(0, 3).filter(l => safeUrl(l.url))
+    .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join("");
+  card.innerHTML = `
+    <button class="x" aria-label="닫기">✕</button>
+    <div class="top"><span class="badge ${d.type}">${LABEL[d.type]}</span>${isNew(d.date) ? '<span class="new">NEW</span>' : ""}</div>
+    <h3>${esc(d.name)}</h3>
+    <p>${esc(d.status)}${d.precise === false ? " · 위치 대략" : ""}</p>
+    <p>업데이트 ${dot(d.date)}</p>
+    ${links ? `<div class="links">${links}</div>` : ""}`;
+  card.hidden = false;
+  card.querySelector(".x").onclick = () => { card.hidden = true; o.m.setStyle({radius:7}); selected = null; };
+}
+
+/* 필터 칩 */
+document.getElementById("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+  const f = filter = b.dataset.f;
+  Object.values(markers).forEach(({m, d}) => {
+    (f === "all" || d.type === f) ? m.addTo(map) : m.remove();
+  });
+  if (selected && f !== "all" && markers[selected].d.type !== f) card.hidden = true;
+});
+
+/* =========================================================
+   4) MarketBeat 리스트 + 페이지 점
+   ========================================================= */
+const list = document.getElementById("news"), dots = document.getElementById("dots");
+let NEWS = [], pages = 1;
+function renderNews(p){
+  list.innerHTML = NEWS.slice(p*PER_PAGE, p*PER_PAGE + PER_PAGE).map(n => {
+    const u = safeUrl(n.url);
+    return `
+    <li class="item" data-deal="${esc(n.dealId ?? "")}">
+      <div class="row"><span class="tag ${n.tag === "개발" ? "dev" : ""}">${esc(n.tag)}</span><span class="title">${esc(n.title)}</span><span class="date">${mmdd(n.date)}</span></div>
+      <div class="sum">${esc(n.sum || "")}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">원문 보기 →</a>` : ""}</div>
+    </li>`; }).join("");
+  dots.innerHTML = Array.from({length:pages}, (_, i) => `<button class="${i===p?"on":""}" data-p="${i}" aria-label="${i+1}페이지"></button>`).join("");
+}
+list.addEventListener("click", e => {
+  if (e.target.closest("a")) return;
+  const li = e.target.closest(".item"); if(!li) return;
+  li.classList.toggle("open");
+  if (li.dataset.deal) select(li.dataset.deal, true);   // 기사 클릭 → 지도에서 해당 딜로 이동
+});
+dots.addEventListener("click", e => { const b = e.target.closest("button"); if (b) renderNews(+b.dataset.p); });
+
+/* =========================================================
+   5) 데이터 불러오기
+   ========================================================= */
+const getJSON = f => fetch(`data/${f}?t=${Date.now()}`).then(r => { if(!r.ok) throw 0; return r.json(); });
+Promise.all([getJSON("deals.json"), getJSON("news.json"), getJSON("meta.json").catch(() => null)])
+  .then(([deals, news, meta]) => {
+    if (!deals.length && !news.length) throw 0;
+    start(deals, news);
+    if (meta) document.getElementById("updated").textContent = `업데이트 ${meta.updated.slice(5).replace("-", ".")}`;
+    document.getElementById("note").textContent = "※ 뉴스 자동 수집 결과입니다. 분류·위치는 틀릴 수 있으니 원문을 확인하세요.";
+  })
+  .catch(() => start(SAMPLE_DEALS, SAMPLE_NEWS));
+
+function start(deals, news){
+  drawDeals(deals);
+  NEWS = news; pages = Math.max(1, Math.ceil(NEWS.length / PER_PAGE));
+  renderNews(0);
+  if (deals[0]) select(deals[0].id);
+}
+}
+</script>
+</body>
+</html>
