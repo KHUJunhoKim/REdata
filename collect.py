@@ -31,10 +31,10 @@ import rules as R
 # 설정
 # ============================================================
 # 무료: 구글 Gemini API 무료 등급 (GEMINI_API_KEY). 한도에 걸리면 두 번째 모델로 재시도
-GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+GEMINI_MODELS = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"]
 # 유료(선택): Claude API 키(ANTHROPIC_API_KEY)가 있으면 이걸 우선 사용
 CLAUDE_MODEL = "claude-haiku-5-5"
-BATCH = 20                         # 한 번에 판단할 기사 수
+BATCH = 10                         # 한 번에 판단할 기사 수
 MAX_NEW_PER_DAY = 200              # 하루 최대 새로 판단할 기사 수 (비용 상한)
 KEEP_DAYS = 120
 NEWS_MAX = 80
@@ -99,18 +99,25 @@ def post_json(url, body, headers, tries=4):
     raise RuntimeError("API 재시도 초과")
 
 
+WORKING = {}
+
+
 def gemini(user, max_tokens):
     key, last = os.getenv("GEMINI_API_KEY"), None
     body = {"system_instruction": {"parts": [{"text": SYSTEM}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
-            "generationConfig": {"temperature": 0.1, "maxOutputTokens": max_tokens,
+            "generationConfig": {"temperature": 0.1, "maxOutputTokens": 16000,
                                  "responseMimeType": "application/json"}}
-    for model in GEMINI_MODELS:
+    for model in sorted(GEMINI_MODELS, key=lambda m: m != WORKING.get("gemini")):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             resp = post_json(url, body, {"x-goog-api-key": key}, tries=3)
-            parts = resp["candidates"][0]["content"]["parts"]
-            return "".join(p.get("text", "") for p in parts)
+            cand = (resp.get("candidates") or [{}])[0]
+            parts = cand.get("content", {}).get("parts")
+            if not parts:
+                raise RuntimeError(f"빈 응답 (finishReason={cand.get('finishReason')}, {str(resp)[:200]})")
+            WORKING["gemini"] = model
+            return "".join(p.get("text", "") for p in parts if not p.get("thought"))
         except Exception as e:
             last = e
             print(f"  ! {model} 실패 → 다음 모델 시도: {e}")
@@ -149,6 +156,8 @@ def judge(items, cache):
             out = parse_json_array(llm(f"다음 기사 {len(chunk)}건을 판단하라.\n\n{lines}"))
         except Exception as e:
             print(f"  ! AI 판단 실패({s}~): {e}")
+            if s == 0:
+                print("  ! 첫 묶음부터 실패 → 키나 모델 문제일 가능성이 큽니다. 위 오류 메시지를 확인하세요.")
             continue
         for o in out:
             try:
@@ -265,11 +274,18 @@ def main():
     use_ai = bool(os.getenv("GEMINI_API_KEY") or os.getenv("ANTHROPIC_API_KEY"))
     if use_ai:
         judge(pool, jcache)
+    fallback = 0
     for a in pool:
-        a["j"] = jcache.get(akey(a)) if use_ai else rule_judge(a)
+        a["j"] = jcache.get(akey(a)) if use_ai else None
+        if a["j"] is None:                          # AI 판단 실패·한도 초과분은 규칙으로 대신
+            a["j"] = rule_judge(a)
+            fallback += use_ai
+    if fallback:
+        print(f"  ! AI가 판단하지 못한 {fallback}건은 규칙 기반으로 대신 판단")
     good = [a for a in pool if a.get("j") and a["j"].get("notable") and a["j"].get("type") in ("deal", "dev")
             and not (a["j"].get("asset") and R.norm(a["j"]["asset"]) in excl)]
-    print(f"{'AI' if use_ai else '규칙'} 판단: 주목할 기사 {len(good)}건 / 후보 {len(pool)}건")
+    ai_ok = use_ai and fallback < len(pool)
+    print(f"{'AI' if ai_ok else '규칙'} 판단: 주목할 기사 {len(good)}건 / 후보 {len(pool)}건")
 
     # 3) 묶기 (최신 기사부터)
     groups = []
@@ -326,7 +342,7 @@ def main():
     R.save("deals.json", deals)
     R.save("news.json", news)
     R.save("meta.json", {"updated": today.strftime("%Y-%m-%d %H:%M"), "deals": len(deals), "news": len(news),
-                         "mode": "ai" if use_ai else "rules"})
+                         "mode": "ai" if ai_ok else "rules", "ai_failed": fallback})
     print(f"→ 지도 딜 {len(deals)}건, 피드 {len(news)}건 저장")
 
 
