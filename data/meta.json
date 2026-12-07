@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-07 14:19",
- "deals": 0,
- "news": 0,
- "mode": "ai"
+ "updated": "2026-12-07 14:27",
+ "deals": 5,
+ "news": 8,
+ "mode": "rules",
+ "ai_failed": 132
 }
