@@ -6,52 +6,24 @@
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XUTVTanBkU3c5azVOYXZIV2JERS1HSEYtVkM2dEZpamlOcTZrUTBXeFZndDE2NWtQbFhTZFc1SmFSRDdjcFdzOEZPdVdpdXR3OGVNTlh6WlNqdw?oc=5",
   "date": "2026-12-07",
   "dealId": "edfc735ac5",
-  "n": 1
+  "n": 1,
+  "amt": 0,
+  "asset": "오피스",
+  "who": "DL",
+  "press": ""
  },
  {
   "tag": "매매",
-  "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
+  "title": "코람코, 덕평물류센터 2600억원에 인수…4분기 1.15조 투자",
   "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfZkRVVmttZVpsb2NQUFlyMzEzQXppSG1Va1dZUXJFVWVZdXZzQm8tZTQyZ2lnekVMVmhkdmZXdDFPbHNwYjZFcjIzeENTSDRsaU0yNWZtdGw0dUY2Y2ZVWmhMc2NuTm5hVUdybW5KM2RWM3lQZktCaVV2R28?oc=5",
   "date": "2026-12-07",
   "dealId": "434a3f712f",
-  "n": 10
- },
- {
-  "tag": "개발",
-  "title": "흥천농협 로컬푸드 복합문화센터 준공, 지역농산물 유통의 새 거점",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PQ1UwYUNjelVXVnJMZU5HZW0wcTVHTUJlUGZ5NDRLc2tXWmFPNWotZjl0aHNxNWR4bVVfaDgzWVdzTkVSS0dYSEg2WF9PZWJ0b053VEc5UWZ2bFBCYnVyVDJwdVFsb2NYQVh4NmRB?oc=5",
-  "date": "2026-12-07",
-  "dealId": "8701dc563d",
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "소프트뱅크, 美 AI데이터센터 기업 매각...앨리스 황과 연관 우려",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KblMyVFRNZ0xYX0RBclp2OXczbzJ5dklpZzljM3dHM3dHWnVUbXhXOE1LbnZ3ODdmSUpRYkNhZUlwVmJSVzlWRkZ3ZUdBTzhZdm5rT1lzOUY3V0Rv?oc=5",
-  "date": "2026-12-07",
-  "dealId": "83eb2c8de7",
-  "n": 8
- },
- {
-  "tag": "개발",
-  "title": "美 데이터센터 착공 막는 전력·용수 갈등, 물 위에서 해법 찾는 조선 3사",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWRDNaclJEcDhEU0hjQWRhV25PbU92cFlqd04teGZKTlhFcFExeVFlQkJSLU02Yl9IZERnaC1GbkpiOS12dGFlelR4N1EyODhvX1RpeVE0aHFLeWM?oc=5",
-  "date": "2026-12-07",
-  "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "서장훈, IMF 때 28억에 낙찰받은 빌딩 450억에 내놨다…26년 만에 매각",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KS0tINjNMcTE5Zk9LNVExMG01N01FclBaTkRNWE9QT191R3BZdFZQcm0zWlQtYnNnY1RHZmpMbWNQVFl2bTlyUjIzYzg4QVFPb0k3Ym95d21GNFN2aEtrWjBR?oc=5",
-  "date": "2026-12-07",
-  "dealId": null,
-  "n": 2
+  "n": 10,
+  "amt": 2622,
+  "asset": "물류",
+  "who": "코람코",
+  "press": ""
  },
  {
   "tag": "매매",
@@ -60,25 +32,24 @@
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
   "date": "2026-12-07",
   "dealId": "26c9669cca",
-  "n": 1
+  "n": 1,
+  "amt": 2500,
+  "asset": "오피스",
+  "who": "넥슨 오너 2세",
+  "press": ""
  },
  {
-  "tag": "개발",
-  "title": "“데이터센터·폐기물처리시설 깜깜이 인허가 이제 안 돼” 서지영 의원, 갈등유발 예상시설 사전고지 조례안 본회의 통과",
+  "tag": "매매",
+  "title": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
   "sum": "",
-  "url": "https://news.google.com/articles/CBMiYEFVX3lxTE1iV3gtQk1wVURyMWxtUGF0cXZoSW9Uc2pKdXlzTExaenNTcEI4Z0RDdm1SYjN6emp5WDhuTXBQSUhVZEEzcThqRlE3aEZveGVieE94QjdmMUVObU1vZHA1SQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1aDI4UURZb1Y3cFJXOEVJX2NUalBjWlhwSVlCRi1ZeXpxUlhRWDdhZ2h4UUl5bzU5NFU0OXJ4dXFob0xzS1JDNGF1Q0pNUERiSk1ZTVkzRkFtTGZsdWNOS9IBeEFVX3lxTE0yc2pPZDlVZWN4bVdJRTVrcWgwRXdYMVhKRl9WTk5ldUdxdS1ta3lPMDd2a1k2RG53UjVmVlUxTTBZTFpKdXRUQWZZYzAtX2ZhQVhtSDVCUHNVRFVkdUs4YWdxdGo1bzdwRG9pMkkxOFdJME1Mbno2LQ?oc=5",
   "date": "2026-12-07",
   "dealId": null,
-  "n": 1
- },
- {
-  "tag": "개발",
-  "title": "트럼프, 美 에너지 인허가 개혁법 서명…“AI 데이터센터 전력 비용, 사업자가 부담하라”",
-  "sum": "",
-  "url": "https://news.google.com/articles/CBMia0FVX3lxTE5GREdVbElXWHd4SkNYbXZ2NTBpUEl0cTl4U3gxazRjMzlzYUs2d1lvVS10cXV6V1ppajhMZ3hEYnh2QmhzOUpaTHE3STB1Y2xwQmVHZWlTMlZUTUdrczlwb3VZY3RTNnBuc0dV?oc=5",
-  "date": "2026-12-07",
-  "dealId": "2108257801",
-  "n": 3
+  "n": 1,
+  "amt": 450,
+  "asset": "오피스",
+  "who": "",
+  "press": ""
  },
  {
   "tag": "매매",
@@ -87,16 +58,11 @@
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXFBVV9YWjhJZzF6VDQ2NEFfU3VUSGJldW4xbmwzNnlIVHB6cUdCUmxFYWhPTXl6ckJTTkt3OElsNm9NWnR4cm9nWHZpM0s4c2s5TG5KNl9fdFpxMmxmcnlUVnBoZzJ2SkJLamplZ2ZMUlFIbFhGSVFPVkI2QldOTF9qSm5DT0ZlS195ZnBYekdPY1ZNSTR6UExzSVIta0dJUW1HcHM4Y04zYnkwQmpBUWR3WGFRTThWZkE?oc=5",
   "date": "2026-12-06",
   "dealId": "6e8ccc2f27",
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rLUZCSzRHSnZFajRGY1BNYmFBVHdSNzF3V2ZibEZTWkVxLUJ4Zk00MGVPSWd6bDNTc3pnMldCdmhUUWt0TDdYQkpWWnVHbE9WelE?oc=5",
-  "date": "2026-12-06",
-  "dealId": null,
-  "n": 2
+  "n": 1,
+  "amt": 2200,
+  "asset": "오피스",
+  "who": "파라다이스·코람코",
+  "press": ""
  },
  {
   "tag": "개발",
@@ -105,43 +71,11 @@
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51STdjMzNNSUh3UEl1YUphOFp4SWd0TERWbHdnRjlpa25sTV9vemN5X3NIMURqM1J6YVZhSldVcjJia0RVR2dLVlJqYTF6b1VIWWowaDdmRTZXTHpWdGh1RmJtUWd0eTVVOEZXaQ?oc=5",
   "date": "2026-12-05",
   "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "사이판 렌트카 머스탱 드라이브 크라운호텔 인수 반납 후기",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TcHVxYnRWQlN5UjBlbjMwMVJ4cTRmY3dLWFZPRlRvUmRDeFh6LVZ1VkRzV1RMdmR5UFFhZGx6blAzcmNJWW1RTTU1UmpMbzR4S0Y40gFYQVVfeXFMUEdnM0owbXl3VVJPX2EydVVrVkM0SEk4VHNTODZ3Q3RrVTNQXzBMV3I5SUhnNnA2cWhudlpYamN1SEZoN2FBWW4xWUNHMkZ2cXQ4YmxfekV2eQ?oc=5",
-  "date": "2026-12-05",
-  "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "JP모건, Barclays와 파리 사옥 2억5,000만 유로 매각 협상 - 보도",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sazZvei1lRVl6VThzOHZTSzVEY0xESTN5UEpaVFlqRjcyVV96S1Y4dkF5eWNqbTg5LWVxYzNFOGZwWVdyd2RVYnlabXd5eDV5cGNGR1pFUDFuZGxnS1I3Smw4UmtfQjJHWXFFTXA3d1c?oc=5",
-  "date": "2026-12-05",
-  "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "빌딩 거래액 83.9% 늘었지만 거래건수는 감소…상업용 부동산 매각시장 회복인가",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXb1Z1Y0RTSjJMblFKenRSRy1zNFpKYjJEeF9tZUliQnpzLU1MZ1NWNHVjaXh3cWxvWFg1MHhreHlFMUxzalV0d1JOMVdxYXZpd2hfNVM0Nmd4NUVNRzhQUVloSGVINi1SSEZGVXZtWmc?oc=5",
-  "date": "2026-12-04",
-  "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "타이드스퀘어 30억 매각 후폭풍… 고려아연 투자 책임 공방",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNaktuRUdHYWtaLXZES2VIWGxrZjFNeTZDYldzeEh0N0tSQV9BamF0YnVKVDJyczBOSGZmb2drU0lfNC1Da2tITHJWNm5nOTY0LWczVGlDc01Gc3ZUU1ZjZXR2MDJGM1VvOUtz?oc=5",
-  "date": "2026-12-04",
-  "dealId": "c558a3bc8a",
-  "n": 1
+  "n": 1,
+  "amt": 190,
+  "asset": "오피스",
+  "who": "",
+  "press": ""
  },
  {
   "tag": "매매",
@@ -150,24 +84,10 @@
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
   "date": "2026-12-04",
   "dealId": "8e3db348b5",
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "빌딩 팔기 전 무엇부터 확인할까…블록맵·블록AI로 매각 준비한다",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6dmRaU1BSb0RURGJTQWJCMFU2NTNWVkZvbDlyNlJfSU9ua1ZqNW1KWkJxMEEwTXBSZHgzWWVRa242bTM1TlNrZnhSUTRHN29uczZQc05ZWHlodzZLRXpibTJQbjlrZk1oN053Rmtmd3hCUdIBckFVX3lxTFB6dmRaU1BSb0RURGJTQWJCMFU2NTNWVkZvbDlyNlJfSU9ua1ZqNW1KWkJxMEEwTXBSZHgzWWVRa242bTM1TlNrZnhSUTRHN29uczZQc05ZWHlodzZLRXpibTJQbjlrZk1oN053Rmtmd3hCUQ?oc=5",
-  "date": "2026-12-04",
-  "dealId": null,
-  "n": 1
- },
- {
-  "tag": "매매",
-  "title": "‘이민정 ♥’ 이병헌, 240억 빌딩 시세 하락…4년 만에 ‘매입가’ 밑돌았다 [MHN:픽]",
-  "sum": "",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YQnFKekxpQ1ZKOVhlYm94UlhCNmk5YnNVakZORkd5c1pva1VxWDBtd3l0cndjNHNHc0hHajF0MnhLdWhuN09aOG9LQTJZUGgwbWh4MGduTVU1NUZGQXRuX1loaw?oc=5",
-  "date": "2026-12-04",
-  "dealId": null,
-  "n": 1
+  "n": 1,
+  "amt": 2550,
+  "asset": "오피스",
+  "who": "",
+  "press": ""
  }
 ]

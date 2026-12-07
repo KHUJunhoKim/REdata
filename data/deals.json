@@ -1,77 +1,5 @@
 [
  {
-  "id": "2108257801",
-  "name": "AI 데이터센터",
-  "type": "dev",
-  "status": "인허가",
-  "lat": 35.233437,
-  "lng": 126.845136,
-  "addr": "전남광주통합특별시 북구 오룡동 1083",
-  "precise": true,
-  "date": "2026-12-07",
-  "first": "2026-12-05",
-  "links": [
-   {
-    "title": "트럼프, 美 에너지 인허가 개혁법 서명…“AI 데이터센터 전력 비용, 사업자가 부담하라”",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE5GREdVbElXWHd4SkNYbXZ2NTBpUEl0cTl4U3gxazRjMzlzYUs2d1lvVS10cXV6V1ppajhMZ3hEYnh2QmhzOUpaTHE3STB1Y2xwQmVHZWlTMlZUTUdrczlwb3VZY3RTNnBuc0dV?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "삼성SDS 구미 AI 데이터센터 착공…20",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZY0Qxa1YtaEFvd29DV3lUT2xZTFVQQ1JwXzI3VVJ1OXNYQzlYcS1lUGFjc3NSVGdXY2xvSzFrejNDVS1OcWhoeEZyd2RjMXdLT1ZnTE1tSXpJZWJrekdPQ3hzUlBlN0Nw?oc=5",
-    "date": "2026-12-06"
-   },
-   {
-    "title": "화려한 빅테크 MOU 이면의 현실적 장벽…AI 데이터센터 ‘착공 문턱’ 높다",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ROHZpOHpncVUwaDNaWV9IUVlPaUxsNG9aRGhKYWFINTExSjROMXNVcS1ENnBLN1hNVl9LWjBGWEdieFQ2bjhXY1VHNzZBajBYQ1hra29LamszOTJJd2FVV2lDclM2eE1meW530gFvQVVfeXFMT0FXMVVHU2JmbmRCb1JvanlwM0tTN3g1czdGcGI2Nk5ETEh4SUZheUZOV29KWGlvX2VOaWlFaUZnREZPM2RKSnBuMEZpTEtOdTFfZXdRVWlQczFWUFFLVktacnNRN1drNnI3c1hpTUIw?oc=5",
-    "date": "2026-12-05"
-   }
-  ],
-  "auto": true,
-  "v": 2
- },
- {
-  "id": "83eb2c8de7",
-  "name": "AI 데이터센터",
-  "type": "deal",
-  "status": "매입",
-  "lat": 35.233437,
-  "lng": 126.845136,
-  "addr": "전남광주통합특별시 북구 오룡동 1083",
-  "precise": true,
-  "date": "2026-12-07",
-  "first": "2026-12-05",
-  "links": [
-   {
-    "title": "다올투자증권 “삼성전자, 모덱서스 인수 협상…AI 데이터센터 냉각 사업 확대”",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kaGhJUF96NU8yN0g3VFZQSjhNVGoySnBrVWlpSkxzdXpjc245aEx1b3Y0ZTU0VmZHemszRHVVemZmQm8xOV82bVlTMnQ4VVpUYVBtQ3R0WVVhaktkTXByUm5kS3FwU0lRWjZvZmJvUdIBckFVX3lxTE52emtkX3pRb21XakNqYUdrSU5YVUw1VHJHZFpneDN5Rk5vcXBrWjdwNWh4Z0otWERoNS1pYTVuU2pHNmVTQzB5RzFMbW1xS0JPbjlPUFFkZzMxSmh0QXlISnN5aFBGc3JjRFpmbmE1SFpkQQ?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "소프트뱅크(9984 JP), 美 AI 데이터센터 스타트업 스카이볼트 인수 수개월 만에 매각",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CRWlkRmdlOEJ5V2hCTFZPeS1LSzhUb0c3RFNwMDh1d19tYVV1QUQtanl0RVlUOVNRMFJnaXdieklyTzRaNnpCd3ZydjhwdjY5LWxKUTdnM1dlN1NzcUJCRW1WV3dPQ1NYa00zVHFB?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "소프트뱅크, 美 AI데이터센터 기업 매각...앨리스 황과 연관 우려",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KblMyVFRNZ0xYX0RBclp2OXczbzJ5dklpZzljM3dHM3dHWnVUbXhXOE1LbnZ3ODdmSUpRYkNhZUlwVmJSVzlWRkZ3ZUdBTzhZdm5rT1lzOUY3V0Rv?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "비트코인 비축사 엠퍼리디지털, 보유량 절반 매각…\"AI 데이터센터 투자\"",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wU3YzalozTTg5NldtdHlJQW5RWkZhVGhFYjdGajdNNDdzd0NiSHhkZHI1YUM1ZUhqdXRNei1nQk9QWG5lVnVkZTFITHVHZEFoczdSZWdQcFpNNG1ldEttdTE0R2JtYWxETk5NaQ?oc=5",
-    "date": "2026-12-06"
-   },
-   {
-    "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
-    "date": "2026-12-05"
-   }
-  ],
-  "auto": true,
-  "v": 2
- },
- {
   "id": "434a3f712f",
   "name": "덕평 물류센터",
   "type": "deal",
@@ -110,7 +38,10 @@
    }
   ],
   "auto": true,
-  "v": 2
+  "v": 2,
+  "asset": "물류",
+  "amt": 2622,
+  "who": "코람코"
  },
  {
   "id": "edfc735ac5",
@@ -131,28 +62,10 @@
    }
   ],
   "auto": true,
-  "v": 2
- },
- {
-  "id": "8701dc563d",
-  "name": "복합문화센터",
-  "type": "dev",
-  "status": "준공",
-  "lat": 37.20079,
-  "lng": 127.074992,
-  "addr": "경기 화성시 동탄구 노작로 134",
-  "precise": true,
-  "date": "2026-12-07",
-  "first": "2026-12-07",
-  "links": [
-   {
-    "title": "흥천농협 로컬푸드 복합문화센터 준공, 지역농산물 유통의 새 거점",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PQ1UwYUNjelVXVnJMZU5HZW0wcTVHTUJlUGZ5NDRLc2tXWmFPNWotZjl0aHNxNWR4bVVfaDgzWVdzTkVSS0dYSEg2WF9PZWJ0b053VEc5UWZ2bFBCYnVyVDJwdVFsb2NYQVh4NmRB?oc=5",
-    "date": "2026-12-07"
-   }
-  ],
-  "auto": true,
-  "v": 2
+  "v": 2,
+  "asset": "오피스",
+  "amt": 0,
+  "who": "DL"
  },
  {
   "id": "26c9669cca",
@@ -173,7 +86,10 @@
    }
   ],
   "auto": true,
-  "v": 2
+  "v": 2,
+  "asset": "오피스",
+  "amt": 2500,
+  "who": "넥슨 오너 2세"
  },
  {
   "id": "6e8ccc2f27",
@@ -194,28 +110,10 @@
    }
   ],
   "auto": true,
-  "v": 2
- },
- {
-  "id": "c558a3bc8a",
-  "name": "타이드스퀘어",
-  "type": "deal",
-  "status": "매각",
-  "lat": 37.564185,
-  "lng": 126.983004,
-  "addr": "서울 중구 남대문로 78",
-  "precise": true,
-  "date": "2026-12-04",
-  "first": "2026-12-04",
-  "links": [
-   {
-    "title": "타이드스퀘어 30억 매각 후폭풍… 고려아연 투자 책임 공방",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNaktuRUdHYWtaLXZES2VIWGxrZjFNeTZDYldzeEh0N0tSQV9BamF0YnVKVDJyczBOSGZmb2drU0lfNC1Da2tITHJWNm5nOTY0LWczVGlDc01Gc3ZUU1ZjZXR2MDJGM1VvOUtz?oc=5",
-    "date": "2026-12-04"
-   }
-  ],
-  "auto": true,
-  "v": 2
+  "v": 2,
+  "asset": "오피스",
+  "amt": 2200,
+  "who": "파라다이스·코람코"
  },
  {
   "id": "8e3db348b5",
@@ -236,6 +134,9 @@
    }
   ],
   "auto": true,
-  "v": 2
+  "v": 2,
+  "asset": "오피스",
+  "amt": 2550,
+  "who": ""
  }
 ]
