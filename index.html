@@ -36,6 +36,7 @@
   .item.open .sum{display:block}
   .item.open .title{white-space:normal}
   .tag.dev{background:#c2410c}
+  .cnt{flex:none;font-size:11px;font-weight:600;color:var(--navy);background:#eef0fb;border-radius:10px;padding:2px 7px}
   .sum a,.links a{color:var(--navy);font-weight:600;text-decoration:none}
   .links{margin-top:8px;border-top:1px solid var(--line);padding-top:6px;display:grid;gap:4px}
   .links a{font-size:11px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -165,7 +166,8 @@ function drawDeals(DEALS){
 }
 
 const card = document.getElementById("card");
-const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "";
+// 구글 뉴스 RSS 전용 링크(/rss/articles/)는 브라우저에서 막히므로 일반 링크로 바꿔서 엶
+const safeUrl = u => /^https?:\/\//.test(u || "") ? u.replace("news.google.com/rss/articles/", "news.google.com/articles/") : "";
 function select(id, fly){
   const o = markers[id]; if(!o) return;
   if (selected && markers[selected]) markers[selected].m.setStyle({radius:7});
@@ -207,7 +209,7 @@ function renderNews(p){
     const u = safeUrl(n.url);
     return `
     <li class="item" data-deal="${esc(n.dealId ?? "")}">
-      <div class="row"><span class="tag ${n.tag === "개발" ? "dev" : ""}">${esc(n.tag)}</span><span class="title">${esc(n.title)}</span><span class="date">${mmdd(n.date)}</span></div>
+      <div class="row"><span class="tag ${n.tag === "개발" ? "dev" : ""}">${esc(n.tag)}</span><span class="title">${esc(n.title)}</span>${n.n > 1 ? `<span class="cnt">관련 ${esc(n.n)}건</span>` : ""}<span class="date">${mmdd(n.date)}</span></div>
       <div class="sum">${esc(n.sum || "")}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">원문 보기 →</a>` : ""}</div>
     </li>`; }).join("");
   dots.innerHTML = Array.from({length:pages}, (_, i) => `<button class="${i===p?"on":""}" data-p="${i}" aria-label="${i+1}페이지"></button>`).join("");

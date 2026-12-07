@@ -32,7 +32,7 @@ QUERIES = [f"{a} {k}" for a in ASSET_WORDS for k in ACTION_WORDS]
 
 # (유형, 표시할 상태, 제목에 들어 있으면 해당하는 단어들) — 위에서부터 먼저 맞는 것 적용
 STATUS_RULES = [
-    ("deal", "딜클로징",        ["딜클로징", "클로징", "거래 종결", "거래종결", "잔금", "매입 완료", "인수 완료", "매각 완료", "매입 마무리"]),
+    ("deal", "딜클로징",        ["딜클로징", "클로징", "거래 종결", "거래종결", "잔금", "매입 완료", "인수 완료", "매각 완료", "매입 마무리", "인수 마무리", "마무리"]),
     ("deal", "우선협상자 선정", ["우선협상대상자", "우협"]),
     ("deal", "매각 추진",       ["매각 추진", "매각 착수", "매각 본격화", "매물로", "매각 나서", "매각 나선", "입찰", "매각주관사"]),
     ("deal", "매입",            ["매입", "인수"]),
@@ -135,7 +135,8 @@ def google(query):
     for it in root.iter("item"):
         title = clean(it.findtext("title"))
         title = re.sub(r"\s+-\s+[^-]+$", "", title)          # 끝의 " - 언론사" 제거
-        out.append({"title": title, "sum": "", "url": it.findtext("link"),
+        link = (it.findtext("link") or "").replace("/rss/articles/", "/articles/")
+        out.append({"title": title, "sum": "", "url": link,
                     "date": to_date(it.findtext("pubDate")), "src": "google"})
     return out
 
@@ -184,7 +185,7 @@ def extract_name(title):
             if i == 0:
                 continue
             prev = re.sub(r"(에서|에|의)$", "", toks[i - 1])
-            if prev in NOT_NAME or len(prev) < 2 or not re.search(r"[가-힣A-Za-z]", prev):
+            if prev in NOT_NAME or prev in ACTION or len(prev) < 2 or prev[0].isdigit() or not re.search(r"[가-힣A-Za-z]", prev):
                 continue
             return f"{prev} {base}"
         if len(base) >= 3:
@@ -192,7 +193,7 @@ def extract_name(title):
     return None
 
 
-REGION = re.compile(r"(?<![가-힣])([가-힣]{1,4}(?:특별시|광역시|시|군|구|동|읍|면))(?=$|[^가-힣]|에|의|서|은|는|을|를|로)")
+REGION = re.compile(r"(?<![가-힣])([가-힣]{2,4}(?:특별시|광역시|시|군|구|동|읍|면))(?=$|[^가-힣]|에|의|서|은|는|을|를|로)")
 
 
 def extract_region(title):
@@ -201,7 +202,8 @@ def extract_region(title):
             return a
     for m in REGION.finditer(title):
         r = m.group(1)
-        if r not in {"도시", "시", "구", "동"} and not r.endswith(("공시", "증시", "개시", "당시", "동시")):
+        if not r.endswith(("공시", "증시", "개시", "당시", "동시", "출시", "게시", "표시", "지시", "활동", "이동", "변동",
+                           "공동", "연동", "가동", "운동", "자동", "행동", "연구", "요구", "추구", "탐구", "도구")):
             return r
     return None
 
@@ -209,104 +211,198 @@ def extract_region(title):
 # ============================================================
 # 5) 위치 변환 — 카카오 로컬 API (결과는 geocache.json에 저장해서 재사용)
 # ============================================================
-def geocode(query, cache):
-    if query in cache:
-        return cache[query]
+def bigram_score(name, place):
+    a, b = norm(name), norm(place)
+    grams = [a[i:i + 2] for i in range(len(a) - 1)] or [a]
+    return sum(g in b for g in grams) / len(grams)
+
+
+def geocode(query, cache, name=None):
+    """카카오 키워드 검색. name을 주면 검색 결과 5개 중 장소명이 name과 비슷한 곳만 인정."""
+    ck = f"v2|{query}|{name or ''}"
+    if ck in cache:
+        return cache[ck]
     key = os.getenv("KAKAO_REST_KEY")
     if not key:
         return None
-    url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode({"query": query, "size": 1})
+    url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode({"query": query, "size": 5})
     try:
         docs = json.loads(get(url, {"Authorization": f"KakaoAK {key}"})).get("documents", [])
     except Exception as e:
         print(f"  ! 카카오 '{query}' 실패: {e}")
         return None
     res = None
-    if docs:
-        d = docs[0]
+    for d in docs:
+        if name and bigram_score(name, d.get("place_name", "")) < 0.6:
+            continue
         res = {"lat": round(float(d["y"]), 6), "lng": round(float(d["x"]), 6),
                "addr": d.get("road_address_name") or d.get("address_name", ""), "place": d.get("place_name", "")}
-    cache[query] = res
+        break
+    cache[ck] = res
     time.sleep(0.05)
     return res
+
+
+ACTION = {w for _, _, ws in STATUS_RULES for w in ws} | {"준공", "전", "후", "앞두고", "추진", "완료", "선정", "본격화"}
+
+
+def next_word(title, name):
+    """자산명 바로 뒤 단어 (예: 'D타워 효제'의 '효제') — 동명 건물 구분용"""
+    t = re.sub(r"[‘’“”'\"\[\]<>()…,·:|/]", " ", title)
+    i = t.find(name)
+    if i < 0:
+        return None
+    rest = t[i + len(name):].split()
+    if not rest:
+        return None
+    w = PARTICLE.sub("", rest[0])
+    if 2 <= len(w) <= 4 and re.fullmatch(r"[가-힣A-Za-z0-9]+", w) and w not in ACTION:
+        return w
+    return None
+
+
+def locate(title, name, cache):
+    """지역명·뒷단어로 범위를 좁혀 검색. 이름이 짧아 흔한 경우(예: D타워)는 단서 없이 찍지 않음."""
+    region, nxt = extract_region(title), next_word(title, name)
+    queries = []
+    if region and region not in name:
+        queries.append(f"{region} {name}")
+    if nxt:
+        queries.append(f"{name} {nxt}")
+    if len(norm(name)) > 5:
+        queries.append(name)
+    for q in queries:
+        loc = geocode(q, cache, name)
+        if loc:
+            return loc, True
+    if region:
+        loc = geocode(region, cache)
+        if loc:
+            return loc, False
+    return None, False
 
 
 # ============================================================
 # 6) 메인
 # ============================================================
+def km(a, b):
+    import math
+    dy = (a["lat"] - b["lat"]) * 111
+    dx = (a["lng"] - b["lng"]) * 111 * math.cos(math.radians(a["lat"]))
+    return (dx * dx + dy * dy) ** .5
+
+
+def same_name(a, b):
+    a, b = norm(a), norm(b)
+    return min(len(a), len(b)) >= 4 and (a in b or b in a)
+
+
+def jaccard(a, b):
+    ga = {a[i:i + 2] for i in range(len(a) - 1)}
+    gb = {b[i:i + 2] for i in range(len(b) - 1)}
+    return len(ga & gb) / max(1, len(ga | gb))
+
+
+GENERIC_TOK = set(RELEVANT) | set(ASSET_WORDS) | set(ACTION_WORDS) | {"서울", "시장", "투자", "거래", "이슈분석", "단독",
+               "규모", "억원", "조원", "올해", "내년", "연말", "추진", "본격화", "완료", "마무리", "인수", "매입", "매각"}
+
+
+def tokens(title):
+    t = re.sub(r"\[[^\]]*\]", " ", title)                     # [단독] [이슈분석] 같은 말머리 제거
+    out = set()
+    for w in re.split(r"[^0-9A-Za-z가-힣]+", t):
+        w = PARTICLE.sub("", w)
+        if len(w) >= 2 and w not in GENERIC_TOK and w not in ACTION:
+            out.add(w)
+    return out
+
+
+def days(a, b):
+    return abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days)
+
+
 def main():
     today = dt.datetime.now(KST)
-    raw = collect()
-    print(f"수집 기사 {len(raw)}건")
-
+    cutoff = (today - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     manual = load("manual.json", {"exclude": [], "fix": {}, "add": []})
     excl = {norm(x) for x in manual.get("exclude", [])}
     cache = load("geocache.json", {})
-    deals = {d["id"]: d for d in load("deals.json", [])}
-    news = load("news.json", [])
-    seen = {norm(n["title"])[:30] for n in news}
 
-    # 오래된 기사부터 처리해야 같은 딜의 최신 상태가 마지막에 덮어씀
-    for a in sorted(raw, key=lambda x: x["date"]):
-        c = classify(a["title"])
-        if not c:
+    # --- 기사 보관함: 지난 수집분 + 오늘 수집분 (처음엔 기존 news.json으로 시작) ---
+    archive = load("articles.json", None)
+    if archive is None:
+        archive = [{k: n.get(k, "") for k in ("title", "sum", "url", "date")} for n in load("news.json", [])]
+    raw = collect()
+    print(f"오늘 수집 기사 {len(raw)}건")
+    pool, seen_url, seen_title = [], set(), set()
+    for a in archive + raw:
+        t = norm(a["title"])
+        if a["date"] < cutoff or a["url"] in seen_url or t in seen_title or not classify(a["title"]):
             continue
-        typ, status = c
+        seen_url.add(a["url"]); seen_title.add(t)
+        pool.append({k: a.get(k, "") for k in ("title", "sum", "url", "date")})
+    pool.sort(key=lambda x: x["date"])          # 오래된 것부터 → 최신 상태가 마지막에 반영
+
+    # --- 딜 만들기: 이름이 겹치거나(덕평물류센터 ⊂ 롯데덕평물류센터) 300m 안이면 같은 딜 ---
+    deals = {}
+    for a in pool:
+        typ, status = classify(a["title"])
         name = extract_name(a["title"])
-        deal_id = None
+        a["typ"], a["name"], a["dealId"] = typ, name, None
+        if not name or norm(name) in excl:
+            continue
+        fix = manual.get("fix", {}).get(name)
+        loc, precise = (fix, True) if fix else locate(a["title"], name, cache)
+        if not loc:
+            continue
+        d = next((d for d in deals.values() if d["type"] == typ and
+                  (same_name(d["name"], name) or (precise and d["precise"] and km(d, loc) < 0.3))), None)
+        if d is None:
+            did = hashlib.md5(f"{typ}|{norm(name)}".encode()).hexdigest()[:10]
+            d = deals[did] = {"id": did, "name": name, "type": typ, "status": status,
+                              "lat": loc["lat"], "lng": loc["lng"], "addr": loc.get("addr", ""),
+                              "precise": precise, "date": a["date"], "first": a["date"],
+                              "links": [], "auto": True, "v": 2}
+        elif precise and not d["precise"]:      # 대략 위치였는데 정확한 위치가 나오면 교체
+            d.update(lat=loc["lat"], lng=loc["lng"], addr=loc.get("addr", ""), precise=True)
+        if a["date"] >= d["date"]:
+            d["status"], d["date"] = status, a["date"]
+        d["links"] = ([{"title": a["title"], "url": a["url"], "date": a["date"]}] + d["links"])[:5]
+        a["dealId"] = d["id"]
 
-        if name and norm(name) not in excl:
-            fix = manual.get("fix", {}).get(name)
-            region = extract_region(a["title"])
-            if fix:
-                loc = fix
-            else:
-                loc = geocode(f"{region} {name}", cache) if region and region not in name else None
-                loc = loc or geocode(name, cache)
-            precise = True
-            if not loc and region:
-                loc, precise = geocode(region, cache), False
-            if loc:
-                deal_id = hashlib.md5(f"{typ}|{norm(name)}".encode()).hexdigest()[:10]
-                old = deals.get(deal_id, {})
-                links = old.get("links", [])
-                if a["url"] not in [l["url"] for l in links]:
-                    links = ([{"title": a["title"], "url": a["url"], "date": a["date"]}] + links)[:5]
-                newer = a["date"] >= old.get("date", "")
-                deals[deal_id] = {
-                    "id": deal_id, "name": name, "type": typ,
-                    "status": status if newer else old.get("status", status),
-                    "lat": loc["lat"], "lng": loc["lng"], "addr": loc.get("addr", ""),
-                    "precise": precise, "date": max(a["date"], old.get("date", "")),
-                    "first": old.get("first", a["date"]), "links": links, "auto": True,
-                }
-
-        k = norm(a["title"])[:30]
-        if k not in seen:
-            seen.add(k)
-            news.append({"tag": "매매" if typ == "deal" else "개발", "title": a["title"], "sum": a["sum"][:140],
-                         "url": a["url"], "date": a["date"], "dealId": deal_id})
-
-    # 직접 추가한 딜
     for d in manual.get("add", []):
         d = {**d, "auto": False}
         d.setdefault("id", hashlib.md5(f"{d['type']}|{norm(d['name'])}".encode()).hexdigest()[:10])
         deals[d["id"]] = d
 
-    cutoff = (today - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    # --- MarketBeat: 같은 딜 / 같은 자산명 / 제목이 비슷한 기사는 하나로 묶고 최신 기사만 보여줌 ---
+    groups = []
+    for a in sorted(pool, key=lambda x: x["date"], reverse=True):
+        t = norm(a["title"])
+        g = next((g for g in groups if
+                  (a["dealId"] and a["dealId"] == g["dealId"]) or
+                  (a["name"] and g["name"] and a["typ"] == g["typ"] and same_name(a["name"], g["name"])) or
+                  jaccard(t, g["_t"]) >= 0.45 or
+                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and len(tokens(a["title"]) & g["_k"]) >= 2)), None)
+        if g:
+            g["n"] += 1
+            g["_k"] |= tokens(a["title"])
+            g["dealId"] = g["dealId"] or a["dealId"]
+            continue
+        groups.append({"tag": "매매" if a["typ"] == "deal" else "개발", "title": a["title"], "sum": a["sum"][:140],
+                       "url": a["url"], "date": a["date"], "dealId": a["dealId"], "n": 1,
+                       "name": a["name"], "typ": a["typ"], "_t": t, "_k": tokens(a["title"])})
+    news = [{k: v for k, v in g.items() if k not in ("name", "typ", "_t", "_k")} for g in groups[:NEWS_MAX]]
+
     deal_list = sorted([d for d in deals.values() if d["date"] >= cutoff and norm(d["name"]) not in excl],
                        key=lambda d: d["date"], reverse=True)
-    live_ids = {d["id"] for d in deal_list}
-    news = sorted(news, key=lambda n: n["date"], reverse=True)[:NEWS_MAX]
-    for n in news:
-        if n.get("dealId") not in live_ids:
-            n["dealId"] = None
 
+    save("articles.json", pool)
     save("deals.json", deal_list)
     save("news.json", news)
     save("geocache.json", cache)
     save("meta.json", {"updated": today.strftime("%Y-%m-%d %H:%M"), "deals": len(deal_list), "news": len(news)})
-    print(f"지도 딜 {len(deal_list)}건, 기사 {len(news)}건 저장")
+    print(f"보관 기사 {len(pool)}건 → 지도 딜 {len(deal_list)}건, MarketBeat {len(news)}건")
 
 
 if __name__ == "__main__":
