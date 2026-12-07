@@ -14,6 +14,11 @@ import json
 import os
 import urllib.request
 
+# GitHub Secrets에 키를 붙여넣을 때 끝에 줄바꿈·공백이 섞여 들어가는 경우가 많아 자동으로 제거
+for _k in ("GEMINI_API_KEY", "ANTHROPIC_API_KEY", "KAKAO_REST_KEY", "ECOS_KEY", "NAVER_CLIENT_ID", "NAVER_CLIENT_SECRET"):
+    if os.environ.get(_k) is not None:
+        os.environ[_k] = os.environ[_k].strip()
+
 KST = dt.timezone(dt.timedelta(hours=9))
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")

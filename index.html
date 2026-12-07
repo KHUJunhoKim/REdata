@@ -235,7 +235,7 @@ function drawFeed(){
       <div class="d"><b>${esc(n.date.slice(8))}</b>${esc(n.date.slice(5,7))}월 ${dow(n.date)}</div>
       <div>
         <div class="tt">${esc(n.title)}</div>
-        ${n.why ? `<div class="why">AI 판단: ${esc(n.why)}</div>` : ""}
+        ${n.why && n.why !== "규칙" ? `<div class="why">AI 판단: ${esc(n.why)}</div>` : ""}
         <div class="meta">
           <span class="pill ${t}">${LABEL[t]}</span>
           ${n.asset ? `<span>${esc(n.asset)}</span>` : ""}
