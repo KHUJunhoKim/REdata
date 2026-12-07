@@ -1,1 +1,332 @@
-[]
+[
+ {
+  "id": "83eb2c8de7",
+  "name": "AI 데이터센터",
+  "type": "deal",
+  "status": "매입",
+  "lat": 35.233437,
+  "lng": 126.845136,
+  "addr": "전남광주통합특별시 북구 오룡동 1083",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-05",
+  "links": [
+   {
+    "title": "다올투자증권 “삼성전자, 모덱서스 인수 협상…AI 데이터센터 냉각 사업 확대”",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kaGhJUF96NU8yN0g3VFZQSjhNVGoySnBrVWlpSkxzdXpjc245aEx1b3Y0ZTU0VmZHemszRHVVemZmQm8xOV82bVlTMnQ4VVpUYVBtQ3R0WVVhaktkTXByUm5kS3FwU0lRWjZvZmJvUdIBckFVX3lxTE52emtkX3pRb21XakNqYUdrSU5YVUw1VHJHZFpneDN5Rk5vcXBrWjdwNWh4Z0otWERoNS1pYTVuU2pHNmVTQzB5RzFMbW1xS0JPbjlPUFFkZzMxSmh0QXlISnN5aFBGc3JjRFpmbmE1SFpkQQ?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "소프트뱅크(9984 JP), 美 AI 데이터센터 스타트업 스카이볼트 인수 수개월 만에 매각",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CRWlkRmdlOEJ5V2hCTFZPeS1LSzhUb0c3RFNwMDh1d19tYVV1QUQtanl0RVlUOVNRMFJnaXdieklyTzRaNnpCd3ZydjhwdjY5LWxKUTdnM1dlN1NzcUJCRW1WV3dPQ1NYa00zVHFB?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "소프트뱅크, 美 AI데이터센터 기업 매각...앨리스 황과 연관 우려",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KblMyVFRNZ0xYX0RBclp2OXczbzJ5dklpZzljM3dHM3dHWnVUbXhXOE1LbnZ3ODdmSUpRYkNhZUlwVmJSVzlWRkZ3ZUdBTzhZdm5rT1lzOUY3V0Rv?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "비트코인 비축사 엠퍼리디지털, 보유량 절반 매각…\"AI 데이터센터 투자\"",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wU3YzalozTTg5NldtdHlJQW5RWkZhVGhFYjdGajdNNDdzd0NiSHhkZHI1YUM1ZUhqdXRNei1nQk9QWG5lVnVkZTFITHVHZEFoczdSZWdQcFpNNG1ldEttdTE0R2JtYWxETk5NaQ?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
+    "date": "2026-12-05"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "434a3f712f",
+  "name": "덕평물류센터",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.228188,
+  "lng": 127.363288,
+  "addr": "경기 이천시 마장면 덕평로 787",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-06",
+  "links": [
+   {
+    "title": "코람코, 롯데 덕평 물류센터 2천622억 인수…우량 자산 선별 투자",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaXdJUTlZMVpsMlhiLU5vT0ZUMlZHdkVnbG9QN1Y0c2lIRW1SRGhQVEZ5YVY2QUxOYzhXN3pRMXhLWEg3UkVWZUdfM2VUSFhLWXloN19MSHpLcFcxZkJTejZVSkt5aG8?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "코람코, 덕평물류센터 2600억원에 인수…4분기 1.15조 투자",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfZkRVVmttZVpsb2NQUFlyMzEzQXppSG1Va1dZUXJFVWVZdXZzQm8tZTQyZ2lnekVMVmhkdmZXdDFPbHNwYjZFcjIzeENTSDRsaU0yNWZtdGw0dUY2Y2ZVWmhMc2NuTm5hVUdybW5KM2RWM3lQZktCaVV2R28?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "코람코, ‘유니클로 거점’ 덕평물류센터 2600억원에 인수",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qWEFGNnA5SEtMSjVKSm11V01oS09FWWJNVzBwUHV5TDB0NmRYbi1zQUtPSmtlVUpxVWtKbmlWTm45TDl4MWR0VlhhNm9rQlpVdWt3Yg?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "코람코, 롯데 덕평물류센터 2600억에 인수…4분기 물류투자 1.2조",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wbHkzRDVFRDFRSnQ3eDQ3LVdjLS0wUC13NFFobExpNEJoVGw1YUs0bDV0TkdLLTNCTURpS3B6Q3lGUzZ4NlJMc0V5UEJRXzJqY1V6M3M0b09BVnBJaTlvdlU0eEtRTmRTOWl4T9IBb0FVX3lxTFBJOXBaQ2NlSXg5RDhlbzhPbjdwdnFpcjNWMUhWNHpINEN3SlZXenRtWlRoNjB0aUdRc01xYWhjb24tZHJBRmNVcGxnaFl1MVFRYmJDZF9qLU0waHd3UUJRMkpLRkRmdV9EWThfandobw?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "코람코, 2600억 규모 '롯데 덕평물류센터' 인수 마무리",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GS0cyOTI3SUFOYm5uRVpuODBIeFd6QjFsT0xJREhEUU5uU2J3YnRpWVBZamdkdFBsWThZY044VW14QUc2S2RNTDAxY3pmUHJVajBrT2hPRzh4OUNy?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "edfc735ac5",
+  "name": "D타워",
+  "type": "deal",
+  "status": "매각 추진",
+  "lat": 37.31425,
+  "lng": 126.828282,
+  "addr": "경기 안산시 단원구 광덕3로 135-18",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-07",
+  "links": [
+   {
+    "title": "DL, 'D타워 효제' 준공 전 엑시트 시동…내년 1월 매각입찰 [fn마켓워치]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XUTVTanBkU3c5azVOYXZIV2JERS1HSEYtVkM2dEZpamlOcTZrUTBXeFZndDE2NWtQbFhTZFc1SmFSRDdjcFdzOEZPdVdpdXR3OGVNTlh6WlNqdw?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "b3a0c64bab",
+  "name": "롯데덕평물류센터",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.214597,
+  "lng": 127.377598,
+  "addr": "경기 이천시 호법면 덕평로581번길 10",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-07",
+  "links": [
+   {
+    "title": "코람코, 롯데덕평물류센터 2600억 인수…4분기 물류자산 1조1500억",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hdmp1TTcyQ3ByZ1pZbXlnN2J6WS11Q3NuOUJWemxrYjZpY3RiV2ZNaGFyaEdDU3FKVHJYMUM3eTVZS1VOSDBnQ1pZVllYWHJLSXdWX0tpVVpSMFV4MmNLbWM5UGlweXlKZmc?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "코람코자산신탁, '롯데덕평물류센터' 인수",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RS29Od3lxRVlkUkFaYjZ2SVp0d2ZwdzJrdEEzOWZzbExLa0praElpZjEweUdjX2d0QzFjN1ZzSmNWdVpidm1pM1paMW5IYzNWT1NXdzdvaDZuNXY3em1qdA?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "8701dc563d",
+  "name": "복합문화센터",
+  "type": "dev",
+  "status": "준공",
+  "lat": 37.20079,
+  "lng": 127.074992,
+  "addr": "경기 화성시 동탄구 노작로 134",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-07",
+  "links": [
+   {
+    "title": "흥천농협 로컬푸드 복합문화센터 준공, 지역농산물 유통의 새 거점",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PQ1UwYUNjelVXVnJMZU5HZW0wcTVHTUJlUGZ5NDRLc2tXWmFPNWotZjl0aHNxNWR4bVVfaDgzWVdzTkVSS0dYSEg2WF9PZWJ0b053VEc5UWZ2bFBCYnVyVDJwdVFsb2NYQVh4NmRB?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "26c9669cca",
+  "name": "강남대로 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.486957,
+  "lng": 127.033446,
+  "addr": "서울 강남구 강남대로 262",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-07",
+  "links": [
+   {
+    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "412d211936",
+  "name": "양재역 빌딩",
+  "type": "deal",
+  "status": "매각 추진",
+  "lat": 37.486957,
+  "lng": 127.033446,
+  "addr": "서울 강남구 강남대로 262",
+  "precise": true,
+  "date": "2026-12-07",
+  "first": "2026-12-07",
+  "links": [
+   {
+    "title": "IMF 직후 28억에 샀는데 450억…서장훈, 양재역 빌딩 매물로",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1aDI4UURZb1Y3cFJXOEVJX2NUalBjWlhwSVlCRi1ZeXpxUlhRWDdhZ2h4UUl5bzU5NFU0OXJ4dXFob0xzS1JDNGF1Q0pNUERiSk1ZTVkzRkFtTGZsdWNOS9IBeEFVX3lxTE0yc2pPZDlVZWN4bVdJRTVrcWgwRXdYMVhKRl9WTk5ldUdxdS1ta3lPMDd2a1k2RG53UjVmVlUxTTBZTFpKdXRUQWZZYzAtX2ZhQVhtSDVCUHNVRFVkdUs4YWdxdGo1bzdwRG9pMkkxOFdJME1Mbno2LQ?oc=5",
+    "date": "2026-12-07"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "2108257801",
+  "name": "AI 데이터센터",
+  "type": "dev",
+  "status": "착공",
+  "lat": 35.233437,
+  "lng": 126.845136,
+  "addr": "전남광주통합특별시 북구 오룡동 1083",
+  "precise": true,
+  "date": "2026-12-06",
+  "first": "2026-12-05",
+  "links": [
+   {
+    "title": "삼성SDS 구미 AI 데이터센터 착공…20",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZY0Qxa1YtaEFvd29DV3lUT2xZTFVQQ1JwXzI3VVJ1OXNYQzlYcS1lUGFjc3NSVGdXY2xvSzFrejNDVS1OcWhoeEZyd2RjMXdLT1ZnTE1tSXpJZWJrekdPQ3hzUlBlN0Nw?oc=5",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "화려한 빅테크 MOU 이면의 현실적 장벽…AI 데이터센터 ‘착공 문턱’ 높다",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ROHZpOHpncVUwaDNaWV9IUVlPaUxsNG9aRGhKYWFINTExSjROMXNVcS1ENnBLN1hNVl9LWjBGWEdieFQ2bjhXY1VHNzZBajBYQ1hra29LamszOTJJd2FVV2lDclM2eE1meW530gFvQVVfeXFMT0FXMVVHU2JmbmRCb1JvanlwM0tTN3g1czdGcGI2Nk5ETEh4SUZheUZOV29KWGlvX2VOaWlFaUZnREZPM2RKSnBuMEZpTEtOdTFfZXdRVWlQczFWUFFLVktacnNRN1drNnI3c1hpTUIw?oc=5",
+    "date": "2026-12-05"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "6e8ccc2f27",
+  "name": "케이스퀘어",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.562585,
+  "lng": 126.826107,
+  "addr": "서울 강서구 마곡중앙로 105-7",
+  "precise": true,
+  "date": "2026-12-06",
+  "first": "2026-12-06",
+  "links": [
+   {
+    "title": "파라다이스·코람코, 메종글래드 제주 2200억에 인수…케이스퀘어 홍대 이어 두 번째",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXFBVV9YWjhJZzF6VDQ2NEFfU3VUSGJldW4xbmwzNnlIVHB6cUdCUmxFYWhPTXl6ckJTTkt3OElsNm9NWnR4cm9nWHZpM0s4c2s5TG5KNl9fdFpxMmxmcnlUVnBoZzJ2SkJLamplZ2ZMUlFIbFhGSVFPVkI2QldOTF9qSm5DT0ZlS195ZnBYekdPY1ZNSTR6UExzSVIta0dJUW1HcHM4Y04zYnkwQmpBUWR3WGFRTThWZkE?oc=5",
+    "date": "2026-12-06"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "93d77976d9",
+  "name": "환승센터",
+  "type": "dev",
+  "status": "준공",
+  "lat": 37.146351,
+  "lng": 127.06684,
+  "addr": "경기 오산시 역광장로 59",
+  "precise": true,
+  "date": "2026-12-05",
+  "first": "2026-12-05",
+  "links": [
+   {
+    "title": "영천역에 190억 규모 환승센터 건립…2030년 준공 목표",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51STdjMzNNSUh3UEl1YUphOFp4SWd0TERWbHdnRjlpa25sTV9vemN5X3NIMURqM1J6YVZhSldVcjJia0RVR2dLVlJqYTF6b1VIWWowaDdmRTZXTHpWdGh1RmJtUWd0eTVVOEZXaQ?oc=5",
+    "date": "2026-12-05"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "a9349fac61",
+  "name": "크라운호텔",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.574057,
+  "lng": 126.988186,
+  "addr": "서울 종로구 삼일대로30길 9",
+  "precise": true,
+  "date": "2026-12-05",
+  "first": "2026-12-05",
+  "links": [
+   {
+    "title": "사이판 렌트카 머스탱 드라이브 크라운호텔 인수 반납 후기",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TcHVxYnRWQlN5UjBlbjMwMVJ4cTRmY3dLWFZPRlRvUmRDeFh6LVZ1VkRzV1RMdmR5UFFhZGx6blAzcmNJWW1RTTU1UmpMbzR4S0Y40gFYQVVfeXFMUEdnM0owbXl3VVJPX2EydVVrVkM0SEk4VHNTODZ3Q3RrVTNQXzBMV3I5SUhnNnA2cWhudlpYamN1SEZoN2FBWW4xWUNHMkZ2cXQ4YmxfekV2eQ?oc=5",
+    "date": "2026-12-05"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "abb1426f63",
+  "name": "파리 사옥",
+  "type": "deal",
+  "status": "매각",
+  "lat": 37.41497,
+  "lng": 126.990105,
+  "addr": "경기 과천시 과천대로12길 110",
+  "precise": true,
+  "date": "2026-12-05",
+  "first": "2026-12-05",
+  "links": [
+   {
+    "title": "JP모건, Barclays와 파리 사옥 2억5,000만 유로 매각 협상 - 보도",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sazZvei1lRVl6VThzOHZTSzVEY0xESTN5UEpaVFlqRjcyVV96S1Y4dkF5eWNqbTg5LWVxYzNFOGZwWVdyd2RVYnlabXd5eDV5cGNGR1pFUDFuZGxnS1I3Smw4UmtfQjJHWXFFTXA3d1c?oc=5",
+    "date": "2026-12-05"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "c558a3bc8a",
+  "name": "타이드스퀘어",
+  "type": "deal",
+  "status": "매각",
+  "lat": 37.564185,
+  "lng": 126.983004,
+  "addr": "서울 중구 남대문로 78",
+  "precise": true,
+  "date": "2026-12-04",
+  "first": "2026-12-04",
+  "links": [
+   {
+    "title": "타이드스퀘어 30억 매각 후폭풍… 고려아연 투자 책임 공방",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNaktuRUdHYWtaLXZES2VIWGxrZjFNeTZDYldzeEh0N0tSQV9BamF0YnVKVDJyczBOSGZmb2drU0lfNC1Da2tITHJWNm5nOTY0LWczVGlDc01Gc3ZUU1ZjZXR2MDJGM1VvOUtz?oc=5",
+    "date": "2026-12-04"
+   }
+  ],
+  "auto": true
+ },
+ {
+  "id": "8e3db348b5",
+  "name": "강남 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "lat": 37.505828,
+  "lng": 127.056147,
+  "addr": "서울 강남구 테헤란로 440",
+  "precise": true,
+  "date": "2026-12-04",
+  "first": "2026-12-04",
+  "links": [
+   {
+    "title": "유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 : 알파경제TV",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
+    "date": "2026-12-04"
+   }
+  ],
+  "auto": true
+ }
+]
