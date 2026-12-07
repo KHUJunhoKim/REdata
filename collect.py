@@ -1,501 +1,333 @@
 """
-CoreData 매일 수집 스크립트
-- 네이버 뉴스 검색 API + 구글 뉴스 RSS에서 상업용 부동산 매매·개발 기사를 모음
-- 키워드 규칙으로 매매거래/개발 분류, 진행 단계(딜클로징, 착공 등) 판단
-- 제목에서 자산명(○○타워, ○○물류센터 등)을 뽑아 카카오 로컬 API로 위경도 변환
-- 결과를 data/deals.json, data/news.json, data/meta.json 으로 저장
+REdata 매일 수집 스크립트 (AI 판단 버전)
 
-필요한 환경변수 (GitHub Secrets에 등록):
-  NAVER_CLIENT_ID, NAVER_CLIENT_SECRET   (없으면 네이버는 건너뜀)
-  KAKAO_REST_KEY                         (없으면 위치 변환을 못 해서 지도에 점이 안 찍힘)
+1. 구글 뉴스 RSS(+네이버 키가 있으면 네이버)에서 상업용 부동산 기사 후보를 넓게 모음
+2. AI(무료 Gemini, 또는 Claude)가 기사마다 판단:
+     업계에서 주목할 만한가 / 매매·개발 / 핵심 자산명 / 금액 / 매수·매도 / 진행 단계 / 위치 검색어
+   → 한 번 판단한 기사는 data/llm_cache.json 에 저장해서 다시 묻지 않음 (비용 절약)
+3. 같은 자산·같은 딜 기사끼리 묶고, 카카오 로컬 API로 위치를 찾되
+   검색 결과가 자산명·지역과 맞을 때만 지도에 찍음
+4. data/deals.json, news.json, meta.json 저장
 
-외부 패키지 없이 파이썬 표준 라이브러리만 사용합니다.
+환경변수 (GitHub Secrets):
+  GEMINI_API_KEY     — 무료 (aistudio.google.com 에서 발급). 없으면 규칙 기반(rules.py)으로 대신 판단
+  ANTHROPIC_API_KEY  — 선택(유료). 있으면 Gemini 대신 Claude로 판단
+  KAKAO_REST_KEY     — 위치 찾기
+  NAVER_CLIENT_ID / NAVER_CLIENT_SECRET — 선택
 """
 import datetime as dt
 import hashlib
-import html
 import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
-from email.utils import parsedate_to_datetime
+
+import rules as R
 
 # ============================================================
-# 1) 설정 — 여기를 고치면 수집 범위가 바뀝니다
+# 설정
 # ============================================================
-ASSET_WORDS = ["오피스", "물류센터", "호텔", "데이터센터", "빌딩", "사옥"]
-ACTION_WORDS = ["매각", "매입", "우선협상대상자", "딜클로징", "착공", "인허가", "준공"]
-QUERIES = [f"{a} {k}" for a in ASSET_WORDS for k in ACTION_WORDS]
+# 무료: 구글 Gemini API 무료 등급 (GEMINI_API_KEY). 한도에 걸리면 두 번째 모델로 재시도
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+# 유료(선택): Claude API 키(ANTHROPIC_API_KEY)가 있으면 이걸 우선 사용
+CLAUDE_MODEL = "claude-haiku-5-5"
+BATCH = 20                         # 한 번에 판단할 기사 수
+MAX_NEW_PER_DAY = 200              # 하루 최대 새로 판단할 기사 수 (비용 상한)
+KEEP_DAYS = 120
+NEWS_MAX = 80
 
-# (유형, 표시할 상태, 제목에 들어 있으면 해당하는 단어들) — 위에서부터 먼저 맞는 것 적용
-STATUS_RULES = [
-    ("deal", "딜클로징",        ["딜클로징", "클로징", "거래 종결", "거래종결", "잔금", "매입 완료", "인수 완료", "매각 완료", "매입 마무리", "인수 마무리", "마무리"]),
-    ("deal", "우선협상자 선정", ["우선협상대상자", "우협"]),
-    ("deal", "매각 추진",       ["매각 추진", "매각 착수", "매각 본격화", "매물로", "매각 나서", "매각 나선", "입찰", "매각주관사"]),
-    ("deal", "매입",            ["매입", "인수"]),
-    ("deal", "매각",            ["매각"]),
-    ("dev",  "준공",            ["준공"]),
-    ("dev",  "착공",            ["착공"]),
-    ("dev",  "인허가",          ["인허가", "건축허가", "조건부 인가", "조건부 의결", "심의 통과", "사업계획 승인", "건축심의"]),
-    ("dev",  "개발 추진",       ["개발 추진", "개발사업", "개발 사업", "복합개발", "개발"]),
-]
+# 검색어: 넓게 모으고 판단은 AI에게 맡김
+R.QUERIES = list(dict.fromkeys(R.QUERIES + [
+    "호텔 인수 자산운용", "리츠 편입 오피스", "자산운용 빌딩 매입", "부동산 펀드 매각", "오피스 매각 우협",
+    "물류센터 인수 운용사", "데이터센터 개발 착공", "복합개발 인허가", "프라임 오피스 매각", "딜클로징 부동산",
+]))
 
-# 지역명 — 제목에 있으면 위치 검색 정확도를 높이는 데 씀 (자유롭게 추가)
-AREAS = ["광화문", "여의도", "강남", "테헤란로", "판교", "성수", "용산", "마곡", "상암", "을지로", "종로", "영등포",
-         "잠실", "서초", "삼성동", "역삼", "문정", "구로", "가산", "이천", "용인", "안성", "평택", "김포", "화성",
-         "인천", "청라", "송도", "부천", "고양", "하남", "부산", "해운대", "대구", "대전", "광주", "울산", "세종",
-         "제주", "강릉", "속초", "경주", "여수", "천안", "청주", "덕평", "곤지암", "오산", "시흥", "안산"]
+# 주거·주식 기사만 미리 거름 (토큰 절약). 나머지 판단은 AI가 함
+RESID = ["아파트", "분양", "재건축", "재개발", "전세", "청약", "오피스텔", "주가", "증시", "목표가", "부고", "[인사]", "[포토]"]
+ACTIONS = [w for _, _, ws in R.STATUS_RULES for w in ws] + ["매물", "입찰", "엑시트", "편입", "개발"]
 
-# 제목에 이 중 하나라도 있어야 상업용 부동산 기사로 봄
-RELEVANT = ["오피스", "빌딩", "타워", "물류", "호텔", "데이터센터", "사옥", "센터", "부지", "리조트", "몰", "스퀘어", "플라자"]
+SYSTEM = """너는 한국 상업용 부동산 투자업계(오피스·물류·호텔·데이터센터·리테일·복합개발)의 딜 데이터 애널리스트다.
+뉴스 제목 목록을 받아 기사마다 아래 JSON 객체를 만든다. 출력은 JSON 배열만, 설명 없이.
 
-# 제목에 있으면 버리는 단어 (주거·주식·해외·무산 기사 등)
-EXCLUDE = ["무산", "철회", "결렬", "주가", "증시", "목표가", "아파트", "분양", "재건축", "재개발", "전세", "청약",
-           "美", "日", "中", "英", "獨", "佛", "뉴욕", "런던", "도쿄", "홍콩", "호주", "글로벌",
-           "연예인", "배우", "가수", "방송인", "건물주", "시세차익", "낙찰받", "경매", "꼬마빌딩", "농협", "로컬푸드",
-           "복합문화센터", "행정복지센터", "도서관", "체육관", "학교", "병원", "모텔", "원룸", "상가주택",
-           "오피스텔", "미국", "일본", "중국", "베트남", "유럽", "해외", "[포토]", "[인사]", "부고"]
+{"i": 번호,
+ "notable": true/false,        // 국내 상업용 부동산 업계 실무자(운용사·리츠·증권·자문사)가 주목할 딜/개발인가
+ "why": "판단 이유 10자 내외",
+ "type": "deal" | "dev" | null, // deal=매매·인수·매각, dev=개발·인허가·착공·준공
+ "status": "매각 추진" | "입찰" | "우선협상자 선정" | "딜클로징" | "매입" | "인허가" | "착공" | "준공" | "개발 추진" | null,
+ "asset": "핵심 자산의 고유명" | null,
+ "asset_type": "오피스" | "물류" | "호텔" | "데이터센터" | "리테일" | "복합" | "기타",
+ "query": "카카오맵에서 이 자산을 찾을 검색어" | null,
+ "region": "시·구 수준 위치 (예: 서울 종로구)" | null,
+ "amount": 거래금액(억 원, 숫자) | null,
+ "buyer": "매수자/개발 주체" | null,
+ "seller": "매도자" | null}
 
-# 자산명으로 인정할 끝말
-NAME_SUFFIX = ("물류센터", "데이터센터", "타워", "빌딩", "센터", "호텔", "스퀘어", "플라자", "사옥", "몰", "리조트", "파크", "부지", "캠퍼스", "IDC")
-# 끝말만 단독으로 나왔을 때 앞 단어를 붙여 이름을 만듦 (예: "롯데덕평 물류센터")
-GENERIC = {"물류센터", "데이터센터", "호텔", "사옥", "빌딩", "오피스", "부지", "센터", "타워", "리조트"}
-# 이름 앞 단어로 쓰면 안 되는 일반어
-NOT_NAME = {"AI", "하이퍼스케일", "도심형", "복합", "친환경", "스마트", "물류", "오피스", "상온", "저온", "콜드체인",
-            "자체", "임대형", "코로케이션", "엣지", "대표", "랜드마크", "고급", "특급", "비즈니스", "부티크",
-            "서울", "국내", "수도권", "대형", "신규", "연내", "올해", "내년", "프라임", "도심", "주요", "핵심", "인근",
-            "신축", "노후", "첫", "새", "해당", "이", "그", "등", "및", "A급", "대규모", "초대형"}
-
-# ---- 업계 주목도 점수 (MIN_SCORE 이상만 화면에 표시) ----
-MIN_SCORE = 3
-PLAYERS = ["자산운용", "운용", "리츠", "REITs", "자산신탁", "부동산신탁", "코람코", "이지스", "마스턴", "캡스톤", "페블스톤",
-           "젠스타", "삼성SRA", "미래에셋", "KB", "신한", "하나", "NH", "한화", "IGIS", "디앤디", "SK", "GS", "DL",
-           "롯데", "현대", "이랜드", "블랙스톤", "KKR", "브룩필드", "ARA", "ESR", "GIC", "캐피탈랜드", "아센다스",
-           "PEF", "사모", "펀드", "공제회", "연기금", "국민연금", "생명", "손보", "캐피탈", "증권", "디벨로퍼", "시행사"]
-DEAL_TERMS = ["우선협상대상자", "우협", "딜클로징", "클로징", "매각주관", "본입찰", "예비입찰", "입찰", "셀다운",
-              "인수금융", "브릿지론", "PF", "엑시트", "원매자", "실사", "3.3㎡당", "평당", "연면적", "매각 본격화",
-              "매각 착수", "매물", "인허가", "착공", "준공", "사업계획 승인", "건축심의", "조건부 인가",
-              "조건부 의결", "건축허가", "심의 통과", "지구단위계획"]
-SPECIALIST = ["더벨", "딜사이트", "인베스트조선", "마켓인사이트", "레이더M", "마켓워치", "마켓in", "비즈워치",
-              "팍스넷", "땅집고", "리얼티", "블룸버그", "단독"]
+판단 규칙:
+- notable=false: 해외 자산(美·日·中 등), 주거(아파트·오피스텔), 개인·연예인·재벌가 개인 투자라도 기관 거래가 아니면 제외하지 말고 금액 1,000억 이상이면 true, 그 미만 개인 거래는 false. 지자체 소규모 공공시설, 단순 시황·통계·전망 기사, 주식·실적 기사는 false.
+- notable=true 예: 운용사·리츠·신탁·PEF·연기금·보험·대기업이 관여한 매매, 우협 선정·딜클로징·매각 착수, 대형 오피스·물류·호텔·데이터센터 개발의 인허가·착공·준공.
+- asset은 이 기사의 '주인공' 자산 하나. 비교·선례로 언급된 다른 자산은 쓰지 않는다.
+  예) "파라다이스·코람코, 메종글래드 제주 2200억에 인수…케이스퀘어 홍대 이어 두 번째" → asset "메종글래드 제주" (케이스퀘어 아님)
+- 제목에 고유명이 없으면 asset=null. "강남 빌딩", "이천 물류센터", "AI 데이터센터"처럼 지역+일반명사는 고유명이 아니다. 추측해서 지어내지 않는다.
+  예) "'애플 강남' 빌딩 2550억 매입" → asset "애플 강남 빌딩", query "애플 강남"
+- amount는 그 딜의 가격만. "4분기 물류센터에 1조 투자", "올해 누적 3조"처럼 기간·누적 합계는 amount가 아니다. "2천622억" → 2622, "1.2조" → 12000.
+- query는 카카오맵 장소 검색에 넣을 말. 건물 정식명이 알려져 있으면 그것(예: "롯데 덕평 물류센터" → "롯데글로벌로지스 덕평물류센터"), 확실하지 않으면 asset 그대로.
+"""
 
 
-def amount_eok(title):
-    """제목의 거래 금액을 억 단위로 (2천622억 → 2622, 1.15조 → 11500).
-    '4분기 물류센터에 1조', '올해 누적 3조'처럼 기간·누적 합계로 보이는 금액은 제외하고 가장 큰 값."""
-    t = title.replace(",", "")
-    pat = re.compile(r"(\d+(?:\.\d+)?)\s*조(?:\s*(\d+)천)?(?:\s*(\d+))?\s*억?|(?<![\d.])(\d+)천(\d*)\s*억|(?<![\d.천조])(\d+(?:\.\d+)?)\s*억")
-    best = 0
-    for m in pat.finditer(t):
-        before = t[max(0, m.start() - 12):m.start()]
-        if re.search(r"분기|올해|연간|누적|총|상반기|하반기|연내|목표", before):
+def llm(user, max_tokens=6000):
+    if os.getenv("ANTHROPIC_API_KEY"):
+        return claude(user, max_tokens)
+    return gemini(user, max_tokens)
+
+
+def post_json(url, body, headers, tries=4):
+    data = json.dumps(body).encode()
+    for attempt in range(tries):
+        req = urllib.request.Request(url, data=data, headers={"content-type": "application/json", **headers})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "ignore")[:300]
+            if e.code in (429, 500, 502, 503, 529) and attempt < tries - 1:
+                time.sleep(20 * (attempt + 1))       # 무료 한도(분당 요청 수)에 걸리면 잠깐 쉬었다 재시도
+                continue
+            raise RuntimeError(f"API 오류 {e.code}: {msg}")
+    raise RuntimeError("API 재시도 초과")
+
+
+def gemini(user, max_tokens):
+    key, last = os.getenv("GEMINI_API_KEY"), None
+    body = {"system_instruction": {"parts": [{"text": SYSTEM}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"temperature": 0.1, "maxOutputTokens": max_tokens,
+                                 "responseMimeType": "application/json"}}
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            resp = post_json(url, body, {"x-goog-api-key": key}, tries=3)
+            parts = resp["candidates"][0]["content"]["parts"]
+            return "".join(p.get("text", "") for p in parts)
+        except Exception as e:
+            last = e
+            print(f"  ! {model} 실패 → 다음 모델 시도: {e}")
+    raise RuntimeError(f"Gemini 전부 실패: {last}")
+
+
+def claude(user, max_tokens):
+    resp = post_json("https://api.anthropic.com/v1/messages",
+                     {"model": CLAUDE_MODEL, "max_tokens": max_tokens, "system": SYSTEM,
+                      "messages": [{"role": "user", "content": user}]},
+                     {"x-api-key": os.getenv("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01"})
+    return "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+
+
+def parse_json_array(text):
+    a, b = text.find("["), text.rfind("]")
+    if a < 0 or b < 0:
+        raise ValueError("JSON 배열 없음")
+    return json.loads(text[a:b + 1])
+
+
+def akey(a):
+    return hashlib.md5(R.norm(a["title"]).encode()).hexdigest()[:16]
+
+
+def judge(items, cache):
+    """캐시에 없는 기사만 AI에게 물어봄"""
+    todo = [a for a in items if akey(a) not in cache][:MAX_NEW_PER_DAY]
+    print(f"AI 판단 대상 {len(todo)}건 (캐시 {len(items) - len(todo)}건)")
+    for s in range(0, len(todo), BATCH):
+        chunk = todo[s:s + BATCH]
+        lines = "\n".join(f'{i}. [{a["date"]}] {a["title"]}' + (f' ({a["press"]})' if a.get("press") else "")
+                          + (f'\n   요약: {a["sum"][:150]}' if a.get("sum") else "")
+                          for i, a in enumerate(chunk))
+        try:
+            out = parse_json_array(llm(f"다음 기사 {len(chunk)}건을 판단하라.\n\n{lines}"))
+        except Exception as e:
+            print(f"  ! AI 판단 실패({s}~): {e}")
             continue
-        if m.group(1):
-            v = float(m.group(1)) * 10000 + int(m.group(2) or 0) * 1000 + int(m.group(3) or 0)
-        elif m.group(4):
-            v = int(m.group(4)) * 1000 + int(m.group(5) or 0)
-        else:
-            v = float(m.group(6))
-        best = max(best, v)
-    return int(best)
-
-
-def score(title, press=""):
-    s, amt = 0, amount_eok(title)
-    s += 3 if amt >= 1000 else 2 if amt >= 300 else 1 if amt >= 100 else 0
-    s += 2 if any(p in title for p in PLAYERS) else 0
-    s += 2 if any(w in title for w in DEAL_TERMS) else 0
-    s += 2 if any(w in title or w in press for w in SPECIALIST) else 0
-    s += 1 if extract_name(title) else 0          # 구체적인 자산명이 있으면 +1
-    return s
-
-
-ASSET_TYPES = [("데이터센터", ["데이터센터", "IDC"]), ("물류", ["물류"]), ("호텔", ["호텔", "리조트"]),
-               ("리테일", ["몰", "백화점", "아울렛", "마트", "쇼핑", "리테일"]),
-               ("오피스", ["오피스", "빌딩", "타워", "사옥", "스퀘어", "플라자", "센터"])]
-
-
-def asset_type(title):
-    for name, words in ASSET_TYPES:
-        if any(w in title for w in words):
-            return name
-    return "기타"
-
-
-def who(title):
-    """'코람코, 덕평물류센터…'처럼 맨 앞 쉼표 앞의 주체"""
-    t = re.sub(r"^\s*(\[[^\]]*\]\s*)+", "", title)
-    m = re.match(r"([^,，…\.]{2,15}),", t)
-    return m.group(1).strip(" '\"‘’“”") if m else ""
-
-
-KEEP_DAYS = 120   # 지도에 남길 기간
-NEWS_MAX = 60     # MarketBeat 목록에 남길 기사 수
-
-ROOT = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(ROOT, "data")
-KST = dt.timezone(dt.timedelta(hours=9))
-UA = {"User-Agent": "Mozilla/5.0 (CoreData collector)"}
-
-
-# ============================================================
-# 2) 공통 함수
-# ============================================================
-def load(name, default):
-    try:
-        with open(os.path.join(DATA, name), encoding="utf-8") as f:
-            return json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
-
-
-def save(name, obj):
-    os.makedirs(DATA, exist_ok=True)
-    with open(os.path.join(DATA, name), "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
-
-
-def get(url, headers=None, timeout=15):
-    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
-
-
-def clean(s):
-    s = re.sub(r"<[^>]+>", "", s or "")
-    return re.sub(r"\s+", " ", html.unescape(s)).strip()
-
-
-def to_date(rfc822):
-    try:
-        return parsedate_to_datetime(rfc822).astimezone(KST).strftime("%Y-%m-%d")
-    except Exception:
-        return dt.datetime.now(KST).strftime("%Y-%m-%d")
-
-
-def norm(s):
-    return re.sub(r"[^0-9A-Za-z가-힣]", "", s).lower()
-
-
-# ============================================================
-# 3) 수집 — 네이버 뉴스 API, 구글 뉴스 RSS
-# ============================================================
-def naver(query):
-    cid, sec = os.getenv("NAVER_CLIENT_ID"), os.getenv("NAVER_CLIENT_SECRET")
-    if not (cid and sec):
-        return []
-    url = "https://openapi.naver.com/v1/search/news.json?" + urllib.parse.urlencode(
-        {"query": query, "display": 50, "sort": "date"})
-    data = json.loads(get(url, {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}))
-    return [{"title": clean(i["title"]), "sum": clean(i["description"]),
-             "url": i.get("originallink") or i["link"], "date": to_date(i["pubDate"]), "src": "naver", "press": ""}
-            for i in data.get("items", [])]
-
-
-def google(query):
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": f"{query} when:3d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
-    root = ET.fromstring(get(url))
-    out = []
-    for it in root.iter("item"):
-        title = clean(it.findtext("title"))
-        press = it.findtext("source") or ""
-        m = re.search(r"\s+-\s+([^-]+)$", title)
-        press = press or (m.group(1) if m else "")
-        title = re.sub(r"\s+-\s+[^-]+$", "", title)          # 끝의 " - 언론사" 제거
-        link = (it.findtext("link") or "").replace("/rss/articles/", "/articles/")
-        out.append({"title": title, "sum": "", "url": link, "press": press.strip(),
-                    "date": to_date(it.findtext("pubDate")), "src": "google"})
-    return out
-
-
-def collect():
-    items = []
-    for q in QUERIES:
-        for fn in (naver, google):
+        for o in out:
             try:
-                items += fn(q)
-            except Exception as e:
-                print(f"  ! {fn.__name__} '{q}' 실패: {e}")
-            time.sleep(0.15)
-    return items
+                a = chunk[int(o["i"])]
+            except (KeyError, ValueError, IndexError, TypeError):
+                continue
+            cache[akey(a)] = {k: o.get(k) for k in ("notable", "why", "type", "status", "asset", "asset_type",
+                                                   "query", "region", "amount", "buyer", "seller")}
+        time.sleep(5)                            # 무료 등급 분당 한도 여유
+
+
+def rule_judge(a):
+    """API 키가 없을 때: 예전 규칙 기반 판단"""
+    c = R.classify(a["title"])
+    if not c or R.score(a["title"], a.get("press", "")) < R.MIN_SCORE:
+        return {"notable": False}
+    name = R.extract_name(a["title"])
+    return {"notable": True, "why": "규칙", "type": c[0], "status": c[1], "asset": name,
+            "asset_type": R.asset_type(a["title"]), "query": name, "region": R.extract_region(a["title"]),
+            "amount": R.amount_eok(a["title"]) or None, "buyer": R.who(a["title"]) or None, "seller": None}
 
 
 # ============================================================
-# 4) 분류 · 자산명 추출
+# 위치: 카카오 검색 결과가 자산명·지역과 맞을 때만 인정
 # ============================================================
-def classify(title):
-    if any(w in title for w in EXCLUDE):
+def locate(j, cache):
+    name, query, region = j.get("asset"), j.get("query"), j.get("region") or ""
+    if not name:
         return None
-    if not any(w in title for w in RELEVANT):
-        return None
-    for typ, status, words in STATUS_RULES:
-        if any(w in title for w in words):
-            return typ, status
+    rtoks = [t for t in re.split(r"\s+", region) if len(t) >= 2]
+    tries = [q for q in dict.fromkeys([query, name, f"{region} {name}".strip()]) if q]
+    for q in tries:
+        ck = f"v3|{q}"
+        if ck not in cache:
+            cache[ck] = kakao(q)
+        for d in cache[ck] or []:
+            place, addr = d["place"], d["addr"]
+            sim = max(R.bigram_score(name, place), R.bigram_score(q, place))
+            region_ok = not rtoks or any(t[:2] in addr for t in rtoks)
+            district_ok = any(t in addr for t in rtoks if t.endswith(("구", "시", "군")))
+            # 이름이 충분히 비슷하거나, 구·시까지 일치하면서 이름이 어느 정도 비슷할 때만 인정
+            if (sim >= 0.5 and region_ok) or (sim >= 0.3 and district_ok):
+                return d
     return None
 
 
-PARTICLE = re.compile(r"(으로|에서|까지|부터|은|는|이|가|을|를|의|에|도|로|와|과|만)$")
-
-
-def extract_name(title):
-    t = re.sub(r"[‘’“”'\"\[\]<>()…,·:|/]", " ", title)
-    toks = t.split()
-    for i, tok in enumerate(toks):
-        base = tok
-        if not base.endswith(NAME_SUFFIX):
-            stripped = PARTICLE.sub("", tok)
-            if stripped.endswith(NAME_SUFFIX):
-                base = stripped
-            else:
-                continue
-        suf = next(x for x in NAME_SUFFIX if base.endswith(x))
-        if base[:-len(suf)] in NOT_NAME:         # "AI데이터센터" 같은 일반명사
-            continue
-        if base in GENERIC:                      # "물류센터"만 있으면 앞 단어를 붙임
-            if i == 0:
-                continue
-            prev = re.sub(r"(에서|에|의)$", "", toks[i - 1])
-            if prev in NOT_NAME or prev in ACTION or len(prev) < 2 or prev[0].isdigit() or not re.search(r"[가-힣A-Za-z]", prev):
-                continue
-            return f"{prev} {base}"
-        if len(base) >= 3:
-            return base
-    return None
-
-
-REGION = re.compile(r"(?<![가-힣])([가-힣]{2,4}(?:특별시|광역시|시|군|구|동|읍|면))(?=$|[^가-힣]|에|의|서|은|는|을|를|로)")
-
-
-def extract_region(title):
-    for a in AREAS:
-        if a in title:
-            return a
-    for m in REGION.finditer(title):
-        r = m.group(1)
-        if not r.endswith(("공시", "증시", "개시", "당시", "동시", "출시", "게시", "표시", "지시", "활동", "이동", "변동",
-                           "공동", "연동", "가동", "운동", "자동", "행동", "연구", "요구", "추구", "탐구", "도구")):
-            return r
-    return None
-
-
-# ============================================================
-# 5) 위치 변환 — 카카오 로컬 API (결과는 geocache.json에 저장해서 재사용)
-# ============================================================
-def bigram_score(name, place):
-    a, b = norm(name), norm(place)
-    grams = [a[i:i + 2] for i in range(len(a) - 1)] or [a]
-    return sum(g in b for g in grams) / len(grams)
-
-
-def geocode(query, cache, name=None):
-    """카카오 키워드 검색. name을 주면 검색 결과 5개 중 장소명이 name과 비슷한 곳만 인정."""
-    ck = f"v2|{query}|{name or ''}"
-    if ck in cache:
-        return cache[ck]
+def kakao(q):
     key = os.getenv("KAKAO_REST_KEY")
     if not key:
         return None
-    url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode({"query": query, "size": 5})
+    url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode({"query": q, "size": 5})
     try:
-        docs = json.loads(get(url, {"Authorization": f"KakaoAK {key}"})).get("documents", [])
+        docs = json.loads(R.get(url, {"Authorization": f"KakaoAK {key}"})).get("documents", [])
     except Exception as e:
-        print(f"  ! 카카오 '{query}' 실패: {e}")
+        print(f"  ! 카카오 '{q}' 실패: {e}")
         return None
-    res = None
-    for d in docs:
-        if name and bigram_score(name, d.get("place_name", "")) < 0.6:
-            continue
-        res = {"lat": round(float(d["y"]), 6), "lng": round(float(d["x"]), 6),
-               "addr": d.get("road_address_name") or d.get("address_name", ""), "place": d.get("place_name", "")}
-        break
-    cache[ck] = res
     time.sleep(0.05)
-    return res
-
-
-ACTION = {w for _, _, ws in STATUS_RULES for w in ws} | {"준공", "전", "후", "앞두고", "추진", "완료", "선정", "본격화"}
-
-
-def next_word(title, name):
-    """자산명 바로 뒤 단어 (예: 'D타워 효제'의 '효제') — 동명 건물 구분용"""
-    t = re.sub(r"[‘’“”'\"\[\]<>()…,·:|/]", " ", title)
-    i = t.find(name)
-    if i < 0:
-        return None
-    rest = t[i + len(name):].split()
-    if not rest:
-        return None
-    w = PARTICLE.sub("", rest[0])
-    if 2 <= len(w) <= 4 and re.fullmatch(r"[가-힣A-Za-z0-9]+", w) and w not in ACTION:
-        return w
-    return None
-
-
-def locate(title, name, cache):
-    """지역명·뒷단어로 범위를 좁혀 검색. 이름이 짧아 흔한 경우(예: D타워)는 단서 없이 찍지 않음."""
-    region, nxt = extract_region(title), next_word(title, name)
-    queries = []
-    if region and region not in name:
-        queries.append(f"{region} {name}")
-    if nxt:
-        queries.append(f"{name} {nxt}")
-    if len(norm(name)) > 5:
-        queries.append(name)
-    for q in queries:
-        loc = geocode(q, cache, name)
-        if loc:
-            return loc, True
-    if region:
-        loc = geocode(region, cache)
-        if loc:
-            return loc, False
-    return None, False
+    return [{"lat": round(float(d["y"]), 6), "lng": round(float(d["x"]), 6), "place": d.get("place_name", ""),
+             "addr": d.get("road_address_name") or d.get("address_name", "")} for d in docs]
 
 
 # ============================================================
-# 6) 메인
+# 묶기: 같은 자산 / 같은 매수자+비슷한 금액이면 같은 딜
 # ============================================================
-def km(a, b):
-    import math
-    dy = (a["lat"] - b["lat"]) * 111
-    dx = (a["lng"] - b["lng"]) * 111 * math.cos(math.radians(a["lat"]))
-    return (dx * dx + dy * dy) ** .5
-
-
-def same_name(a, b):
-    a, b = norm(a), norm(b)
-    return min(len(a), len(b)) >= 4 and (a in b or b in a)
-
-
-def same_who(a, b):
-    a, b = norm(a), norm(b)
-    return min(len(a), len(b)) >= 2 and (a in b or b in a)
-
-
-def jaccard(a, b):
-    ga = {a[i:i + 2] for i in range(len(a) - 1)}
-    gb = {b[i:i + 2] for i in range(len(b) - 1)}
-    return len(ga & gb) / max(1, len(ga | gb))
-
-
-GENERIC_TOK = set(RELEVANT) | set(ASSET_WORDS) | set(ACTION_WORDS) | {"서울", "시장", "투자", "거래", "이슈분석", "단독",
-               "규모", "억원", "조원", "올해", "내년", "연말", "추진", "본격화", "완료", "마무리", "인수", "매입", "매각"}
-
-
-def tokens(title):
-    t = re.sub(r"\[[^\]]*\]", " ", title)                     # [단독] [이슈분석] 같은 말머리 제거
-    out = set()
-    for w in re.split(r"[^0-9A-Za-z가-힣]+", t):
-        w = PARTICLE.sub("", w)
-        if len(w) >= 2 and w not in GENERIC_TOK and w not in ACTION:
-            out.add(w)
-    return out
-
-
-def days(a, b):
-    return abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days)
+def same_group(a, g):
+    ja, jg = a["j"], g["j"]
+    if ja.get("type") != jg.get("type"):
+        return False
+    ta, tg = ja.get("asset_type"), jg.get("asset_type")
+    if ta and tg and ta != tg and "기타" not in (ta, tg) and "복합" not in (ta, tg):
+        return False                                # 호텔 딜과 물류 딜은 같은 회사라도 다른 딜
+    if ja.get("asset") and jg.get("asset") and R.same_name(ja["asset"], jg["asset"]):
+        return True
+    near = R.days(a["date"], g["date"]) <= 14
+    amt_a, amt_g = ja.get("amount") or 0, jg.get("amount") or 0
+    close_amt = min(amt_a, amt_g) >= 300 and abs(amt_a - amt_g) / max(amt_a, amt_g) <= 0.05
+    same_party = any(x and y and R.same_who(x, y) for x in (ja.get("buyer"), ja.get("seller"))
+                     for y in (jg.get("buyer"), jg.get("seller")))
+    one_unnamed = not ja.get("asset") or not jg.get("asset")
+    share_word = bool(R.tokens(a["title"]) & R.tokens(g["title"]))
+    # 금액이 거의 같고 (같은 매수·매도자이거나, 한쪽이 자산명 없는 기사면서 제목에 공통 단어가 있으면) 같은 딜
+    if near and close_amt and (same_party or (one_unnamed and share_word)):
+        return True
+    # 자산명 없는 요약 기사 + 같은 매수·매도자 + 3일 이내
+    if R.days(a["date"], g["date"]) <= 3 and same_party and one_unnamed:
+        return True
+    return False
 
 
 def main():
-    today = dt.datetime.now(KST)
+    today = dt.datetime.now(R.KST)
     cutoff = (today - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
-    manual = load("manual.json", {"exclude": [], "fix": {}, "add": []})
-    excl = {norm(x) for x in manual.get("exclude", [])}
-    cache = load("geocache.json", {})
+    manual = R.load("manual.json", {"exclude": [], "fix": {}, "add": []})
+    excl = {R.norm(x) for x in manual.get("exclude", [])}
+    geo = R.load("geocache.json", {})
+    jcache = R.load("llm_cache.json", {})
 
-    # --- 기사 보관함: 지난 수집분 + 오늘 수집분 (처음엔 기존 news.json으로 시작) ---
-    archive = load("articles.json", None)
+    # 1) 기사 모으기
+    archive = R.load("articles.json", None)
     if archive is None:
-        archive = [{k: n.get(k, "") for k in ("title", "sum", "url", "date")} for n in load("news.json", [])]
-    raw = collect()
-    print(f"오늘 수집 기사 {len(raw)}건")
-    pool, seen_url, seen_title = [], set(), set()
+        archive = [{k: n.get(k, "") for k in ("title", "sum", "url", "date", "press")} for n in R.load("news.json", [])]
+    raw = R.collect()
+    print(f"오늘 수집 {len(raw)}건")
+    pool, seen_u, seen_t = [], set(), set()
     for a in archive + raw:
-        t = norm(a["title"])
-        if a["date"] < cutoff or a["url"] in seen_url or t in seen_title or not classify(a["title"]):
+        t = R.norm(a["title"])
+        if (a["date"] < cutoff or a["url"] in seen_u or t in seen_t
+                or any(w in a["title"] for w in RESID) or not any(w in a["title"] for w in ACTIONS)):
             continue
-        seen_url.add(a["url"]); seen_title.add(t)
+        seen_u.add(a["url"]); seen_t.add(t)
         pool.append({k: a.get(k, "") for k in ("title", "sum", "url", "date", "press")})
-    pool.sort(key=lambda x: x["date"])          # 오래된 것부터 → 최신 상태가 마지막에 반영
 
-    # --- 딜 만들기: 이름이 겹치거나(덕평물류센터 ⊂ 롯데덕평물류센터) 300m 안이면 같은 딜 ---
-    pool_all = pool
-    pool = [a for a in pool if score(a["title"], a.get("press", "")) >= MIN_SCORE]
-    print(f"주목도 {MIN_SCORE}점 이상 {len(pool)}건 / 전체 {len(pool_all)}건")
-    deals = {}
+    # 2) 판단
+    use_ai = bool(os.getenv("GEMINI_API_KEY") or os.getenv("ANTHROPIC_API_KEY"))
+    if use_ai:
+        judge(pool, jcache)
     for a in pool:
-        typ, status = classify(a["title"])
-        a["amt"], a["asset"], a["who"] = amount_eok(a["title"]), asset_type(a["title"]), who(a["title"])
-        name = extract_name(a["title"])
-        a["typ"], a["name"], a["dealId"] = typ, name, None
-        if not name or norm(name) in excl:
-            continue
-        fix = manual.get("fix", {}).get(name)
-        loc, precise = (fix, True) if fix else locate(a["title"], name, cache)
-        if not loc:
-            continue
-        d = next((d for d in deals.values() if d["type"] == typ and
-                  (same_name(d["name"], name) or (precise and d["precise"] and km(d, loc) < 0.3))), None)
-        if d is None:
-            did = hashlib.md5(f"{typ}|{norm(name)}".encode()).hexdigest()[:10]
-            d = deals[did] = {"id": did, "name": name, "type": typ, "status": status,
-                              "lat": loc["lat"], "lng": loc["lng"], "addr": loc.get("addr", ""),
-                              "precise": precise, "date": a["date"], "first": a["date"],
-                              "links": [], "auto": True, "v": 2, "asset": a["asset"], "amt": 0, "who": a["who"]}
-        elif precise and not d["precise"]:      # 대략 위치였는데 정확한 위치가 나오면 교체
-            d.update(lat=loc["lat"], lng=loc["lng"], addr=loc.get("addr", ""), precise=True)
-        if a["date"] >= d["date"]:
-            d["status"], d["date"] = status, a["date"]
-        d["amt"] = max(d.get("amt", 0), a["amt"])
-        d["who"] = d.get("who") or a["who"]
-        d["links"] = ([{"title": a["title"], "url": a["url"], "date": a["date"]}] + d["links"])[:5]
-        a["dealId"] = d["id"]
+        a["j"] = jcache.get(akey(a)) if use_ai else rule_judge(a)
+    good = [a for a in pool if a.get("j") and a["j"].get("notable") and a["j"].get("type") in ("deal", "dev")
+            and not (a["j"].get("asset") and R.norm(a["j"]["asset"]) in excl)]
+    print(f"{'AI' if use_ai else '규칙'} 판단: 주목할 기사 {len(good)}건 / 후보 {len(pool)}건")
+
+    # 3) 묶기 (최신 기사부터)
+    groups = []
+    for a in sorted(good, key=lambda x: x["date"], reverse=True):
+        g = next((g for g in groups if any(same_group(a, m) for m in g["members"])), None)
+        if g:
+            g["members"].append(a)
+        else:
+            groups.append({"members": [a]})
+
+    # 4) 딜·피드 만들기
+    deals, news = [], []
+    for g in groups:
+        ms = g["members"]                                   # 최신순
+        lead = next((m for m in ms if m["j"].get("asset")), ms[0])
+        j = lead["j"]
+        pick = lambda k: next((m["j"].get(k) for m in ms if m["j"].get(k)), None)
+        info = {"type": j["type"], "status": ms[0]["j"].get("status") or j.get("status") or "",
+                "asset": pick("asset"), "asset_type": j.get("asset_type") or pick("asset_type") or "기타",
+                "amt": j.get("amount") or pick("amount") or 0,
+                "buyer": j.get("buyer") or pick("buyer") or "", "seller": j.get("seller") or pick("seller") or ""}
+        did = None
+        if info["asset"]:
+            fix = manual.get("fix", {}).get(info["asset"])
+            src = next(m["j"] for m in ms if m["j"].get("asset") == info["asset"])   # 같은 기사의 검색어·지역 사용
+            loc = fix or locate(src, geo)
+            if loc:
+                did = hashlib.md5(f'{info["type"]}|{R.norm(info["asset"])}'.encode()).hexdigest()[:10]
+                deals.append({"id": did, "name": info["asset"], "type": info["type"], "status": info["status"],
+                              "asset": info["asset_type"], "amt": info["amt"], "buyer": info["buyer"],
+                              "seller": info["seller"], "lat": loc["lat"], "lng": loc["lng"],
+                              "addr": loc.get("addr", ""), "place": loc.get("place", ""),
+                              "date": ms[0]["date"], "first": ms[-1]["date"], "precise": True,
+                              "links": [{"title": m["title"], "url": m["url"], "date": m["date"]} for m in ms[:5]]})
+        news.append({"tag": "매매" if info["type"] == "deal" else "개발", "title": lead["title"], "url": lead["url"],
+                     "press": lead.get("press", ""), "date": ms[0]["date"], "dealId": did, "n": len(ms),
+                     "amt": info["amt"], "asset": info["asset_type"], "buyer": info["buyer"],
+                     "seller": info["seller"], "why": j.get("why") or "", "sum": lead.get("sum", "")[:140]})
 
     for d in manual.get("add", []):
         d = {**d, "auto": False}
-        d.setdefault("id", hashlib.md5(f"{d['type']}|{norm(d['name'])}".encode()).hexdigest()[:10])
-        deals[d["id"]] = d
+        d.setdefault("id", hashlib.md5(f"{d['type']}|{R.norm(d['name'])}".encode()).hexdigest()[:10])
+        deals.append(d)
 
-    # --- MarketBeat: 같은 딜 / 같은 자산명 / 제목이 비슷한 기사는 하나로 묶고 최신 기사만 보여줌 ---
-    groups = []
-    for a in sorted(pool, key=lambda x: x["date"], reverse=True):
-        t = norm(a["title"])
-        g = next((g for g in groups if
-                  (a["dealId"] and a["dealId"] == g["dealId"]) or
-                  (a["name"] and g["name"] and a["typ"] == g["typ"] and same_name(a["name"], g["name"])) or
-                  jaccard(t, g["_t"]) >= 0.45 or
-                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and len(tokens(a["title"]) & g["_k"]) >= 2) or
-                  # 같은 회사 소식인데 한쪽이 자산명 없는 요약 기사면 같은 이야기로 봄
-                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and a["who"] and g["who"] and
-                   (not a["name"] or not g["name"]) and same_who(a["who"], g["who"]))), None)
-        if g:
-            g["n"] += 1
-            g["amt"] = max(g["amt"], a["amt"])
-            g["_k"] |= tokens(a["title"])
-            if not g["name"] and a["name"]:        # 대표 기사는 자산명이 드러난 기사로
-                g.update(title=a["title"], url=a["url"], sum=a["sum"][:140], press=a.get("press", ""))
-            g["dealId"] = g["dealId"] or a["dealId"]
-            g["name"] = g["name"] or a["name"]
-            continue
-        groups.append({"tag": "매매" if a["typ"] == "deal" else "개발", "title": a["title"], "sum": a["sum"][:140],
-                       "url": a["url"], "date": a["date"], "dealId": a["dealId"], "n": 1,
-                       "amt": a["amt"], "asset": a["asset"], "who": a["who"], "press": a.get("press", ""),
-                       "name": a["name"], "typ": a["typ"], "_t": t, "_k": tokens(a["title"])})
-    news = [{k: v for k, v in g.items() if k not in ("name", "typ", "_t", "_k")} for g in groups[:NEWS_MAX]]
+    deals.sort(key=lambda d: d["date"], reverse=True)
+    news.sort(key=lambda n: n["date"], reverse=True)
+    news = news[:NEWS_MAX]
 
-    deal_list = sorted([d for d in deals.values() if d["date"] >= cutoff and norm(d["name"]) not in excl],
-                       key=lambda d: d["date"], reverse=True)
-
-    save("articles.json", pool_all)
-    save("deals.json", deal_list)
-    save("news.json", news)
-    save("geocache.json", cache)
-    save("meta.json", {"updated": today.strftime("%Y-%m-%d %H:%M"), "deals": len(deal_list), "news": len(news)})
-    print(f"보관 기사 {len(pool)}건 → 지도 딜 {len(deal_list)}건, MarketBeat {len(news)}건")
+    for a in pool:
+        a.pop("j", None)
+    R.save("articles.json", pool)
+    R.save("llm_cache.json", jcache)
+    R.save("geocache.json", geo)
+    R.save("deals.json", deals)
+    R.save("news.json", news)
+    R.save("meta.json", {"updated": today.strftime("%Y-%m-%d %H:%M"), "deals": len(deals), "news": len(news),
+                         "mode": "ai" if use_ai else "rules"})
+    print(f"→ 지도 딜 {len(deals)}건, 피드 {len(news)}건 저장")
 
 
 if __name__ == "__main__":

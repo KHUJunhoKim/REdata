@@ -1,92 +1,57 @@
-# CoreData — 매일 자동 수집되는 부동산 거래·개발 지도
+# REdata — 상업용 부동산 딜 지도
 
-매일 오전 7시에 네이버 뉴스와 구글 뉴스에서 오피스·물류센터·호텔·데이터센터 매매/개발 기사를 모읍니다.
-모은 기사를 매매거래·개발로 분류하고 위치를 찾아 지도에 표시합니다. 서버 없이 GitHub만으로 무료로 돌아갑니다.
+매일 오전 7시에 뉴스를 모으고, **AI(무료 Gemini)가 제목을 읽어** 업계에서 주목할 만한 매매·개발만 골라 지도와 피드에 띄웁니다.
+지도 아래에는 국내외 금리·환율 지표가 붙습니다. 서버 없이 GitHub만으로 무료로 돌아갑니다.
 
 ```
-index.html                  지도 + MarketBeat 화면
-collect.py                  수집 · 분류 · 위치 변환 스크립트
-data/deals.json             지도에 찍히는 딜 (자동 생성)
-data/news.json              MarketBeat 기사 목록 (자동 생성)
-data/meta.json              마지막 업데이트 시각 (자동 생성)
-data/geocache.json          위치 검색 결과 저장 (API 호출 절약)
-data/manual.json            직접 수정용: 제외 / 좌표 수정 / 수동 추가
+index.html                  화면
+collect.py                  수집 → AI 판단 → 묶기 → 위치 찾기
+rules.py                    AI 키가 없을 때 쓰는 예전 규칙 기반 판단 (collect.py가 불러 씀)
+macro.py                    금리·환율 지표 수집
+data/                       자동 생성되는 결과 (manual.json만 직접 수정)
 .github/workflows/daily.yml 매일 자동 실행 설정
 ```
 
----
+## 필요한 키 (모두 무료)
 
-## 1. API 키 발급 (무료)
+| GitHub Secret 이름 | 어디서 | 용도 |
+|---|---|---|
+| `KAKAO_REST_KEY` | developers.kakao.com → 앱 → REST API 키 (카카오맵 사용 ON) | 위치 찾기 |
+| `GEMINI_API_KEY` | aistudio.google.com → Get API key | 기사 판단 (무료 등급) |
+| `ECOS_KEY` | ecos.bok.or.kr → Open API → 인증키 신청 | 국내 금리·환율 |
 
-**네이버 검색 API**
-1. developers.naver.com → Application → 애플리케이션 등록
-2. 사용 API: **검색** 선택, 환경: WEB(URL은 `http://localhost` 아무거나)
-3. 발급된 **Client ID**, **Client Secret** 메모
+등록 위치: 저장소 **Settings → Secrets and variables → Actions → New repository secret**
 
-**카카오 로컬 API (위치 찾기)**
-1. developers.kakao.com → 내 애플리케이션 → 애플리케이션 추가
-2. 앱 키 메뉴에서 **REST API 키** 메모
-3. 앱 설정에서 **카카오맵** 사용 설정을 ON (안 켜면 위치 검색이 거부됨)
+- Gemini 무료 등급은 하루·분당 요청 수 한도가 있습니다. 이 프로젝트는 기사 20건씩 묶어서 묻고, 한 번 판단한 기사는 `data/llm_cache.json`에 저장해 다시 묻지 않아서 하루 몇 번만 호출합니다.
+- 무료 등급에서는 보낸 내용(공개 뉴스 제목)이 구글 서비스 개선에 쓰일 수 있습니다.
+- `ANTHROPIC_API_KEY`(유료)를 등록하면 Gemini 대신 Claude로 판단합니다. 선택사항입니다.
+- AI 키가 하나도 없으면 규칙 기반으로 대신 고르며, 화면 하단에 그렇게 표시됩니다.
 
-> 구글 뉴스는 RSS라서 키가 필요 없습니다. 네이버 키가 없으면 구글 뉴스만 수집합니다.
-> 카카오 키가 없으면 위치를 못 찾아서 지도에 점이 안 찍히고, 기사 목록만 채워집니다.
+## 실행
 
-## 2. GitHub에 올리기
+**Actions → daily-collect → Run workflow** → 2~3분 뒤 페이지 새로고침 (Ctrl+F5).
+이후 매일 오전 7시 자동 실행.
 
-1. github.com에서 새 저장소(Public) 생성
-2. 이 폴더의 파일을 전부 업로드합니다.
-   - `.github/workflows/daily.yml`은 숨김 폴더라 드래그로 올릴 때 빠질 수 있습니다.
-   - 빠졌으면 저장소에서 **Add file → Create new file**을 누르고, 파일 이름에 `.github/workflows/daily.yml`을 입력한 뒤 내용을 붙여넣습니다.
-3. **Settings → Secrets and variables → Actions → New repository secret**에서 3개를 등록합니다.
-   - `NAVER_CLIENT_ID`
-   - `NAVER_CLIENT_SECRET`
-   - `KAKAO_REST_KEY`
-4. **Settings → Pages**에서 Source를 `Deploy from a branch`, `main` / `(root)`로 설정합니다.
-   - 몇 분 뒤 `https://아이디.github.io/저장소이름/` 주소가 생깁니다.
+## AI가 판단하는 것
 
-## 3. 첫 실행
+기사마다: 업계 주목도(예/아니오와 이유) · 매매/개발 · 진행 단계 · **핵심 자산 고유명** · 자산 유형 · 거래금액(억) · 매수자 · 매도자 · 카카오 검색어 · 지역
 
-**Actions** 탭에서 `daily-collect`를 고르고 **Run workflow**를 누릅니다. 1~2분 뒤 `data/` 폴더가 채워지고, 페이지를 새로고침하면 지도에 점이 찍힙니다.
-그다음부터는 매일 오전 7시에 자동으로 실행됩니다.
+- 해외·주거·개인 소액 거래·시황 기사는 제외
+- 곁가지로 언급된 다른 자산은 무시 (예: "메종글래드 제주 인수…케이스퀘어 이어" → 메종글래드 제주)
+- 제목에 고유명이 없으면("강남 빌딩") 지어내지 않고 비워 둠 → 지도엔 안 찍히고 피드에만 표시
+- 기간·누적 합계("4분기 1조 투자")는 거래금액으로 보지 않음
 
-> 저장소 설정에서 Actions가 막혀 있으면 Settings → Actions → General → Workflow permissions를 **Read and write**로 바꿉니다.
+판단 기준을 바꾸고 싶으면 `collect.py`의 `SYSTEM` 안내문을 고치면 됩니다.
 
-## 4. 내 PC에서 미리 보기
+## 위치 정확도
 
-`index.html`을 더블클릭하면 보안 정책 때문에 `data/` 파일을 못 읽어서 예시 데이터만 나옵니다. 실제 데이터로 보려면 폴더에서 아래 명령을 실행한 뒤 `http://localhost:8000`을 엽니다.
+카카오 검색 결과 중 **장소명이 자산명과 비슷하고 지역(시·구)도 맞는 곳만** 지도에 찍습니다. 확신이 없으면 찍지 않습니다.
+그래도 틀린 게 있으면 `data/manual.json`으로 고칩니다:
 
-```bash
-python -m http.server 8000
-```
+- `exclude`: 빼고 싶은 자산명 — `["엉뚱한타워"]`
+- `fix`: 좌표 직접 지정 — `{"디타워": {"lat": 37.5703, "lng": 126.9787, "addr": "서울 종로구"}}`
+- `add`: 직접 추가 — `[{"name": "OO빌딩", "type": "deal", "status": "딜클로징", "lat": 37.5, "lng": 127.0, "date": "2026-12-07"}]`
 
-수집도 직접 돌려볼 수 있습니다.
+## 배경지도
 
-```bash
-# Windows PowerShell
-$env:NAVER_CLIENT_ID="..."; $env:NAVER_CLIENT_SECRET="..."; $env:KAKAO_REST_KEY="..."
-python collect.py
-```
-
-## 5. 품질 관리 (중요)
-
-자동 분류는 규칙 기반이라 틀리는 기사가 섞입니다. 일주일에 한두 번 `data/manual.json`만 고쳐 주면 됩니다.
-
-- `exclude`: 잘못 잡힌 자산명을 넣으면 지도에서 빠짐 — `["엉뚱한타워"]`
-- `fix`: 위치가 틀린 자산의 좌표를 직접 지정 — `{"디타워": {"lat": 37.5703, "lng": 126.9787, "addr": "서울 종로구"}}`
-- `add`: 기사로 안 잡힌 딜을 직접 추가 — `[{"name": "OO빌딩", "type": "deal", "status": "딜클로징", "lat": 37.5, "lng": 127.0, "date": "2026-12-07", "precise": true}]`
-
-수집 범위는 `collect.py` 맨 위의 설정에서 바꿉니다. 검색 키워드(`ASSET_WORDS`, `ACTION_WORDS`), 단계 판단 규칙(`STATUS_RULES`), 제외 단어(`EXCLUDE`), 지역명(`AREAS`)을 고치면 됩니다.
-
-## 6. 동작 방식
-
-1. 키워드 조합(자산 6종 × 행위 7종 = 42개)으로 네이버와 구글 뉴스를 검색합니다.
-2. 제목에 제외 단어(아파트, 무산, 주가, 해외 등)가 있으면 버리고, 상업용 부동산 단어가 있는 기사만 남깁니다.
-3. 제목의 단어로 유형과 단계를 정합니다: 딜클로징 > 우선협상자 선정 > 매각 추진 > 매입·매각 / 준공 > 착공 > 인허가 > 개발 추진.
-4. 제목에서 `○○타워`, `○○물류센터` 같은 자산명을 뽑아 "지역명 + 자산명"으로 카카오에서 검색합니다.
-   - 자산명으로 못 찾으면 지역명 위치에 반투명 점("위치 대략")으로 표시합니다.
-5. 같은 자산의 기사는 하나의 딜로 합칩니다. 단계는 가장 최근 기사 기준이고, 관련 기사 링크는 최대 5개까지 카드에 붙습니다.
-6. 120일이 지난 딜은 지도에서 자동으로 빠집니다.
-
-## 7. 배경지도
-
-기본은 키가 필요 없는 Esri 회색 지도입니다. CARTO 지도를 쓰려면 carto.com/basemaps/apikey에서 무료 키를 받아 `index.html`의 `const CARTO_KEY = "";`에 붙여넣습니다.
+기본은 키 없는 Esri 회색 지도. CARTO를 쓰려면 carto.com/basemaps/apikey 무료 키를 `index.html`의 `CARTO_KEY`에 넣습니다.

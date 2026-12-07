@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REdata · 상업용 부동산 딜 레이더</title>
+<title>REdata</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
@@ -21,7 +21,6 @@
   header .wrap{display:flex;align-items:flex-end;gap:16px;padding-top:28px;padding-bottom:22px;flex-wrap:wrap}
   .logo{font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1}
   .logo span{color:#93c5fd}
-  .tagline{font-size:14px;color:#cbd5e1;padding-bottom:3px}
   .upd{margin-left:auto;font-size:13px;color:#94a3b8;padding-bottom:3px}
 
   /* 요약 숫자 */
@@ -65,6 +64,7 @@
   .pill{padding:2px 8px;border-radius:999px;font-weight:600;font-size:11.5px}
   .pill.deal{background:#e0eaff;color:var(--deal)} .pill.dev{background:#efe7ff;color:var(--dev)}
   .amt{font-weight:700;color:var(--ink)}
+  .why{font-size:12px;color:#9ca3af;margin-top:3px}
   .more{color:var(--ink);background:#f1f1ee;border-radius:999px;padding:2px 8px}
   .it a{color:var(--deal);font-weight:600;text-decoration:none;font-size:12px}
   .empty{padding:40px 18px;color:var(--sub);text-align:center}
@@ -76,6 +76,22 @@
   .pp .lk{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);display:grid;gap:4px}
   .pp .lk a{font-size:12px;color:var(--deal);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px;display:block}
 
+  /* 매크로 지표 */
+  .macro{margin-bottom:22px}
+  .macro h2{font-size:17px;margin:0 0 10px;display:flex;align-items:baseline;gap:10px}
+  .macro h2 span{font-size:12px;font-weight:400;color:var(--sub)}
+  .mgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  @media(max-width:960px){.mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:560px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .mc{background:var(--card);padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:2px 8px;align-items:end}
+  .mc .lb{grid-column:1/-1;font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mc .v{font-size:17px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .mc .c{font-size:12px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .mc .c.up{color:#dc2626}.mc .c.dn{color:#2563eb}.mc .c.eq{color:var(--sub)}
+  .mc svg{grid-row:2/4;grid-column:2;width:64px;height:28px}
+  .mc .dt{grid-column:1/-1;font-size:11px;color:#9ca3af}
+  .mempty{background:var(--card);padding:16px;font-size:13px;color:var(--sub);grid-column:1/-1}
+
   footer{font-size:12px;color:var(--sub);padding:0 0 32px;line-height:1.7}
 </style>
 </head>
@@ -83,7 +99,6 @@
 <header>
   <div class="wrap">
     <div class="logo">RE<span>data</span></div>
-    <div class="tagline">상업용 부동산 딜 레이더 · 업계가 주목한 매매·개발만</div>
     <div class="upd" id="upd">불러오는 중…</div>
   </div>
 </header>
@@ -124,7 +139,12 @@
     </div>
   </div>
 
-  <footer id="note">뉴스 자동 수집 결과입니다. 분류·위치·금액은 제목에서 자동 추출해 틀릴 수 있으니 원문을 확인하세요.</footer>
+  <section class="macro">
+    <h2>시장 지표 <span id="mupd"></span></h2>
+    <div class="mgrid" id="macro"><div class="mempty">지표를 불러오는 중…</div></div>
+  </section>
+
+  <footer id="note">뉴스 제목을 AI가 읽고 업계에서 주목할 만한 딜만 골라 자동 정리한 결과입니다. 자산명·금액·위치는 틀릴 수 있으니 원문을 확인하세요.</footer>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -176,8 +196,10 @@ function popupHtml(d){
   return `<div class="pp">
     <span class="pill ${d.type}">${LABEL[d.type]} · ${esc(d.status)}</span>
     <h3>${esc(d.name)}</h3>
-    <p>${[d.asset, d.who, won(d.amt)].filter(Boolean).map(esc).join(" · ")}</p>
-    <p>${esc(d.addr || "")}${d.precise === false ? " (대략 위치)" : ""}</p>
+    <p>${[d.asset, won(d.amt)].filter(Boolean).map(esc).join(" · ")}</p>
+    ${d.buyer ? `<p>${d.type === "dev" ? "사업 주체" : "매수"} ${esc(d.buyer)}</p>` : ""}
+    ${d.seller ? `<p>매도 ${esc(d.seller)}</p>` : ""}
+    <p>${esc(d.addr || "")}</p>
     <p>최근 소식 ${esc(d.date.replace(/-/g, "."))}</p>
     ${lk ? `<div class="lk">${lk}</div>` : ""}
   </div>`;
@@ -213,10 +235,13 @@ function drawFeed(){
       <div class="d"><b>${esc(n.date.slice(8))}</b>${esc(n.date.slice(5,7))}월 ${dow(n.date)}</div>
       <div>
         <div class="tt">${esc(n.title)}</div>
+        ${n.why ? `<div class="why">AI 판단: ${esc(n.why)}</div>` : ""}
         <div class="meta">
           <span class="pill ${t}">${LABEL[t]}</span>
           ${n.asset ? `<span>${esc(n.asset)}</span>` : ""}
           ${n.amt ? `<span class="amt">${esc(won(n.amt))}</span>` : ""}
+          ${n.buyer ? `<span>${t === "dev" ? "주체" : "매수"} ${esc(n.buyer)}</span>` : ""}
+          ${n.seller ? `<span>매도 ${esc(n.seller)}</span>` : ""}
           ${n.press ? `<span>${esc(n.press)}</span>` : ""}
           ${n.n > 1 ? `<span class="more">관련 기사 ${esc(n.n)}건</span>` : ""}
           ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">원문 →</a>` : ""}
@@ -265,12 +290,49 @@ function render(){ const shown = drawMap(); drawFeed(); drawStats(shown); }
   });
 });
 
-/* ---------- 데이터 불러오기 ---------- */
 const getJSON = f => fetch(`data/${f}?t=${Date.now()}`).then(r => { if (!r.ok) throw 0; return r.json(); });
+
+/* ---------- 매크로 지표 ---------- */
+function spark(arr, up){
+  if (!arr || arr.length < 2) return "";
+  const W = 64, H = 28, mn = Math.min(...arr), mx = Math.max(...arr), r = (mx - mn) || 1;
+  const pts = arr.map((v, i) => `${(i / (arr.length - 1) * W).toFixed(1)},${(H - 3 - (v - mn) / r * (H - 6)).toFixed(1)}`).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${up ? "#dc2626" : "#2563eb"}" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+}
+function fmtVal(it){
+  return it.unit === "%" ? `${Number(it.value).toFixed(2)}%`
+       : `${Number(it.value).toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2})}원`;
+}
+function fmtChg(it){
+  const c = Number(it.chg), s = c > 0 ? "+" : "";
+  return it.chg_unit === "%p" ? `${s}${c.toFixed(2)}%p` : `${s}${c.toFixed(2)}%`;
+}
+function drawMacro(m){
+  const box = document.getElementById("macro");
+  if (!m || !m.items || !m.items.length) {
+    box.innerHTML = `<div class="mempty">지표 데이터가 아직 없습니다. (ECOS 키 등록 후 다음 수집 때 표시)</div>`; return;
+  }
+  document.getElementById("mupd").textContent = `전일 대비 · ${m.updated.slice(5).replace("-", ".")} 수집`;
+  box.innerHTML = m.items.map(it => {
+    const c = Number(it.chg), cls = c > 0 ? "up" : c < 0 ? "dn" : "eq";
+    const first = it.spark && it.spark.length ? it.spark[0] : it.value;
+    return `<div class="mc" title="${esc(it.label)} · 기준일 ${esc(it.date)}">
+      <div class="lb">${esc(it.label)}</div>
+      <div class="v">${esc(fmtVal(it))}</div>
+      ${spark(it.spark, Number(it.value) >= Number(first))}
+      <div class="c ${cls}">${esc(fmtChg(it))}</div>
+      <div class="dt">${esc(String(it.date).slice(5).replace("-", "."))} 기준</div>
+    </div>`;
+  }).join("");
+}
+getJSON("macro.json").then(drawMacro).catch(() => drawMacro(null));
+
+/* ---------- 데이터 불러오기 ---------- */
 Promise.all([getJSON("deals.json"), getJSON("news.json"), getJSON("meta.json").catch(() => null)])
   .then(([d, n, meta]) => {
     if (!d.length && !n.length) throw 0;
     DEALS = d; NEWS = n;
+    if (meta && meta.mode === "rules") document.getElementById("note").textContent = "AI 키가 없어 규칙 기반으로 고른 결과입니다. 정확도가 낮을 수 있습니다.";
     document.getElementById("upd").textContent = meta ? `업데이트 ${meta.updated.slice(5).replace("-", ".")}` : "";
     render();
   })
