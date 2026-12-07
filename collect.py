@@ -54,6 +54,9 @@ RELEVANT = ["오피스", "빌딩", "타워", "물류", "호텔", "데이터센�
 
 # 제목에 있으면 버리는 단어 (주거·주식·해외·무산 기사 등)
 EXCLUDE = ["무산", "철회", "결렬", "주가", "증시", "목표가", "아파트", "분양", "재건축", "재개발", "전세", "청약",
+           "美", "日", "中", "英", "獨", "佛", "뉴욕", "런던", "도쿄", "홍콩", "호주", "글로벌",
+           "연예인", "배우", "가수", "방송인", "건물주", "시세차익", "낙찰받", "경매", "꼬마빌딩", "농협", "로컬푸드",
+           "복합문화센터", "행정복지센터", "도서관", "체육관", "학교", "병원", "모텔", "원룸", "상가주택",
            "오피스텔", "미국", "일본", "중국", "베트남", "유럽", "해외", "[포토]", "[인사]", "부고"]
 
 # 자산명으로 인정할 끝말
@@ -61,8 +64,73 @@ NAME_SUFFIX = ("물류센터", "데이터센터", "타워", "빌딩", "센터", 
 # 끝말만 단독으로 나왔을 때 앞 단어를 붙여 이름을 만듦 (예: "롯데덕평 물류센터")
 GENERIC = {"물류센터", "데이터센터", "호텔", "사옥", "빌딩", "오피스", "부지", "센터", "타워", "리조트"}
 # 이름 앞 단어로 쓰면 안 되는 일반어
-NOT_NAME = {"서울", "국내", "수도권", "대형", "신규", "연내", "올해", "내년", "프라임", "도심", "주요", "핵심", "인근",
+NOT_NAME = {"AI", "하이퍼스케일", "도심형", "복합", "친환경", "스마트", "물류", "오피스", "상온", "저온", "콜드체인",
+            "자체", "임대형", "코로케이션", "엣지", "대표", "랜드마크", "고급", "특급", "비즈니스", "부티크",
+            "서울", "국내", "수도권", "대형", "신규", "연내", "올해", "내년", "프라임", "도심", "주요", "핵심", "인근",
             "신축", "노후", "첫", "새", "해당", "이", "그", "등", "및", "A급", "대규모", "초대형"}
+
+# ---- 업계 주목도 점수 (MIN_SCORE 이상만 화면에 표시) ----
+MIN_SCORE = 3
+PLAYERS = ["자산운용", "운용", "리츠", "REITs", "자산신탁", "부동산신탁", "코람코", "이지스", "마스턴", "캡스톤", "페블스톤",
+           "젠스타", "삼성SRA", "미래에셋", "KB", "신한", "하나", "NH", "한화", "IGIS", "디앤디", "SK", "GS", "DL",
+           "롯데", "현대", "이랜드", "블랙스톤", "KKR", "브룩필드", "ARA", "ESR", "GIC", "캐피탈랜드", "아센다스",
+           "PEF", "사모", "펀드", "공제회", "연기금", "국민연금", "생명", "손보", "캐피탈", "증권", "디벨로퍼", "시행사"]
+DEAL_TERMS = ["우선협상대상자", "우협", "딜클로징", "클로징", "매각주관", "본입찰", "예비입찰", "입찰", "셀다운",
+              "인수금융", "브릿지론", "PF", "엑시트", "원매자", "실사", "3.3㎡당", "평당", "연면적", "매각 본격화",
+              "매각 착수", "매물", "인허가", "착공", "준공", "사업계획 승인", "건축심의", "조건부 인가",
+              "조건부 의결", "건축허가", "심의 통과", "지구단위계획"]
+SPECIALIST = ["더벨", "딜사이트", "인베스트조선", "마켓인사이트", "레이더M", "마켓워치", "마켓in", "비즈워치",
+              "팍스넷", "땅집고", "리얼티", "블룸버그", "단독"]
+
+
+def amount_eok(title):
+    """제목의 거래 금액을 억 단위로 (2천622억 → 2622, 1.15조 → 11500).
+    '4분기 물류센터에 1조', '올해 누적 3조'처럼 기간·누적 합계로 보이는 금액은 제외하고 가장 큰 값."""
+    t = title.replace(",", "")
+    pat = re.compile(r"(\d+(?:\.\d+)?)\s*조(?:\s*(\d+)천)?(?:\s*(\d+))?\s*억?|(?<![\d.])(\d+)천(\d*)\s*억|(?<![\d.천조])(\d+(?:\.\d+)?)\s*억")
+    best = 0
+    for m in pat.finditer(t):
+        before = t[max(0, m.start() - 12):m.start()]
+        if re.search(r"분기|올해|연간|누적|총|상반기|하반기|연내|목표", before):
+            continue
+        if m.group(1):
+            v = float(m.group(1)) * 10000 + int(m.group(2) or 0) * 1000 + int(m.group(3) or 0)
+        elif m.group(4):
+            v = int(m.group(4)) * 1000 + int(m.group(5) or 0)
+        else:
+            v = float(m.group(6))
+        best = max(best, v)
+    return int(best)
+
+
+def score(title, press=""):
+    s, amt = 0, amount_eok(title)
+    s += 3 if amt >= 1000 else 2 if amt >= 300 else 1 if amt >= 100 else 0
+    s += 2 if any(p in title for p in PLAYERS) else 0
+    s += 2 if any(w in title for w in DEAL_TERMS) else 0
+    s += 2 if any(w in title or w in press for w in SPECIALIST) else 0
+    s += 1 if extract_name(title) else 0          # 구체적인 자산명이 있으면 +1
+    return s
+
+
+ASSET_TYPES = [("데이터센터", ["데이터센터", "IDC"]), ("물류", ["물류"]), ("호텔", ["호텔", "리조트"]),
+               ("리테일", ["몰", "백화점", "아울렛", "마트", "쇼핑", "리테일"]),
+               ("오피스", ["오피스", "빌딩", "타워", "사옥", "스퀘어", "플라자", "센터"])]
+
+
+def asset_type(title):
+    for name, words in ASSET_TYPES:
+        if any(w in title for w in words):
+            return name
+    return "기타"
+
+
+def who(title):
+    """'코람코, 덕평물류센터…'처럼 맨 앞 쉼표 앞의 주체"""
+    t = re.sub(r"^\s*(\[[^\]]*\]\s*)+", "", title)
+    m = re.match(r"([^,，…\.]{2,15}),", t)
+    return m.group(1).strip(" '\"‘’“”") if m else ""
+
 
 KEEP_DAYS = 120   # 지도에 남길 기간
 NEWS_MAX = 60     # MarketBeat 목록에 남길 기사 수
@@ -123,7 +191,7 @@ def naver(query):
         {"query": query, "display": 50, "sort": "date"})
     data = json.loads(get(url, {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}))
     return [{"title": clean(i["title"]), "sum": clean(i["description"]),
-             "url": i.get("originallink") or i["link"], "date": to_date(i["pubDate"]), "src": "naver"}
+             "url": i.get("originallink") or i["link"], "date": to_date(i["pubDate"]), "src": "naver", "press": ""}
             for i in data.get("items", [])]
 
 
@@ -134,9 +202,12 @@ def google(query):
     out = []
     for it in root.iter("item"):
         title = clean(it.findtext("title"))
+        press = it.findtext("source") or ""
+        m = re.search(r"\s+-\s+([^-]+)$", title)
+        press = press or (m.group(1) if m else "")
         title = re.sub(r"\s+-\s+[^-]+$", "", title)          # 끝의 " - 언론사" 제거
         link = (it.findtext("link") or "").replace("/rss/articles/", "/articles/")
-        out.append({"title": title, "sum": "", "url": link,
+        out.append({"title": title, "sum": "", "url": link, "press": press.strip(),
                     "date": to_date(it.findtext("pubDate")), "src": "google"})
     return out
 
@@ -181,6 +252,9 @@ def extract_name(title):
                 base = stripped
             else:
                 continue
+        suf = next(x for x in NAME_SUFFIX if base.endswith(x))
+        if base[:-len(suf)] in NOT_NAME:         # "AI데이터센터" 같은 일반명사
+            continue
         if base in GENERIC:                      # "물류센터"만 있으면 앞 단어를 붙임
             if i == 0:
                 continue
@@ -297,6 +371,11 @@ def same_name(a, b):
     return min(len(a), len(b)) >= 4 and (a in b or b in a)
 
 
+def same_who(a, b):
+    a, b = norm(a), norm(b)
+    return min(len(a), len(b)) >= 2 and (a in b or b in a)
+
+
 def jaccard(a, b):
     ga = {a[i:i + 2] for i in range(len(a) - 1)}
     gb = {b[i:i + 2] for i in range(len(b) - 1)}
@@ -340,13 +419,17 @@ def main():
         if a["date"] < cutoff or a["url"] in seen_url or t in seen_title or not classify(a["title"]):
             continue
         seen_url.add(a["url"]); seen_title.add(t)
-        pool.append({k: a.get(k, "") for k in ("title", "sum", "url", "date")})
+        pool.append({k: a.get(k, "") for k in ("title", "sum", "url", "date", "press")})
     pool.sort(key=lambda x: x["date"])          # 오래된 것부터 → 최신 상태가 마지막에 반영
 
     # --- 딜 만들기: 이름이 겹치거나(덕평물류센터 ⊂ 롯데덕평물류센터) 300m 안이면 같은 딜 ---
+    pool_all = pool
+    pool = [a for a in pool if score(a["title"], a.get("press", "")) >= MIN_SCORE]
+    print(f"주목도 {MIN_SCORE}점 이상 {len(pool)}건 / 전체 {len(pool_all)}건")
     deals = {}
     for a in pool:
         typ, status = classify(a["title"])
+        a["amt"], a["asset"], a["who"] = amount_eok(a["title"]), asset_type(a["title"]), who(a["title"])
         name = extract_name(a["title"])
         a["typ"], a["name"], a["dealId"] = typ, name, None
         if not name or norm(name) in excl:
@@ -362,11 +445,13 @@ def main():
             d = deals[did] = {"id": did, "name": name, "type": typ, "status": status,
                               "lat": loc["lat"], "lng": loc["lng"], "addr": loc.get("addr", ""),
                               "precise": precise, "date": a["date"], "first": a["date"],
-                              "links": [], "auto": True, "v": 2}
+                              "links": [], "auto": True, "v": 2, "asset": a["asset"], "amt": 0, "who": a["who"]}
         elif precise and not d["precise"]:      # 대략 위치였는데 정확한 위치가 나오면 교체
             d.update(lat=loc["lat"], lng=loc["lng"], addr=loc.get("addr", ""), precise=True)
         if a["date"] >= d["date"]:
             d["status"], d["date"] = status, a["date"]
+        d["amt"] = max(d.get("amt", 0), a["amt"])
+        d["who"] = d.get("who") or a["who"]
         d["links"] = ([{"title": a["title"], "url": a["url"], "date": a["date"]}] + d["links"])[:5]
         a["dealId"] = d["id"]
 
@@ -383,21 +468,29 @@ def main():
                   (a["dealId"] and a["dealId"] == g["dealId"]) or
                   (a["name"] and g["name"] and a["typ"] == g["typ"] and same_name(a["name"], g["name"])) or
                   jaccard(t, g["_t"]) >= 0.45 or
-                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and len(tokens(a["title"]) & g["_k"]) >= 2)), None)
+                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and len(tokens(a["title"]) & g["_k"]) >= 2) or
+                  # 같은 회사 소식인데 한쪽이 자산명 없는 요약 기사면 같은 이야기로 봄
+                  (a["typ"] == g["typ"] and days(a["date"], g["date"]) <= 3 and a["who"] and g["who"] and
+                   (not a["name"] or not g["name"]) and same_who(a["who"], g["who"]))), None)
         if g:
             g["n"] += 1
+            g["amt"] = max(g["amt"], a["amt"])
             g["_k"] |= tokens(a["title"])
+            if not g["name"] and a["name"]:        # 대표 기사는 자산명이 드러난 기사로
+                g.update(title=a["title"], url=a["url"], sum=a["sum"][:140], press=a.get("press", ""))
             g["dealId"] = g["dealId"] or a["dealId"]
+            g["name"] = g["name"] or a["name"]
             continue
         groups.append({"tag": "매매" if a["typ"] == "deal" else "개발", "title": a["title"], "sum": a["sum"][:140],
                        "url": a["url"], "date": a["date"], "dealId": a["dealId"], "n": 1,
+                       "amt": a["amt"], "asset": a["asset"], "who": a["who"], "press": a.get("press", ""),
                        "name": a["name"], "typ": a["typ"], "_t": t, "_k": tokens(a["title"])})
     news = [{k: v for k, v in g.items() if k not in ("name", "typ", "_t", "_k")} for g in groups[:NEWS_MAX]]
 
     deal_list = sorted([d for d in deals.values() if d["date"] >= cutoff and norm(d["name"]) not in excl],
                        key=lambda d: d["date"], reverse=True)
 
-    save("articles.json", pool)
+    save("articles.json", pool_all)
     save("deals.json", deal_list)
     save("news.json", news)
     save("geocache.json", cache)
