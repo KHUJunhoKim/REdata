@@ -92,6 +92,30 @@
   .mc .dt{grid-column:1/-1;font-size:11px;color:#9ca3af}
   .mempty{background:var(--card);padding:16px;font-size:13px;color:var(--sub);grid-column:1/-1}
 
+  /* 탭 */
+  .tabs{display:flex;gap:4px;margin-left:28px;padding-bottom:1px}
+  .tabs a{color:#cbd5e1;text-decoration:none;font-size:15px;font-weight:600;padding:7px 14px;border-radius:8px}
+  .tabs a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .tabs a.on{color:var(--ink);background:#fff}
+  @media(max-width:600px){.tabs{margin-left:0;order:3;width:100%}}
+
+  /* 칼럼 */
+  .colhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:24px 0 14px}
+  .colhead h2{margin:0;font-size:20px}
+  .colhead span{font-size:13px;color:var(--sub)}
+  .cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
+  @media(max-width:960px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.cgrid{grid-template-columns:1fr}}
+  .cgrid .empty{grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:14px}
+  .card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+  .card:hover{border-color:#c7d2fe;box-shadow:0 4px 14px rgba(17,24,39,.07)}
+  .card:focus-visible{outline:2px solid var(--deal);outline-offset:2px}
+  .card h3{margin:0;font-size:16.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card p{margin:0;font-size:14px;line-height:1.55;color:#374151;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card .cm{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--sub);align-items:center}
+  .card .tg{background:#f1f1ee;border-radius:999px;padding:2px 8px;color:#374151}
+  .card .go{margin-left:auto;color:var(--deal);font-weight:600}
+
   footer{font-size:12px;color:var(--sub);padding:0 0 32px;line-height:1.7}
 </style>
 </head>
@@ -99,11 +123,26 @@
 <header>
   <div class="wrap">
     <div class="logo">RE<span>data</span></div>
+    <nav class="tabs" id="tabs">
+      <a href="#deals" data-v="deals" class="on">딜 지도</a>
+      <a href="#columns" data-v="columns">칼럼</a>
+    </nav>
     <div class="upd" id="upd">불러오는 중…</div>
   </div>
 </header>
 
-<div class="wrap">
+<div class="wrap" id="vCols" hidden>
+  <div class="colhead">
+    <h2>칼럼</h2>
+    <span id="colcnt"></span>
+    <div class="spacer"></div>
+    <div class="seg" id="fTag"><button class="on" data-v="all">전체</button></div>
+  </div>
+  <div class="cgrid" id="cgrid"><div class="empty">칼럼을 불러오는 중…</div></div>
+  <footer>제목과 한 줄 요약은 자동으로 정리한 것입니다. 카드를 누르면 원문 사이트에서 전문을 읽을 수 있습니다.</footer>
+</div>
+
+<div class="wrap" id="vDeals">
   <div class="stats" id="stats"></div>
 
   <div class="bar">
@@ -326,6 +365,51 @@ function drawMacro(m){
   }).join("");
 }
 getJSON("macro.json").then(drawMacro).catch(() => drawMacro(null));
+
+/* ---------- 칼럼 ---------- */
+let COLS = [], ctag = "all";
+function drawCols(){
+  const list = COLS.filter(c => ctag === "all" || (c.tags || []).includes(ctag));
+  document.getElementById("colcnt").textContent = `${list.length}편`;
+  const g = document.getElementById("cgrid");
+  if (!list.length) { g.innerHTML = `<div class="empty">${COLS.length ? "해당 주제의 칼럼이 없습니다." : "아직 모인 칼럼이 없습니다. 다음 수집 때 채워집니다."}</div>`; return; }
+  g.innerHTML = list.map(c => {
+    const u = safeUrl(c.url);
+    return `<a class="card" href="${esc(u)}" target="_blank" rel="noopener">
+      <h3>${esc(c.title)}</h3>
+      <p>${esc(c.summary || "")}</p>
+      <div class="cm">
+        <span>${esc(c.source || "")}</span>
+        ${c.date ? `<span>${esc(c.date.replace(/-/g, "."))}</span>` : ""}
+        ${(c.tags || []).map(t => `<span class="tg">${esc(t)}</span>`).join("")}
+        <span class="go">원문 읽기 →</span>
+      </div>
+    </a>`;
+  }).join("");
+}
+document.getElementById("fTag").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  b.parentNode.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+  ctag = b.dataset.v; drawCols();
+});
+getJSON("columns.json").then(c => {
+  COLS = Array.isArray(c) ? c : [];
+  const tags = [...new Set(COLS.flatMap(x => x.tags || []))];
+  document.getElementById("fTag").innerHTML = `<button class="on" data-v="all">전체</button>` +
+    tags.map(t => `<button data-v="${esc(t)}">${esc(t)}</button>`).join("");
+  drawCols();
+}).catch(() => { COLS = []; drawCols(); });
+
+/* ---------- 탭 (#deals / #columns) ---------- */
+function showTab(){
+  const v = location.hash === "#columns" ? "columns" : "deals";
+  document.getElementById("vDeals").hidden = v !== "deals";
+  document.getElementById("vCols").hidden = v !== "columns";
+  document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.v === v));
+  if (v === "deals") setTimeout(() => map.invalidateSize(), 50);   // 숨겨졌던 지도 크기 다시 계산
+}
+window.addEventListener("hashchange", showTab);
+showTab();
 
 /* ---------- 데이터 불러오기 ---------- */
 Promise.all([getJSON("deals.json"), getJSON("news.json"), getJSON("meta.json").catch(() => null)])
