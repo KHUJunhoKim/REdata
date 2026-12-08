@@ -1,5 +1,63 @@
 [
  {
+  "id": "3bc422fa3b",
+  "name": "호텔현대 바이 라한 울산",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.519176,
+  "lng": 129.430963,
+  "addr": "울산 동구 전하동 283",
+  "place": "호텔현대바이라한 울산 주차장",
+  "date": "2026-12-09",
+  "first": "2026-12-09",
+  "precise": true,
+  "links": [
+   {
+    "title": "43년 역사 호텔현대 바이 라한 울산 매각 수순",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTFAxd01FOXVJQW56WVl6X1l1Nlk3NnFCNEdKamdGNG5EOUtTSWJqbFhSeDAtSEQyVXJaMHRsSlBmTGg1UXRYTzlBcDJ3OFFQcXdCaks4YWljSHdoZVZlQlQtekpSNXMtSHNhdmRiVw?oc=5",
+    "date": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "137a8204e3",
+  "name": "수서 로즈데일빌딩",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 2700,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.487327,
+  "lng": 127.103142,
+  "addr": "서울 강남구 광평로 280",
+  "place": "로즈데일오피스텔",
+  "date": "2026-12-09",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "쿠시먼, '구분소유' 수서 로즈데일빌딩 2700억원 매각 자문 완료",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE9vd2JDanNTN3JLdWtxYjdCOUV3UmRucDlZeTZneUtTT1ViUzJnSmpKazEtTEZNQVRtOXlUTzc4MHB6aTVYVGVNU1B4Smlndm5YUktqRUc5bDJxRGlKUkxTcA?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "C&W 코리아, 수서 로즈데일빌딩 2700억원 매각자문 완료",
+    "url": "https://news.google.com/articles/CBMimAFBVV95cUxQbWJvdk84ZEZ1Z0ZwakRORWI5ZmpQLXBmSGxVc2RhNTlraEdtcC1Bdkw2V2ZvZHhWYVFGSHNYSE4waXZONXczX2ZkaFJ4NE9qMk00ODdZcWs5bWtUdE1zeFBmWUtYekRIQVdMS3k3TzdPRl9Pb0RURm5ObzJ5cm04OXFWWEtOaVpJZ1FEZnVzM2Z4ZDJJOUxSeNIBrAFBVV95cUxNbGZad3paUWxPRUg3dGpnU2dZdlp5VjhBaDllZU83WjdibGpPd0s1ZzhxcGJKcTlfZVkzTVhnOXo2VVA2eVJqVnZvSE1EMW1uUy1IVS1UdlpnUDlzZ1pZaGxteEhsMm44TGhxNWNkTG9oc29ZalFRSE9xYmhIRmJyT0FSREVjS2IxcGxpVmlQSHFONU5qSUZkRkxaR2g1REFvLXkxVlJyelJfMTdE?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "수서 로즈데일빌딩 오피스·상가 2700억에 매각",
+    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE1WRVoxczFRVW9mUVNZcDBVQXZUREpZUE9pYWZkUmRPYUtLcFJOd3MySTBXVVRsT1g3UUlTZFN5V085SVFoUzVyOW91allLUlZ4YlBLNA?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
   "id": "b31f339bcb",
   "name": "하이드파크 명동",
   "type": "deal",
@@ -19,30 +77,6 @@
    {
     "title": "서울 하이스트리트 부활의 상징 ‘하이드파크 명동’ 하드디파짓 전환, 10년 만에 엑시트 하는 TPG안젤로고든 - SPI",
     "url": "https://news.google.com/articles/CBMiW0FVX3lxTE11OVFvVm9uN0Q2UDgtYURLeHVERTJscVpyR285RzNHNnpVbkNEbDM4eVN6N21ka0kzaUw1UVJmWC1fMGNxdmVWQWt5dldlSDRvRmdRdWx2aGNuSUk?oc=5",
-    "date": "2026-12-08"
-   }
-  ]
- },
- {
-  "id": "137a8204e3",
-  "name": "수서 로즈데일빌딩",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "오피스",
-  "amt": 2700,
-  "buyer": "",
-  "seller": "",
-  "lat": 37.487327,
-  "lng": 127.103142,
-  "addr": "서울 강남구 광평로 280",
-  "place": "로즈데일오피스텔",
-  "date": "2026-12-08",
-  "first": "2026-12-08",
-  "precise": true,
-  "links": [
-   {
-    "title": "C&W 코리아, 수서 로즈데일빌딩 2700억원 매각자문 완료",
-    "url": "https://news.google.com/articles/CBMimAFBVV95cUxQbWJvdk84ZEZ1Z0ZwakRORWI5ZmpQLXBmSGxVc2RhNTlraEdtcC1Bdkw2V2ZvZHhWYVFGSHNYSE4waXZONXczX2ZkaFJ4NE9qMk00ODdZcWs5bWtUdE1zeFBmWUtYekRIQVdMS3k3TzdPRl9Pb0RURm5ObzJ5cm04OXFWWEtOaVpJZ1FEZnVzM2Z4ZDJJOUxSeNIBrAFBVV95cUxNbGZad3paUWxPRUg3dGpnU2dZdlp5VjhBaDllZU83WjdibGpPd0s1ZzhxcGJKcTlfZVkzTVhnOXo2VVA2eVJqVnZvSE1EMW1uUy1IVS1UdlpnUDlzZ1pZaGxteEhsMm44TGhxNWNkTG9oc29ZalFRSE9xYmhIRmJyT0FSREVjS2IxcGxpVmlQSHFONU5qSUZkRkxaR2g1REFvLXkxVlJyelJfMTdE?oc=5",
     "date": "2026-12-08"
    }
   ]
@@ -96,6 +130,40 @@
   ]
  },
  {
+  "id": "26c9669cca",
+  "name": "강남대로 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "asset": "오피스",
+  "amt": 2500,
+  "buyer": "넥슨 오너 2세 개인회사",
+  "seller": "",
+  "lat": 37.495029,
+  "lng": 127.029021,
+  "addr": "서울 강남구 역삼동 858",
+  "place": "강남대로",
+  "date": "2026-12-08",
+  "first": "2026-12-04",
+  "precise": true,
+  "links": [
+   {
+    "title": "넥슨 유정현 오너일가 NXC 지분 팔아 1조 현금화, 오너2세 회사는 2550억 서울 강남 빌딩 매입",
+    "url": "https://news.google.com/articles/CBMic0FVX3lxTE5kVXkzOFZFcjJ2dEtGTVplcVM5ODAxMW1veFdFQkU3b2c1OEpDdEdXSW9MQlJHYTBBT1k3T1pja0pvNDBnRjAtZUpRWGZFd1pnSVpSOXBCcVMyM1NqaTFQZjZNVXRIaFpQTjQ5SmM4cVFQRTA?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 : 알파경제TV",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
+    "date": "2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "6d6b49489f",
   "name": "세운4구역",
   "type": "dev",
@@ -121,6 +189,78 @@
     "title": "[메시지뉴스] 또다시 멈춰 선 세운4구역 개발, 왜 도심 정비와 녹지 조성이 필요할까요?",
     "url": "https://news.google.com/articles/CBMiWEFVX3lxTFBJZXMyY2lwXzJKSmIyUkl1bFZIMG9CX1NTMGhOZVZTNklYVWdqRW4zYlRJVk8xaVFhcUpjRGIwelp2R2paOXNRY1g0eEhSTWFRcnltTnBqTFY?oc=5",
     "date": "2026-12-04"
+   }
+  ]
+ },
+ {
+  "id": "7df884169b",
+  "name": "HP 프린팅 코리아 R&D 센터",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.428161,
+  "lng": 127.092419,
+  "addr": "경기 성남시 수정구 연내개울로 26",
+  "place": "HP프린팅코리아 R&D센터",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "12MW 전력 품은 제3 판교 인근 ‘HP 프린팅 코리아 R&D 센터’ 매물로 .. JLL이 매각자문 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE5GZk44ZFVrd3dhMnhVZDNhTmZBdEkzcF8zMXJCbVJBRDY0V05HMHkwQU9lcWROUzg3Mkc3YXYxMGl2T3AyLWtScFI1M0xnakExUDdhZGktMEcxUHc?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "id": "4cd3878f27",
+  "name": "여주 렉스필드CC",
+  "type": "deal",
+  "status": "우선협상자 선정",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "라미드그룹",
+  "seller": "",
+  "lat": 37.401798,
+  "lng": 127.421741,
+  "addr": "경기 여주시 산북면 광여로 1115",
+  "place": "렉스필드CC",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "여주 렉스필드CC 매각 추진…라미드그룹 우선협상대상자 선정",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTFAwTjA5b0xXZHB2MHo3VXhqNG1haDhkSzFYVFRZOGxJUDNrSEpDYVBjQTBiU0VEUEdPQVBpWXBrbUMyb0I1RlNDcWdLOWIyNlQ0SnFKRVdBX2ZRRm8?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "id": "418cc86954",
+  "name": "대구백화점 본점",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.865997,
+  "lng": 128.589174,
+  "addr": "대구 중구 달구벌대로 2062",
+  "place": "계산 싱싱과일꽃백화점 본점",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "대구백화점 본점 매각, 2차 중도금 완납…내년 2월 관건",
+    "url": "https://news.google.com/articles/CBMieEFVX3lxTE84aDVYQ3Q1bnBubDBfWERjZ1E2TG9TWmJydUJiUXV1cXY1Zmd3SHVXb3JYaVQxRXZIUXpsc2MxVzFHTmd0eG1jZW9XS1l0Nk5LQ2lVQV9xTklvcGszbGtYMlhsa2J0TENFNnpvWHB4N0tXTGFxUnlZa9IBeEFVX3lxTE84aDVYQ3Q1bnBubDBfWERjZ1E2TG9TWmJydUJiUXV1cXY1Zmd3SHVXb3JYaVQxRXZIUXpsc2MxVzFHTmd0eG1jZW9XS1l0Nk5LQ2lVQV9xTklvcGszbGtYMlhsa2J0TENFNnpvWHB4N0tXTGFxUnlZaw?oc=5",
+    "date": "2026-12-08"
    }
   ]
  },
@@ -188,30 +328,6 @@
    {
     "title": "코람코자산신탁, '롯데덕평물류센터' 인수",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RS29Od3lxRVlkUkFaYjZ2SVp0d2ZwdzJrdEEzOWZzbExLa0praElpZjEweUdjX2d0QzFjN1ZzSmNWdVpidm1pM1paMW5IYzNWT1NXdzdvaDZuNXY3em1qdA?oc=5",
-    "date": "2026-12-07"
-   }
-  ]
- },
- {
-  "id": "26c9669cca",
-  "name": "강남대로 빌딩",
-  "type": "deal",
-  "status": "매입",
-  "asset": "오피스",
-  "amt": 2500,
-  "buyer": "넥슨 오너 2세 개인회사",
-  "seller": "",
-  "lat": 37.495029,
-  "lng": 127.029021,
-  "addr": "서울 강남구 역삼동 858",
-  "place": "강남대로",
-  "date": "2026-12-07",
-  "first": "2026-12-07",
-  "precise": true,
-  "links": [
-   {
-    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
     "date": "2026-12-07"
    }
   ]
@@ -367,30 +483,6 @@
     "title": "스타필드 청라 교통 대책 마련 시급…내년 준공인데 지하철은 2033년",
     "url": "https://news.google.com/articles/CBMif0FVX3lxTE82SUZnZDYwc0pyS0g4VnoxenFfYWp1d0d6TmJGM05ZbllrUzNDR2hYWTl2MkRnWlpIRUNGNGNvX3ZHQUYwVUxydDlIRzJfTXdmT0swOERUNWJoQkhKRXhZaDA2c0EtVXM1alhFMVZETEJvb3kwcVkzaldjd2lfN3PSAXNBVV95cUxQMnFTUFNJTW5HN1FqN3cwMnlza2pna3prX3djLUNtUFVSOVRpd25iM0hnNGxxS1ltdW00dkRzSy03dGo5UDEtWC1pS1hUZ3Y5TGc1WnZFb1hGM3FsbEJRay1jSDdxRGN4a1FYMEF3WE1ZTVpZ?oc=5",
     "date": "2026-12-05"
-   }
-  ]
- },
- {
-  "id": "d4bb5f102f",
-  "name": "애플 강남 빌딩",
-  "type": "deal",
-  "status": "매입",
-  "asset": "오피스",
-  "amt": 2550,
-  "buyer": "김정민·김정윤 소유 회사",
-  "seller": "",
-  "lat": 37.50369,
-  "lng": 127.025311,
-  "addr": "서울 강남구 강남대로 464",
-  "place": "Apple 강남",
-  "date": "2026-12-04",
-  "first": "2026-12-04",
-  "precise": true,
-  "links": [
-   {
-    "title": "유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 : 알파경제TV",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
-    "date": "2026-12-04"
    }
   ]
  },
