@@ -24,6 +24,107 @@
   ]
  },
  {
+  "id": "137a8204e3",
+  "name": "수서 로즈데일빌딩",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 2700,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.487327,
+  "lng": 127.103142,
+  "addr": "서울 강남구 광평로 280",
+  "place": "로즈데일오피스텔",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "C&W 코리아, 수서 로즈데일빌딩 2700억원 매각자문 완료",
+    "url": "https://news.google.com/articles/CBMimAFBVV95cUxQbWJvdk84ZEZ1Z0ZwakRORWI5ZmpQLXBmSGxVc2RhNTlraEdtcC1Bdkw2V2ZvZHhWYVFGSHNYSE4waXZONXczX2ZkaFJ4NE9qMk00ODdZcWs5bWtUdE1zeFBmWUtYekRIQVdMS3k3TzdPRl9Pb0RURm5ObzJ5cm04OXFWWEtOaVpJZ1FEZnVzM2Z4ZDJJOUxSeNIBrAFBVV95cUxNbGZad3paUWxPRUg3dGpnU2dZdlp5VjhBaDllZU83WjdibGpPd0s1ZzhxcGJKcTlfZVkzTVhnOXo2VVA2eVJqVnZvSE1EMW1uUy1IVS1UdlpnUDlzZ1pZaGxteEhsMm44TGhxNWNkTG9oc29ZalFRSE9xYmhIRmJyT0FSREVjS2IxcGxpVmlQSHFONU5qSUZkRkxaR2g1REFvLXkxVlJyelJfMTdE?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "id": "66cf08ece9",
+  "name": "이황리 물류센터",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "물류",
+  "amt": 215,
+  "buyer": "",
+  "seller": "웰크론그룹",
+  "lat": 37.155374,
+  "lng": 127.578719,
+  "addr": "경기 이천시 장호원읍 경충대로 634",
+  "place": "보쉬 이천물류센터",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "시화MTV 이어 이황리 물류센터 매각… 웰크론그룹, 215억원 유동성 확보 시동",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBqbVdqUmtnblJ4dGJiWlNVeGpQcmVGVTAtMUpWR3F3Z1BJaHdBZGJrempUNkl6NG54dU12N2p6dEl0V2lZRWlsTUVIYmF6QUZxWm9VLWRsejAtcHlBVE9ZTVBfbHlLUzUx0gFuQVVfeXFMUDlyemZ3cXZ2VDNFWEljOHpfc21ManlCVzRpVGNXVWhTNGRHX05DWlY1dXhaaElTWG5HSkhHRm1tN2hYaGlNS2FnSzl4N0VUQ2FrTW1kUFBwdUI4VERpTmgzY2wxc1VkdU0zcVNZdkE?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "id": "a5e3973838",
+  "name": "대백 본점",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "",
+  "seller": "대구백화점",
+  "lat": 35.865997,
+  "lng": 128.589174,
+  "addr": "대구 중구 달구벌대로 2062",
+  "place": "계산 싱싱과일꽃백화점 본점",
+  "date": "2026-12-08",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "\"대백 본점 매각 현실화되나\"…매수인 측, 미납 2차 중도금 15억 납입",
+    "url": "https://news.google.com/articles/CBMiX0FVX3lxTFB4a1dPancxaGo5YmdmSXJSZUtzRW5YZTIxUXZYTmtkT1k3eGFULUw5UVpxc0d2ajVaN1Yxc3RFSmo1QkV2N0VIX3VPOFEyYmdKbENmMTdHM2hURDdkRF9R?oc=5",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ {
+  "id": "6d6b49489f",
+  "name": "세운4구역",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.566822,
+  "lng": 127.002221,
+  "addr": "서울 중구 을지로 지하 218",
+  "place": "을지스타몰 4구역",
+  "date": "2026-12-08",
+  "first": "2026-12-04",
+  "precise": true,
+  "links": [
+   {
+    "title": "또 멈춘 종묘 앞 세운4구역…‘유산 보존·도심 개발’ 공존 해법은 [이슈]",
+    "url": "https://news.google.com/articles/CBMijgJBVV95cUxNT1VqanhaNndnMzdubEFzT3hxNzJMbFdlZjE2cnREU2gzNnQ5OG9ITTJCemJCT3RobW5McjVpMVItbEZCeG9hdmRGSlJJeFBkX2wxRTRHSmxHcmZ2RTN0WWxaTGJaVW1wcW0xRXNFVkdoYTd3b1NoTGRsazBVZ3hOTGF0ak9mZXFLTXJ2QmhWWmtVV3ljQU5EbXM2eFhYSHZUSjVIaGYxLVhZR3M1YlYtWjBHQy1xeFlNYzdvUXhqWlRiRTh1a0tnWXozMF9iZHkwNG5wLVBmZ0NNTDI3ZUpZWUI4ZV9OM1NOUGM3QV9sankxb3d0bEZscWgzN0tuczc1ck5ZY1BLN2NVYTNGRFE?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "[메시지뉴스] 또다시 멈춰 선 세운4구역 개발, 왜 도심 정비와 녹지 조성이 필요할까요?",
+    "url": "https://news.google.com/articles/CBMiWEFVX3lxTFBJZXMyY2lwXzJKSmIyUkl1bFZIMG9CX1NTMGhOZVZTNklYVWdqRW4zYlRJVk8xaVFhcUpjRGIwelp2R2paOXNRY1g0eEhSTWFRcnltTnBqTFY?oc=5",
+    "date": "2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "27694764a3",
   "name": "D타워 효제",
   "type": "deal",
@@ -313,30 +414,6 @@
    {
     "title": "휘닉스중앙 매각에 3곳 ‘눈독’…이달말 본입찰 예상",
     "url": "https://news.google.com/articles/CBMiUkFVX3lxTE9GZ2w2d2laYVNLc0RuNUU1ZGhSeWh1dEp6d3R4RzJFQS1jUElrc3Rlakprb0xiZllBM2Z3MEkxT2hiNm0tbmhmZ3FiVVF2NVVVa0E?oc=5",
-    "date": "2026-12-04"
-   }
-  ]
- },
- {
-  "id": "6d6b49489f",
-  "name": "세운4구역",
-  "type": "dev",
-  "status": "개발 추진",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "",
-  "seller": "",
-  "lat": 37.566822,
-  "lng": 127.002221,
-  "addr": "서울 중구 을지로 지하 218",
-  "place": "을지스타몰 4구역",
-  "date": "2026-12-04",
-  "first": "2026-12-04",
-  "precise": true,
-  "links": [
-   {
-    "title": "[메시지뉴스] 또다시 멈춰 선 세운4구역 개발, 왜 도심 정비와 녹지 조성이 필요할까요?",
-    "url": "https://news.google.com/articles/CBMiWEFVX3lxTFBJZXMyY2lwXzJKSmIyUkl1bFZIMG9CX1NTMGhOZVZTNklYVWdqRW4zYlRJVk8xaVFhcUpjRGIwelp2R2paOXNRY1g0eEhSTWFRcnltTnBqTFY?oc=5",
     "date": "2026-12-04"
    }
   ]
