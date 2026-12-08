@@ -1,1 +1,3582 @@
-[]
+[
+ {
+  "source": "이지스 언폴드",
+  "title": "사람을 붙잡는 공간의 설계법",
+  "summary": "공간은 단순한 물리적 장소를 넘어, 사람의 경험과 행동을 설계합니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/unfold/space_design/",
+  "date": "2026-12-08",
+  "image": "",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI가 그리는 새로운 인프라의 지도",
+  "summary": "AI 시대의 경쟁력은 기술과 이를 구현하고 확장하는 인프라의 결합에서 만들어집니다.",
+  "tags": [
+   "데이터센터",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/unfold/ai_infrastructure/",
+  "date": "2026-12-08",
+  "image": "",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 자본시장의 다음 목적지",
+  "summary": "금리와 인플레이션, 글로벌 자본의 흐름은 시장 환경과 방향성을 가늠하는 핵심 요소입니다.",
+  "tags": [
+   "오피스",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/unfold/global_capital/",
+  "date": "2026-12-08",
+  "image": "",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "변화하는 도시, 살아남는 리테일",
+  "summary": "도시와 상권, 그리고 오프라인 공간은 끊임없이 변화하고 있습니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/unfold/future_retail/",
+  "date": "2026-12-08",
+  "image": "",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "창원NC파크, 야구장은 어떻게 도시를 바꿀까",
+  "summary": "창원 NC 파크는 도심의 기존 경기장 부지에 들어서 경기 전후 관중을 주변 상권으로 이끌었습니다.",
+  "tags": [
+   "금리·거시",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/changwon-nc-park-%ec%b0%bd%ec%9b%90nc%ed%8c%8c%ed%81%ac/",
+  "date": "2026-12-07",
+  "image": "https://blog.igisam.com/app/uploads/2026/11/thumb_11-1024x791.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "유지연",
+  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9c%a0%ec%a7%80%ec%97%b0/",
+  "date": "2026-12-01",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 데이터센터 투자, 칩·전력 다음 병목은 '자본'",
+  "summary": "AI 데이터센터 투자의 새로운 병목은 자본입니다.",
+  "tags": [
+   "데이터센터"
+  ],
+  "url": "https://blog.igisam.com/ai-data-center-investment-financing-bottleneck/",
+  "date": "2026-11-23",
+  "image": "https://blog.igisam.com/app/uploads/2026/11/66ac2bca-a520-4cba-8ea2-6fb04d9686e4.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI가 일자리를 대체하면 오피스도 줄어들까?",
+  "summary": "AI 확산은 사무직 고용과 오피스 수요를 어떻게 바꿀까요?",
+  "tags": [
+   "오피스",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/ai-impact-office-demand-employment-trends/",
+  "date": "2026-11-23",
+  "image": "https://blog.igisam.com/app/uploads/2026/11/charlesdeluvio-Lks7vei-eAg-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 데이터센터, 수요가 늘면 수익도 늘까?",
+  "summary": "AI 데이터센터의 임대수요는 호황이지만 투자 성과는 자산마다 다릅니다.",
+  "tags": [
+   "데이터센터"
+  ],
+  "url": "https://blog.igisam.com/ai-data-center-investment-demand-vs-returns/",
+  "date": "2026-11-12",
+  "image": "https://blog.igisam.com/app/uploads/2026/11/황혼의-현대식-데이터센터.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "운영형 부동산, 글로벌 자본이 주목하는 이유",
+  "summary": "운영형 부동산이 글로벌 투자시장의 새로운 흐름으로 부상하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "주거",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/operational-real-estate-investment-trends/",
+  "date": "2026-10-29",
+  "image": "https://blog.igisam.com/app/uploads/2026/10/dominic-kurniawan-suryaputra-r6zeytfsEIs-unsplash-1024x684.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 빈집은 어떻게 사업이 될까",
+  "summary": "일본 빈집이 900만 호를 넘었습니다.",
+  "tags": [
+   "호텔",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/japan-village-hotel-nipponia-%ec%9d%bc%eb%b3%b8/",
+  "date": "2026-10-27",
+  "image": "https://blog.igisam.com/app/uploads/2026/10/mru_np-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "트윈트리타워, 글로벌 ESG 평가서 ‘아시아 복합용도 부문 1위’",
+  "summary": "이지스자산운용 트윈트리타워가 2026 글로벌 ESG 평가(GRESB)에서 아시아 복합용도 1위에 올랐습니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/gresb-2026-twin-tree-tower-asia-no1/",
+  "date": "2026-10-16",
+  "image": "https://blog.igisam.com/app/uploads/2026/10/트윈트리타워.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던 서드 스페이스로 본 웰니스 공간의 자산 가치",
+  "summary": "런던 헬스클럽 서드 스페이스는 회원료로 도심 최고가 면적을 감당하며 흑자를 냅니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/third-space-wellness-real-estate/",
+  "date": "2026-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2026/10/18_08_14_Third_Space_City_JMS-086.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "클래리티 법안 부결 이후, 월가가 다시 보기 시작한 것",
+  "summary": "클래리티 법안 부결 이후 가상자산 규제 환경과 투자 기준이 어떻게 달라지는지 살펴봅니다.",
+  "tags": [],
+  "url": "https://blog.igisam.com/clarity-act-crypto-investment-outlook/",
+  "date": "2026-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2026/10/image-3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "무사시노 플레이스, 퇴근길에 들르는 도서관",
+  "summary": "무사시노 플레이스는 도쿄 근교 무사시사카이역 바로 앞에 자리한 공공 도서관입니다.",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/musashino-place-%eb%ac%b4%ec%82%ac%ec%8b%9c%eb%85%b8/",
+  "date": "2026-09-22",
+  "image": "https://blog.igisam.com/app/uploads/2026/09/IMG_8089-1024x791.jpeg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 데이터센터, 누가 자본을 댈 것인가",
+  "summary": "AI 데이터센터 투자가 급증하면서 자금조달 방식도 달라지고 있습니다.",
+  "tags": [
+   "데이터센터"
+  ],
+  "url": "https://blog.igisam.com/ai-data-centers-capital-competition/",
+  "date": "2026-09-18",
+  "image": "https://blog.igisam.com/app/uploads/2026/09/conny-schneider-s8JOKMUiyo4-unsplash-1024x629.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던에서 읽는 프라임 오피스의 가치",
+  "summary": "런던 오피스 시장에서 나타나는 프라임 자산 선호와 공급 부족, 기업의 인재 전략 변화를 통해 오피스 가치의 새로운 기준을 살펴봅니다.",
+  "tags": [
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/london-prime-office-value/",
+  "date": "2026-09-09",
+  "image": "https://blog.igisam.com/app/uploads/2026/09/benjamin-davies-Oja2ty_9ZLM-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도쿄의 신축 빌딩에 소호하우스가 들어선 이유",
+  "summary": "소호하우스는 30년간 순이익을 낸 적이 없습니다.",
+  "tags": [
+   "오피스",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/sohohouse-office-amenity-tokyo-%ec%86%8c%ed%98%b8%ed%95%98%ec%9a%b0%ec%8a%a4/",
+  "date": "2026-09-02",
+  "image": "https://blog.igisam.com/app/uploads/2026/09/soho-house-tokyo.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "오픈웨이트가 바꾸는 AI 인프라의 지도",
+  "summary": "오픈웨이트 모델의 확산이 AI 컴퓨팅의 중심을 학습에서 추론으로 이동시키고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "리츠",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/open-weight-ai-infrastructure/",
+  "date": "2026-09-02",
+  "image": "https://blog.igisam.com/app/uploads/2026/09/ChatGPT-Image-2026년-9월-2일-오후-02_51_33.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 투자 회수전쟁: 빅테크는 왜 사모펀드와 손잡았을까?",
+  "summary": "AI 기업들이 사모펀드와 손잡고 FDE 전략을 확대하고 있습니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/ai-fde-private-equity/",
+  "date": "2026-08-21",
+  "image": "https://blog.igisam.com/app/uploads/2026/08/austin-distel-gUIJ0YszPig-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "메타는 왜 이제 클라우드 시장을 노릴까?",
+  "summary": "클라우드 시장에 진출한 메타의 전략과 그 배경을 살펴봅니다.",
+  "tags": [
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/meta-ai-cloud-semiconductor-gpu-market/",
+  "date": "2026-08-11",
+  "image": "https://blog.igisam.com/app/uploads/2026/08/META-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "엑상프로방스, 분수 하나가 도시를 식힌다",
+  "summary": "엑상프로방스는 수십 개의 분수가 거리를 식히는 도시입니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/aix-en-provence-%ec%97%91%ec%83%81%ed%94%84%eb%a1%9c%eb%b0%a9%ec%8a%a4/",
+  "date": "2026-08-10",
+  "image": "https://blog.igisam.com/app/uploads/2026/08/aix-en-provence-thumb-1024x791.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "뉴욕의 빈 사무실이 집이 되면 생기는 일",
+  "summary": "뉴욕 맨해튼에서는 지난 1년간 오피스 300만 sf가 사라졌습니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/manhattan-office-to-residential-conversion-%eb%89%b4%ec%9a%95/",
+  "date": "2026-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/2_thumb-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "에레혼과 폭스트롯이 가른 앵커 테넌트의 조건",
+  "summary": "고급 식료품점 하나가 동네 집값을 올린다는 말은 사실일까요.",
+  "tags": [
+   "리테일",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/anchor-tenant-erewhon-foxtrot-%ec%97%90%eb%a0%88%ed%98%bc/",
+  "date": "2026-07-30",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/immuno-milk.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "뉴욕이 보여주는 오프라인의 미래",
+  "summary": "뉴욕 맨해튼의 '좋은 1층'이 빠르게 사라지고 있습니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/manhattan-retail-experience-economy-%eb%89%b4%ec%9a%95/",
+  "date": "2026-07-27",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/thumb_1-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 고양 삼송 80MW 하이퍼스케일 데이터센터 준공",
+  "summary": "이지스자산운용이 경기도 고양시에 80MW 규모의 삼송 하이퍼스케일 데이터센터를 준공했습니다.",
+  "tags": [
+   "데이터센터",
+   "금리·거시",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/80mw-samsong-hyperscale-data-center-completion/",
+  "date": "2026-07-24",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/고양-삼송-데이터센터-전경-사진-1024x768.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "언폴드, 소셜아이어워드 2026 블로그 부문 최고대상 수상",
+  "summary": "이지스자산운용의 콘텐츠 플랫폼 언폴드가 소셜아이어워드 2026 블로그 부문 최고대상을 수상했습니다.",
+  "tags": [
+   "자본시장",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/unfold-social-i-award-2026/",
+  "date": "2026-07-24",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/언폴드-소셜아이어워드-블로그-최고대상.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "헤르츠앤컴퍼니",
+  "summary": "브랜드 및 플랫폼에 맞춘 콘텐츠를 기획하고 제작하는 콘텐츠 & 에디토리얼 컨설턴시.",
+  "tags": [
+   "데이터센터",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ed%97%a4%eb%a5%b4%ec%b8%a0/",
+  "date": "2026-07-22",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/Hertz_logo_rec.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "'기대에서 검증으로' 양자컴퓨터 상용화가 가까워졌다",
+  "summary": "양자컴퓨터 상용화가 구체적인 시간표에 들어섰습니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/quantum-computing-commercialization/",
+  "date": "2026-07-20",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/양자-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "산타바바라, 아름다운 동네가 착한 이웃을 만들까",
+  "summary": "산타바바라는 영화 속 마을처럼 도시 전체를 스페인풍으로 통일한 실존 도시입니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/santa-barbara-%ec%82%b0%ed%83%80%eb%b0%94%eb%b0%94%eb%9d%bc/",
+  "date": "2026-07-07",
+  "image": "https://blog.igisam.com/app/uploads/2026/07/santa_barbara_cho_2026.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 기차역이 생활 플랫폼이 될 때",
+  "summary": "JR동일본은 역을 교통 거점에서 '생활 플랫폼'으로 바꾸고 있습니다.",
+  "tags": [
+   "호텔",
+   "주거",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/jr-beyond-stations-%ec%9d%bc%eb%b3%b8/",
+  "date": "2026-06-23",
+  "image": "https://blog.igisam.com/app/uploads/2026/06/008_thumb-1024x617.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "GPT vs 클로드: 당신의 기업은 어떤 AI를 고용할 것인가",
+  "summary": "GPT-5.5와 클로드 4.7 오퍼스가 제안하는 기업용 AI의 미래.",
+  "tags": [
+   "물류",
+   "개발",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/gpt-vs-claude-enterprise-ai/",
+  "date": "2026-06-19",
+  "image": "https://blog.igisam.com/app/uploads/2026/06/planet-volumes-LTJGCRNEw7g-unsplash-1024x748.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "스페이스X 투자설명서 핵심 요약: 우주·AI·소셜을 삼킨 제국",
+  "summary": "스페이스X 투자설명서 대해부!",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/spacex-pitch-deck-analysis/",
+  "date": "2026-06-11",
+  "image": "https://blog.igisam.com/app/uploads/2026/06/anirudh-PSDEqr7lE7k-unsplash-1024x706.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "스위스 취리히, 친환경 도시가 더 힙한 이유",
+  "summary": "헤어드라이어 1개를 24시간 켜둔 수준으로 살 수 있을까요?",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/zurich-2000-watt-societ-%ec%b7%a8%eb%a6%ac%ed%9e%88/",
+  "date": "2026-05-28",
+  "image": "https://blog.igisam.com/app/uploads/2026/05/zurich_sungikcho_unfold.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "효창공원, 동네 공원이면서 그 이상인",
+  "summary": "효창공원 옆 동네는 왜 서울 도심 한가운데서 이렇게 조용할까요?",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/hyochang-park-urban-planning-%ed%9a%a8%ec%b0%bd%ea%b3%b5%ec%9b%90/",
+  "date": "2026-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2026/05/FullSizeRender-2.jpeg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 추론의 시대, CPU의 반격이 시작됐다",
+  "summary": "AI 시장의 무게중심이 학습에서 추론으로 이동하면서 CPU와 커스텀칩이 다시 주목받고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/ai-inference-cpu-comeback/",
+  "date": "2026-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2026/05/그림1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "바이브코딩이 온다: AI가 바꾸는 소프트웨어 산업의 미래",
+  "summary": "바이브코딩이란 무엇인지, 생성형 AI와 AI 코딩 도구가 개발자 역할과 소프트웨어 산업을 어떻게 바꾸는지 살펴봅니다.",
+  "tags": [
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/vibe-coding-ai-software-explosion/",
+  "date": "2026-05-15",
+  "image": "https://blog.igisam.com/app/uploads/2026/05/vibecoding.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "인구 소멸 막아낸 일본 도야마의 스몰 사이즈 전략",
+  "summary": "콤팩트 시티의 교과서, 일본 도야마.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/toyama-compact-city-%eb%8f%84%ec%95%bc%eb%a7%88/",
+  "date": "2026-05-06",
+  "image": "https://blog.igisam.com/app/uploads/2026/05/doyama_cho-1024x791.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "버크셔 해서웨이가 일본 금융 시장을 주목하는 이유",
+  "summary": "버크셔 해서웨이가 도쿄마린홀딩스 지분 2.49%를 취득했습니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/berkshire-hathaway-tokio-marine-japan-strategy/",
+  "date": "2026-04-24",
+  "image": "https://blog.igisam.com/app/uploads/2026/04/japan-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미쉐린 3스타 3개가 모인 도시",
+  "summary": "인구 20만 도시에 미쉐린 3스타가 3개.",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/san-sebastian-gastronomy-city-%eb%af%b8%ec%89%90%eb%a6%b0/",
+  "date": "2026-04-21",
+  "image": "https://blog.igisam.com/app/uploads/2026/04/illust_thumb-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 주택유산 트러스트의 명작 주택 계승 전략",
+  "summary": "일본에서는 명작 주택도 연식만으로 가치가 사라집니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/japan-housing-heritage-trust-%ec%a3%bc%ed%83%9d/",
+  "date": "2026-04-13",
+  "image": "https://blog.igisam.com/app/uploads/2026/04/013_thumbnail-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 에이전트, 소프트웨어의 가격표를 바꾸다",
+  "summary": "AI 에이전트는 소프트웨어 산업의 구조를 근본적으로 바꾸며, 기존 SaaS의 사용자 수 기반 과금 모델을 빠르게 재편하고 있습니다.",
+  "tags": [
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/ai-agent-pricing-model/",
+  "date": "2026-04-06",
+  "image": "https://blog.igisam.com/app/uploads/2026/04/image-3.jpeg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "MIPIM 2026: 회복을 준비하는 시장, 다시 기본으로",
+  "summary": "MIPIM 2026 현장에서 포착한 글로벌 부동산 시장의 분위기와 투자 흐름을 정리했습니다.",
+  "tags": [
+   "자본시장",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/mipim-2026-%eb%b6%80%eb%8f%99%ec%82%b0-%ec%8b%9c%ec%9e%a5-%ec%9d%b8%ec%82%ac%ec%9d%b4%ed%8a%b8/",
+  "date": "2026-04-01",
+  "image": "https://blog.igisam.com/app/uploads/2026/04/mipim.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "데이터센터의 열기가 아파트 온수로",
+  "summary": "스톡홀름은 데이터센터 폐열로 3만 세대를 난방합니다.",
+  "tags": [
+   "데이터센터",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/data-center-waste-heat-district-heating-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0/",
+  "date": "2026-03-31",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/hamina-conference-room-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 확산이 불러올 미래: 시트리니 시나리오 분석",
+  "summary": "시트리니 리서치의 가상 시나리오를 바탕으로 AI 확산이 고용, 소비, 사모대출 시장을 거쳐 금융 시스템에 미치는 구조적 영향을 분석합니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%8b%9c%ed%8a%b8%eb%a6%ac%eb%8b%88-ai-%ec%9d%bc%ec%9e%90%eb%a6%ac-%ec%82%ac%eb%aa%a8%eb%8c%80%ec%b6%9c-%ea%b8%88%ec%9c%b5%ec%9c%84%ea%b8%b0/",
+  "date": "2026-03-24",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/시트리니-리서치.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "하펜시티와 엘프필하모니가 만든 ‘프리미엄 도심’의 조건",
+  "summary": "엘프필하모니는 어떻게 하펜시티 전체를 ‘도심’으로 읽히게 만들었을까.",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/hafencity-elbphilharmonie-landmark-%ec%97%98%ed%94%84%ed%95%84%ed%95%98%eb%aa%a8%eb%8b%88/",
+  "date": "2026-03-18",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/kim003-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "독일 뒤셀도르프에서 배우는 살기 좋은 도시의 조건",
+  "summary": "베를린에 사는 한국인 건축가가 일하며 살아갈 도시를 다시 고를 수 있다면 뒤셀도르프를 꼽았습니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/dusseldorf-cosmopolitan-city-%eb%92%a4%ec%85%80%eb%8f%84%eb%a5%b4%ed%94%84/",
+  "date": "2026-03-12",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/cho_4_dusseldorf-1024x791.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "구글이 AI에 건 100년의 베팅",
+  "summary": "구글의 100년 만기 채권 발행을 중심으로 AI 투자와 신용시장, 그리고 빅테크 재무 전략의 새로운 흐름을 분석합니다.",
+  "tags": [
+   "데이터센터",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/%ea%b5%ac%ea%b8%80-100%eb%85%84%ec%b1%84%ea%b6%8c-ai-%ed%88%ac%ec%9e%90/",
+  "date": "2026-03-10",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/claudio-schwarz-ON2HazEg5rE-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울은 어떻게 다시 지어지는가",
+  "summary": "롯데월드타워부터 고속터미널까지, 서울의 랜드마크는 어떤 도시계획을 거쳐 만들어질까요?",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/seoul-urban-planning-%ec%84%9c%ec%9a%b8/",
+  "date": "2026-03-04",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/mita-64_re-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "금과 은, 2026년에 어떻게 투자해야 할까?",
+  "summary": "금과 은, 2026 시장은 안보 불안과 AI·태양광 산업 수요라는 독자적 엔진으로 랠리를 지속 중입니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%ea%b8%88%ea%b3%bc-%ec%9d%80-2026%eb%85%84%ec%97%90-%ec%96%b4%eb%96%bb%ea%b2%8c-%ed%88%ac%ec%9e%90%ed%95%b4%ec%95%bc-%ed%95%a0%ea%b9%8c/",
+  "date": "2026-02-27",
+  "image": "https://blog.igisam.com/app/uploads/2026/02/금-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI의 병목은 ‘칩’이 아니라 ‘전기’다",
+  "summary": "AI는 이제 연산 성능의 경쟁을 넘어 전력 확보 속도의 전쟁으로 진입했습니다.",
+  "tags": [
+   "데이터센터",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/ai%ec%9d%98-%eb%b3%91%eb%aa%a9%ec%9d%80-%ec%b9%a9%ec%9d%b4-%ec%95%84%eb%8b%88%eb%9d%bc-%ec%a0%84%ea%b8%b0%eb%8b%a4/",
+  "date": "2026-02-20",
+  "image": "https://blog.igisam.com/app/uploads/2026/02/electric-1024x678.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "닌텐도 본사가 호텔이 된 이유 | 일본 건축 재생의 선택",
+  "summary": "닌텐도 구본사, 교토 기요미즈 초등학교, 이가시 구청사.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%8b%8c%ed%85%90%eb%8f%84-%eb%b3%b8%ec%82%ac-%ed%98%b8%ed%85%94-%ec%9d%bc%eb%b3%b8-%ea%b1%b4%ec%b6%95%ec%9e%ac%ec%83%9d/",
+  "date": "2026-02-09",
+  "image": "https://blog.igisam.com/app/uploads/2026/02/28_nintendo_tadao_ando-1024x699.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 시대, 데이터센터는 '어디에' 세워지는가",
+  "summary": "데이터센터는 AI 확산으로 전력·입지·냉각이라는 물리적 제약에 다시 직면하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ec%9e%85%ec%a7%80-%ec%a0%84%eb%9e%b5/",
+  "date": "2026-02-06",
+  "image": "https://blog.igisam.com/app/uploads/2026/02/data1-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "머니네버슬립 | 글로벌 금융 인사이트 미디어",
+  "summary": "머니네버슬립은 미국 주식을 중심으로 글로벌 금융 시장의 흐름과 투자 인사이트를 전달하는 금융 콘텐츠 미디어로, UNFOLD와 협업하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "오피스",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%a8%b8%eb%8b%88%eb%84%a4%eb%b2%84%ec%8a%ac%eb%a6%bd/",
+  "date": "2026-02-06",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/머슬-로고-1024x1024.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이탈리아 볼로냐에서 배우는 살기 좋은 도시의 조건",
+  "summary": "정문도 담장도 없는 대학 도시, 이탈리아 볼로냐.",
+  "tags": [
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/bologna-city-%eb%b3%bc%eb%a1%9c%eb%83%90/",
+  "date": "2026-01-30",
+  "image": "https://blog.igisam.com/app/uploads/2026/01/illust_cho-1024x568.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "남프랑스의 소도시 아를은 어떻게 사람을 머물게 할까?",
+  "summary": "루마 아를은 방문객 수 대신 '체류'를 자산 전략의 핵심으로 삼습니다.",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/luma-arles-stay-based-asset-strategy-%ec%95%84%eb%a5%bc/",
+  "date": "2026-01-28",
+  "image": "https://blog.igisam.com/app/uploads/2026/01/Luma-Arles_thumb-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "롯폰기힐즈에서 아자부다이힐즈까지, 도쿄 한 구역을 40년간 책임진 모리빌딩 ②",
+  "summary": "모리빌딩은 어떻게 아마존 재팬 같은 글로벌 기업을 유치하는가?",
+  "tags": [
+   "오피스",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/mori-building-%eb%aa%a8%eb%a6%ac%eb%b9%8c%eb%94%a9-minato-placemaking-2/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2026/01/mori_2026-1024x613.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "롯폰기힐즈에서 아자부다이힐즈까지, 도쿄 한 구역을 40년간 책임진 모리빌딩 ①",
+  "summary": "도쿄 롯폰기힐즈, 아자부다이힐즈를 만든 모리빌딩.",
+  "tags": [
+   "오피스",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/mori-building-%eb%aa%a8%eb%a6%ac%eb%b9%8c%eb%94%a9-minato-placemaking-1/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2026/01/VGC_mori.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "조성익 | 홍익대 건축도시대학 교수, TRU건축사사무소 대표",
+  "summary": "홍익대 건축도시대학 교수, TRU건축사사무소 대표 건축가 조성익.",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%a1%b0%ec%84%b1%ec%9d%b5/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/sungik_cho.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "전종현 – 디자인·건축 저널리스트",
+  "summary": "전종현은 디자인·건축 저널리스트이자 에디터로, 다수의 디자인·공간 매체에서의 편집 경험을 바탕으로 산업과 공간을 읽는 시선을 UNFOLD에 기고하고 있습니다.",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%a0%84%ec%a2%85%ed%98%84/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/junjonghyun-portrait.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "뉴스레터 팝콘 – 리테일·공간 트렌드 인사이트",
+  "summary": "뉴스레터 팝콘은 리테일 프롭테크 기업 스위트스팟이 운영하는 트렌드 뉴스레터로, 떠오르는 리테일 공간과 소비 트렌드를 큐레이션해 UNFOLD에 전합니다.",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ed%8c%9d%ec%bd%98/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/e3a56e1b-f637-42dc-8426-9065430d76c8.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 전략리서치실 – 상업용 부동산 시장 분석",
+  "summary": "이지스자산운용 전략리서치실은 국내외 상업용 부동산 시장의 구조적 변화를 분석하며, 자산별 리스크와 투자 환경을 진단하는 전략 인사이트를 UNFOLD에 제공합니다.",
+  "tags": [
+   "물류",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%ed%88%ac%ec%9e%90%ec%a0%84%eb%9e%b5%ec%8b%a4/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "정희선 – 소비·산업 트렌드 애널리스트",
+  "summary": "정희선은 소비와 산업 트렌드를 분석해온 트렌드 애널리스트로, 『도쿄 트렌드 인사이트』 등 다수의 저서를 통해 일본 시장의 변화를 기록해왔으며, 그 인사이트를…",
+  "tags": [
+   "호텔",
+   "리테일",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%a0%95%ed%9d%ac%ec%84%a0/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/그림5.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "방승환 – 스마트시티·도시계획 전문가",
+  "summary": "방승환은 도시계획과 설계, 스마트시티를 전공한 전문가로 LG CNS에서 스마트시티 분야를 담당하며, 도시와 공간을 기반으로 한 인사이트를 UNFOLD에 기고하…",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%a9%ec%8a%b9%ed%99%98/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/방승환-사진.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "배문성 – 『부동산을 공부할 결심』저자 · 부동산 투자 분석",
+  "summary": "배문성은 『부동산을 공부할 결심』의 저자이자 금융투자업계 실무 경험과 연구를 바탕으로, 금리와 유동성 관점에서 부동산 시장을 해석하는 전문가로 UNFOLD에…",
+  "tags": [
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%b0%eb%ac%b8%ec%84%b1/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/배문성_크롭.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김효진 – 건축 미술작품 및 아 컨설턴트 · Ground A",
+  "summary": "김효진은 건축물 미술작품 및 아트 컨설팅 전문 기업 그라운드에이(Ground A)의 대표로, 상업·주거 공간의 맥락에 맞는 미술 작품을 통해 공간의 개성과 자…",
+  "tags": [
+   "호텔",
+   "오피스",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b9%80%ed%9a%a8%ec%a7%84/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/profile.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "박종민 – 건축가 · Foster + Partners",
+  "summary": "박종민은 영국 Foster + Partners에서 활동 중인 건축가로, 런던을 기반으로 건축·도시·문화·예술을 관찰하며 동시대 공간의 맥락과 변화를 기록하는…",
+  "tags": [
+   "오피스",
+   "리테일",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%a2%85%eb%af%bc/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/박종민-프로필.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "고성연 – 저널리스트 · 에디터",
+  "summary": "고성연은 비즈니스·산업·문화의 경계를 넘나들며 글을 써온 저널리스트이자 에디터로, 글로벌 경제지와 라이프스타일 미디어 경험을 바탕으로 동시대 산업과 문화의 흐…",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b3%a0%ec%84%b1%ec%97%b0/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/Porto_LuIz-I-by-SY-Ko-768x1024.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김정빈 – 서울시립대학교 도시공학과 교수",
+  "summary": "김정빈은 서울시립대학교 도시공학과 교수이자 Urban Designer & Placemaker로, 글로벌 도시 프로젝트와 공공자산 운영 경험을 바탕으로 플레이스…",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b9%80%ec%a0%95%eb%b9%88/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/KakaoTalk_20241223_151105721.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "박태원 – 광운대학교 도시계획부동산학과 교수",
+  "summary": "박태원은 광운대학교 도시계획부동산학과 교수로, 도시설계와 부동산 개발·정책을 연구해온 전문가이며 공공과 시장의 관점에서 도시의 구조와 변화를 해석하는 인사이트…",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ed%83%9c%ec%9b%90/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/image051.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "심희준 – 건축가 · 건축공방 대표",
+  "summary": "심희준은 독일과 유럽에서 건축 실무를 쌓은 건축가로, 건축과 도시의 구조를 국제적 관점에서 해석하는 인사이트를 UNFOLD에 기고하고 있습니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%8b%ac%ed%9d%ac%ec%a4%80/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/Hee-Jun-Sim.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "얼랩 | 도시·부동산 마케터, 소비자 관점의 개발 인사이트",
+  "summary": "얼랩은 건설사 마케터로 도시와 부동산이 소비자에게 어떤 의미의 자산이 될 수 있는지를 탐구하는 인사이트를 UNFOLD에 기고하고 있습니다.",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%96%bc%eb%9e%a9/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/urlab-e1758209741349.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김양아 | 경험·공간 전략 전문가,『감각의 설계자들』저자",
+  "summary": "김양아는 글로벌 브랜드의 공간 경험과 비즈니스 전략을 설계해온 전문가로, UNFOLD를 통해 도시·공간·브랜드 인사이트를 전합니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b9%80%ec%96%91%ec%95%84/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/yanga_kim.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "송영대 | Sou Fujimoto Architects 시니어 디자이너",
+  "summary": "Sou Fujimoto Architects 시니어 디자이너 송영대.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%86%a1%ec%98%81%eb%8c%80/",
+  "date": "2026-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/ydsong.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "월가가 바라본 2026년: 균형의 시대, 자본의 선택",
+  "summary": "2026년 월가 주요 기관들의 경제 전망을 한눈에 확인하세요.",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/2026%eb%85%84-%ec%9b%94%ea%b0%80-%ea%b2%bd%ec%a0%9c-%ec%a0%84%eb%a7%9d/",
+  "date": "2026-01-05",
+  "image": "https://blog.igisam.com/app/uploads/2026/01/christophe-hautier-902vnYeoWS4-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도쿄에서 2시간, 마에바시가 주목받는 이유 ②",
+  "summary": "길 정비에서 시작해 민관 협업, 1.5km 공공축 국제공모까지.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/maebashi-urban-regeneration-%eb%a7%88%ec%97%90%eb%b0%94%ec%8b%9c-2/",
+  "date": "2025-12-26",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/002.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "스위스 바젤에서 배우는 살기 좋은 도시의 조건",
+  "summary": "서울 용산구 크기에 박물관 40개.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/basel-livable-city-%eb%b0%94%ec%a0%a4/",
+  "date": "2025-12-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/005-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2026년 자본은 왜 피지컬 AI로 이동하는가",
+  "summary": "소프트웨어 AI 시대 이후 자본은 왜 실물 세계의 피지컬 AI로 이동하고 있을까?",
+  "tags": [
+   "금리·거시",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%94%bc%ec%a7%80%ec%bb%ac-ai/",
+  "date": "2025-12-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/67f53b5d0357cd4910e6d392_figure-01.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도쿄에서 2시간, 마에바시가 주목받는 이유 ①",
+  "summary": "일본 매력도 최하위였던 마에바시.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/maebashi-urban-regeneration-%eb%a7%88%ec%97%90%eb%b0%94%ec%8b%9c/",
+  "date": "2025-12-12",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/shiroiya_new2_thumb-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던 하이파 스튜디오가 말하는 공간 활성화의 비결",
+  "summary": "런던의 사회적 기업 하이파 스튜디오는 빈 상가를 예술가와 지역 커뮤니티를 위한 문화 공간으로 바꾸고 있습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ed%95%98%ec%9d%b4%ed%8c%8c-%ec%8a%a4%ed%8a%9c%eb%94%94%ec%98%a4/",
+  "date": "2025-12-09",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/hypha-stratford-may-1-1024x650.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스 빌더스, 청년 주거 공간을 바꾸다",
+  "summary": "이지스자산운용 임직원 봉사단 ‘이지스 빌더스’가 청년 주거 공간을 직접 개선하며, 공간을 통해 삶의 조건을 바꾸는 주거 개선 활동을 실천합니다.",
+  "tags": [
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%b4%ec%a7%80%ec%8a%a4-%eb%b9%8c%eb%8d%94%ec%8a%a4/",
+  "date": "2025-12-03",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/사진자료_추가-배포용1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "성수는 어떻게 힙해졌나",
+  "summary": "공장지대였던 성수동은 어떻게 서울의 핫플레이스가 됐을까?",
+  "tags": [
+   "주거",
+   "자본시장",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/seongsu-urban-development-%ec%84%b1%ec%88%98/",
+  "date": "2025-12-02",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/성수_iStock-2190379105_re-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "걷기 좋은 도시 알메르, 살기 좋은 조건을 한 번에",
+  "summary": "집에서 10분이면 호수, 10분이면 도서관.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%95%8c%eb%a9%94%eb%a5%b4-%ec%82%b4%ea%b8%b0%ec%a2%8b%ec%9d%80-%eb%8f%84%ec%8b%9c-%ec%a1%b0%ea%b1%b4/",
+  "date": "2025-11-28",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/daria-nepriakhina-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "센터필드, 국내 최초 WELL Core Platinum 인증 획득",
+  "summary": "센터필드는 국내 최초 WELL Core Platinum 인증을 통해, 오피스 자산에서 웰니스가 어떻게 성과와 가치로 연결되는지를 보여줍니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%84%bc%ed%84%b0%ed%95%84%eb%93%9c-well-core-platinum/",
+  "date": "2025-11-27",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/센터필드-1024x785.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "쿼르크, 파리 프리미엄 오피스의 새 기준",
+  "summary": "팬데믹 이후 오피스는 경험 중심 자산으로 재편 중입니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/paris-premium-office-kwerk-%ec%bf%bc%eb%a5%b4%ed%81%ac/",
+  "date": "2025-11-04",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/SALLE-DE-REUNION-MESSINE-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미·중 반도체 전쟁, 돈의 방향이 달라졌다",
+  "summary": "미국과 중국의 반도체 패권 경쟁이 자본의 흐름을 바꾸고 있습니다.",
+  "tags": [
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%af%b8%ec%a4%91-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%a0%84%ec%9f%81/",
+  "date": "2025-10-27",
+  "image": "https://blog.igisam.com/app/uploads/2025/10/vishnu-mohanan-zs4gtT8thO0-unsplash-1024x769.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "당신이 출근하는 강남, 어떻게 만들어졌을까요?",
+  "summary": "농경지였던 남서울이 어떻게 서울 최대 업무 중심지로 성장했을까요?",
+  "tags": [
+   "오피스",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ea%b0%95%eb%82%a8-how-gangnam-was-built/",
+  "date": "2025-10-24",
+  "image": "https://blog.igisam.com/app/uploads/2025/10/DJI_20230728080156_0395_D_re-1024x654.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "베일 벗은 마곡 랜드마크 원그로브 (ONE GROVE)",
+  "summary": "원그로브(One Grove)는 도심 속 업무·상업·공공 기능이 결합된 복합개발 프로젝트입니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/%ec%9b%90%ea%b7%b8%eb%a1%9c%eb%b8%8c-%eb%a7%88%ea%b3%a1/",
+  "date": "2025-09-26",
+  "image": "https://blog.igisam.com/app/uploads/2025/10/ogrvjpg.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "사모펀드는 왜 ABL로 이동하는가",
+  "summary": "자산담보대출 ABL이 사모펀드 업계의 새로운 핵심 전략으로 떠오르고 있습니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%82%ac%eb%aa%a8%ed%8e%80%eb%93%9c-abl/",
+  "date": "2025-09-26",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/jonathan-cooper-0O2Pp6-mOkY-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울 사대문 도심, 40년 만의 변화",
+  "summary": "서울시가 사대문 안 도심 최고 높이를 110m+α로 상향하며 CBD 재개발이 본격화됩니다.",
+  "tags": [
+   "오피스",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%84%9c%ec%9a%b8-seoul-cbd-redevelopment-2025/",
+  "date": "2025-09-24",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/iStock-1277692645_re-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "마루노우치가 도쿄 최고의 업무 지구가 된 비결 ②",
+  "summary": "도쿄 최고의 프리미엄 업무지구, 마루노우치.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%8f%84%ec%bf%84-%eb%a7%88%eb%a3%a8%eb%85%b8%ec%9a%b0%ec%b9%98-%eb%af%b8%ec%93%b0%eb%b9%84%ec%8b%9c%ec%a7%80%ec%87%bc-%ed%94%8c%eb%a0%88%ec%9d%b4%ec%8a%a4%eb%a9%94%ec%9d%b4%ed%82%b92/",
+  "date": "2025-09-18",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/dokyo-yeog-mich-bijeuniseu-jigu-geonmul-bam-ilbon-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "마루노우치가 도쿄 최고의 업무 지구가 된 비결 ①",
+  "summary": "도쿄 최고의 프리미엄 업무지구, 마루노우치.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%8f%84%ec%bf%84-%eb%a7%88%eb%a3%a8%eb%85%b8%ec%9a%b0%ec%b9%98-%eb%af%b8%ec%93%b0%eb%b9%84%ec%8b%9c%ec%a7%80%ec%87%bc-%ed%94%8c%eb%a0%88%ec%9d%b4%ec%8a%a4%eb%a9%94%ec%9d%b4%ed%82%b91/",
+  "date": "2025-09-18",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/dmitrijs-tokyo-sH5flaPFkh0-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이기훈",
+  "summary": "이지스자산운용 브랜드마케팅팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ea%b8%b0%ed%9b%88/",
+  "date": "2025-09-18",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/2021060401.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울형 15분 도시, 공공의 전략과 민간의 기회",
+  "summary": "서울형 15분 도시는 글로벌 창조계급을 서울로 끌어들이기 위한 공공의 전략이자, 민간에게는 새로운 기회가 될 수 있습니다.",
+  "tags": [
+   "데이터센터",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/15%eb%b6%84-%eb%8f%84%ec%8b%9c-%ec%84%9c%ec%9a%b8-unfold/",
+  "date": "2025-09-17",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/seoul.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "22년간 4조원 썼다... 노무라 부동산의 사운을 건 건물",
+  "summary": "노무라 부동산이 4조 원을 투입한 재개발 프로젝트 '블루 프론트 시바우라'를 소개합니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%85%b8%eb%ac%b4%eb%9d%bc-nomura-bluefront-shibaura/",
+  "date": "2025-09-10",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/about_project-01-e1757550231336-1024x621.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "여의도 ‘원센티널’, 밸류애드 전략으로 다시 태어나다",
+  "summary": "원센티널 (One Centinel)은 이지스자산운용의 밸류애드 전략이 적용된 오피스 자산입니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%9b%90%ec%84%bc%ed%8b%b0%eb%84%90-%eb%b0%b8%eb%a5%98%ec%95%a0%eb%93%9c/",
+  "date": "2025-09-03",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/원센티널-전후-비교-사진.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던 축제의 힘: 윔블던에서 프리즈까지, 공간 가치를 높이는 비결",
+  "summary": "윔블던, 첼시 플라워쇼, 프리즈 런던… 세계적인 축제는 어떻게 도시의 상권을 키우고 공간 가치를 높일까요?",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%9c%94%eb%b8%94%eb%8d%98-%ec%b2%bc%ec%8b%9c-%ed%94%84%eb%a6%ac%ec%a6%88-%eb%9f%b0%eb%8d%98-%ec%b6%95%ec%a0%9c-%ed%94%8c%eb%a0%88%ec%9d%b4%ec%8a%a4%eb%a9%94%ec%9d%b4%ed%82%a4/",
+  "date": "2025-08-26",
+  "image": "https://blog.igisam.com/app/uploads/2025/08/b_communitywebpage2.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "상업용 부동산 리트로핏, ESG 전략의 핵심이 되다",
+  "summary": "상업용 부동산 리트로핏은 탄소 감축과 자산 가치를 동시에 달성하는 ESG 전략으로 주목받고 있습니다.",
+  "tags": [],
+  "url": "https://blog.igisam.com/%ec%83%81%ec%97%85%ec%9a%a9-%eb%b6%80%eb%8f%99%ec%82%b0-%eb%a6%ac%ed%8a%b8%eb%a1%9c%ed%95%8f-esg/",
+  "date": "2025-08-22",
+  "image": "https://blog.igisam.com/app/uploads/2025/08/alexander-tsang-g0m0fMB6fss-unsplash-1024x930.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "“평일엔 도쿄, 주말엔 지방” 일본서 번지는 주거 구독",
+  "summary": "일본 부동산 시장에서 '주거'를 구독하는 서비스가 빠르게 확산 중입니다.",
+  "tags": [
+   "호텔",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%bc%eb%b3%b8-%ec%a3%bc%ea%b1%b0-%ea%b5%ac%eb%8f%85/",
+  "date": "2025-08-07",
+  "image": "https://blog.igisam.com/app/uploads/2025/08/public-1024x683.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 투자자들은 왜 유럽으로 향하고 있을까",
+  "summary": "최근 글로벌 기관투자자들은 미국을 넘어 유럽 자산시장으로 시선을 옮기고 있습니다.",
+  "tags": [
+   "호텔",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%ec%9c%a0%eb%9f%bd-%ed%88%ac%ec%9e%90-%ed%99%95%eb%8c%80-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ec%9e%90%eb%b3%b8/",
+  "date": "2025-08-04",
+  "image": "https://blog.igisam.com/app/uploads/2025/08/frederic-koberl-kD4RV6_EtRA-unsplash-1024x684.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던 브릭스톤, 위험한 동네에서 지역재생의 상징으로",
+  "summary": "이민자 커뮤니티가 밀집된 런던 남서부 브릭스톤은, 치안 문제로 악명이 높았던 동네에서 이국적인 문화를 즐길 수 있는 힙한 지역으로 탈바꿈하고 있습니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%eb%9f%b0%eb%8d%98-%eb%b8%8c%eb%a6%ad%ec%8a%a4%ed%86%a4-%ec%a7%80%ec%97%ad%ec%9e%ac%ec%83%9d/",
+  "date": "2025-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2025/07/그림1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2024년 지속가능경영보고서가 발간됐어요",
+  "summary": "이지스자산운용이 2024년 ESG 성과를 담은 지속가능경영보고서를 발간했습니다.",
+  "tags": [
+   "데이터센터",
+   "오피스",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/igis-2024-sustainability-report/",
+  "date": "2025-07-07",
+  "image": "https://blog.igisam.com/app/uploads/2025/07/이지스자산운용-지속가능경영보고서-1024x683.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "경기 보며 숙박, 온천까지… 일본 新 ‘스포츠 아레나’ 붐",
+  "summary": "일본 전역에서 스포츠 아레나가 복합 공간으로 진화하고 있습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%bc%eb%b3%b8-%ec%8a%a4%ed%8f%ac%ec%b8%a0-%ec%95%84%eb%a0%88%eb%82%98/",
+  "date": "2025-07-04",
+  "image": "https://blog.igisam.com/app/uploads/2025/07/다운로드-1.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "스테이블코인, 미국 패권을 위한 새로운 무기가 되다",
+  "summary": "미국은 왜 스테이블코인에 주목할까?",
+  "tags": [
+   "금리·거시",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%8a%a4%ed%85%8c%ec%9d%b4%eb%b8%94%ec%bd%94%ec%9d%b8-%eb%af%b8%ea%b5%ad-%ed%8c%a8%ea%b6%8c/",
+  "date": "2025-06-30",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/drawkit-illustrations-5xlHjrzQO54-unsplash-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "헤르조그 & 드 뫼롱, 서리풀 보이는 수장고 설계의 의미",
+  "summary": "세계적인 건축 듀오 헤르조그 & 드 뫼롱이 설계한 ‘서리풀 보이는 수장고’가 2028년, 서울 서초구 옛 정보사 부지에 들어섭니다.",
+  "tags": [
+   "리츠",
+   "금리·거시",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%97%a4%eb%a5%b4%ec%a1%b0%ea%b7%b8-%eb%93%9c%eb%ab%bc%eb%a1%b1-%ec%84%9c%eb%a6%ac%ed%92%80-%eb%b3%b4%ec%9d%b4%eb%8a%94-%ec%88%98%ec%9e%a5%ea%b3%a0-%ec%9d%98%eb%af%b8/",
+  "date": "2025-06-25",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/서리풀-1024x640.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 디벨로퍼들이 플레이스메이킹을 찾은 이유 ②",
+  "summary": "런던, 싱가포르, 도쿄는 위기 앞에서 플레이스메이킹을 선택했고, 그 중심에는 민간 디벨로퍼가 있었습니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/tokyo-london-singapore-placemaking-unfold5/",
+  "date": "2025-06-23",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/plq-1024x681.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 디벨로퍼들이 말하는 플레이스메이킹의 효과",
+  "summary": "런던, 싱가포르, 도쿄는 도시의 위기 앞에서 플레이스메이킹을 선택했고, 그 전략의 중심에는 민간 디벨로퍼가 있었습니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ea%b8%80%eb%a1%9c%eb%b2%8c-%eb%94%94%eb%b2%a8%eb%a1%9c%ed%8d%bc-%ed%94%8c%eb%a0%88%ec%9d%b4%ec%8a%a4%eb%a9%94%ec%9d%b4%ed%82%b9/",
+  "date": "2025-06-20",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/250418_MARUNOUCHI_新丸2.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 디벨로퍼들이 플레이스메이킹을 찾은 이유 ①",
+  "summary": "런던, 싱가포르, 도쿄에서 성공적인 개발사업을 이끈 디벨로퍼들은 2000년대 각 도시에서 위기를 맞이한다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/tokyo-london-singapore-placemaking-unfold4/",
+  "date": "2025-06-20",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/canrary-wharf2.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "10년, 7조 원으로 완성된 도쿄의 새 중심 토라노몬 힐스",
+  "summary": "도쿄의 토라노몬 힐스는 일본의 부동산 회사 모리빌딩이 2014년부터 10년이라는 긴 세월 동안 약 7조 원의 사업비를 들인 장기 재개발 프로젝트입니다.",
+  "tags": [
+   "오피스",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/10%eb%85%84-7%ec%a1%b0-%ed%86%a0%eb%9d%bc%eb%85%b8%eb%aa%ac-%ed%9e%90%ec%8a%a4-%eb%8f%84%ec%8b%9c%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8/",
+  "date": "2025-06-15",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/240829_1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 투자자들이 주목하는 멀티패밀리, 왜 지금인가",
+  "summary": "미국 멀티패밀리 시장은 공급 둔화와 임대 수요 급증이 맞물리며 주목받고 있습니다.",
+  "tags": [
+   "오피스",
+   "주거",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%88%ac%ec%9e%90%ec%9e%90-%eb%a9%80%ed%8b%b0%ed%8c%a8%eb%b0%80%eb%a6%ac/",
+  "date": "2025-06-05",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/elias-maria-XRbI6aRb_IU-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "관세 전쟁이 바꾼 판, 주목해야 할 투자처는?",
+  "summary": "미중 무역 갈등이 글로벌 투자 흐름을 어떻게 바꿨을까요?",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/us-china-tariff-war-investment-shifts/",
+  "date": "2025-05-14",
+  "image": "https://blog.igisam.com/app/uploads/2025/05/us-china-trade-war-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "킹스크로스, 런던의 도시 재생 성공 사례가 된 비결 공간",
+  "summary": "런던에서 가장 크고 성공한 도시 재개발 프로젝트로 꼽히는 킹스크로스의 변화를 UNFOLD에서 소개합니다.",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%82%b9%ec%8a%a4%ed%81%ac%eb%a1%9c%ec%8a%a4-%eb%9f%b0%eb%8d%98-urbanregeneration-unfold/",
+  "date": "2025-05-14",
+  "image": "https://blog.igisam.com/app/uploads/2025/05/P_KXC_PRJ_COL_001_N7437_kxweb-1920x1080-1.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도쿄 최대급 재개발 사업, 다카나와 게이트웨이 시티",
+  "summary": "다카나와 게이트웨이 시티는 일본의 민간 철도회사인 JR 동일본이 주도하는 도쿄 대규모 재개발 사업입니다.",
+  "tags": [
+   "호텔",
+   "리테일",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%eb%8f%84%ec%bf%84-%ec%b5%9c%eb%8c%80%ea%b8%89-%ec%9e%ac%ea%b0%9c%eb%b0%9c-%ec%82%ac%ec%97%85-%eb%8b%a4%ec%b9%b4%eb%82%98%ec%99%80-%ea%b2%8c%ec%9d%b4%ed%8a%b8%ec%9b%a8%ec%9d%b4-%ec%8b%9c%ed%8b%b0/",
+  "date": "2025-05-10",
+  "image": "https://blog.igisam.com/app/uploads/2025/05/전경-사진-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "리츠칼튼 선정한 이오타, 서울에 새 럭셔리 아이콘 예고",
+  "summary": "리츠칼튼이 약 15년 만에 서울에 귀환합니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/%eb%a6%ac%ec%b8%a0%ec%b9%bc%ed%8a%bc-%ec%9d%b4%ec%98%a4%ed%83%80/",
+  "date": "2025-04-28",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/이오타-서울-조감도-1-1-1024x723.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2025 미국 부동산 시장 전망: 구조적 변화와 유망 자산군",
+  "summary": "2025년 미국 상업용 부동산 시장은 자산 사이클의 구조적 변화와 기술 혁신에 따른 투자 전략 재편이 예상됩니다.",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "오피스"
+  ],
+  "url": "https://blog.igisam.com/2025-us-cre-outlook-structural-shift-assets/",
+  "date": "2025-04-22",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/fung-martin-1Hsu8a0cOck-unsplash-1024x500.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2025 아시아 상업용 부동산: 일본 주도 회복과 성장 섹터 부상",
+  "summary": "2025년 아시아 상업용 부동산 시장은 일본이 회복을 주도하고 있으며, 물류·멀티패밀리·데이터센터 등 구조적 수요 기반 섹터에 대한 투자 관심이 확대되고 있습…",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "오피스"
+  ],
+  "url": "https://blog.igisam.com/2025-asia-cre-outlook-logistics-multifamily-growth/",
+  "date": "2025-04-22",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/nobuyuki-konishi-_Y0e01LwR7M-unsplash-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2025 유럽 상업용 부동산 전망: 물류·멀티패밀리 중심의 회복 흐름",
+  "summary": "유럽 상업용 부동산은 물류와 멀티패밀리를 중심으로 안정적 수익률이 기대되는 가운데, 섹터별·지역별 투자 비중도 빠르게 재편되고 있습니다.",
+  "tags": [
+   "물류",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/2025-europe-cre-outlook-logistics-multifamily/",
+  "date": "2025-04-22",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/ed-robertson-ON6Xw8XEUQ8-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "파리가 꿈꾸는 미래, '15분 도시'는 우리 삶과 부동산을 어떻게 바꿀까?",
+  "summary": "집에서 15분 거리 안에 모든 인프라가 갖춰진 도시, 가능할까요?",
+  "tags": [
+   "주거",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/15-minute-city-urban-insight/",
+  "date": "2025-04-17",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/eddie-junior-LbspFN-1YK0-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "블랙록이 파나마 운하를 사들인 이유, 그리고 인프라 투자",
+  "summary": "블랙록이 주도한 228억 달러 규모의 항만 인수는 단순한 투자 이상의 의미를 지닙니다.",
+  "tags": [
+   "물류",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/blackrock-port-investment-trump-panama-canal/",
+  "date": "2025-04-11",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/Ship_Providence_Bay_at_panama_canal-1024x682-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "\"로봇이 빨래 갠다\" 입주자 받는다는 우븐시티",
+  "summary": "도요타가 건설 중인 미래 도시 ‘우븐 시티’가 베일을 벗었습니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/toyota-woven-city-smart-city-future/",
+  "date": "2025-03-30",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/Woven-City-Photo-10-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "KKR의 반격: 사모펀드의 ‘버크셔 전략’ 실험",
+  "summary": "KKR이 전통적인 사모펀드 운용 방식을 넘어 ‘버크셔 해서웨이식’ 장기 직접 투자 전략을 실험하고 있습니다.",
+  "tags": [
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/kkr-berkshire-style-strategy/",
+  "date": "2025-03-27",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/main-2.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 힐튼호텔 디지털 아카이빙 프로젝트 추진",
+  "summary": "이지스자산운용이 남산 밀레니엄 힐튼호텔의 마지막 순간을 기록하는 디지털 아카이빙 프로젝트를 통해 건축과 기억, 도시의 유산을 미래에 전합니다.",
+  "tags": [
+   "호텔",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%9e%90%ed%8a%bc%ed%98%b8%ed%85%94-%eb%94%94%ec%a7%80%ed%84%b8-%ec%95%84%ec%b9%b4%ec%9d%b4%eb%b9%99-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8/",
+  "date": "2025-03-25",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/Millennium-Hilton-Seoul-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스-SK증권",
+  "summary": "이지스자산운용과 SK증권, 연세대바이오헬스기술지주가 유망 바이오헬스 스타트업을지원합니다.",
+  "tags": [
+   "자본시장",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-sk%ec%a6%9d%ea%b6%8c-%ec%97%b0%ec%84%b8%eb%8c%80%eb%b0%94%ec%9d%b4%ec%98%a4%ed%97%ac%ec%8a%a4%ea%b8%b0%ec%88%a0%ec%a7%80%ec%a3%bc/",
+  "date": "2025-03-24",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/이지스자산운용-sk증권-연세대학교바이오헬스기술지주-mou-기념-사진-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "런던 금융가에서 열린 예술 행사",
+  "summary": "런던의 금융 중심지에서 열리는 특별한 예술 행사 'Sculpture in the City'를 소개합니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/art-in-london-financial-district/",
+  "date": "2025-03-21",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/Z4A7904-1536x1024-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 공중목욕탕 '고스기유', 공간을 통해 문화를 이어가다",
+  "summary": "고스기유는 일본 도쿄의 전통 공중목욕탕이 젊은 운영진의 손길을 거쳐 복합문화공간으로 재탄생한 곳입니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/japan-public-bath-kosugiyu/",
+  "date": "2025-03-12",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/고스기유-탈의실.jpeg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "하이퍼스케일 데이터센터, 이지스의 새로운 투자 자산",
+  "summary": "안산에 하이퍼스케일 데이터센터가 들어섭니다.",
+  "tags": [
+   "데이터센터",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%ec%95%88%ec%82%b0-%ed%95%98%ec%9d%b4%ed%8d%bc%ec%8a%a4%ec%bc%80%ec%9d%bc-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0/",
+  "date": "2025-03-12",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/조감도안산데이터센터-1024x723.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "블랙스톤 AI 투자: 어떤 분야에 집중하고 있을까?",
+  "summary": "블랙스톤 AI 투자로 AI 산업에 대한 대규모 자본이 유입되며, KKR, 블랙록, 소프트뱅크도 함께 패권을 차지하기 위한 경쟁을 벌이고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/blackstone-ai-investments-power-play/",
+  "date": "2025-03-11",
+  "image": "https://blog.igisam.com/app/uploads/2025/03/rachael-ren-U94eGGi_1ZY-unsplash-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미래를 여는 열쇠, 양자컴퓨팅의 잠재력을 알아봅니다",
+  "summary": "양자컴퓨팅은 혁신을 이끄는 기술입니다.",
+  "tags": [
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/quantum-computing-key-to-the-future/",
+  "date": "2025-02-06",
+  "image": "https://blog.igisam.com/app/uploads/2025/02/michael-dziedzic-qDG7XKJLKbs-unsplash-1024x804.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "“목표는 중동의 몰디브” 사우디의 홍해 개발 사업",
+  "summary": "사우디가 ‘중동의 몰디브’를 꿈꾸며 진행 중인 홍해 개발 프로젝트.",
+  "tags": [
+   "호텔",
+   "리츠",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%eb%aa%a9%ed%91%9c%eb%8a%94-%ec%a4%91%eb%8f%99%ec%9d%98-%eb%aa%b0%eb%94%94%eb%b8%8c-%ec%82%ac%ec%9a%b0%eb%94%94%ec%9d%98-%ed%99%8d%ed%95%b4-%ea%b0%9c%eb%b0%9c-%ec%82%ac%ec%97%85/",
+  "date": "2025-01-19",
+  "image": "https://blog.igisam.com/app/uploads/2025/01/Grand-Hyatt-new.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "위기의 그림자 속 기회: 2025 상업용 부동산 시장을 전망했습니다",
+  "summary": "2025년 상업용 부동산 시장은 위기의 그림자 속 기회를 찾을 수 있을까요?",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "호텔"
+  ],
+  "url": "https://blog.igisam.com/2025-commercial-real-estate-outlook/",
+  "date": "2025-01-10",
+  "image": "https://blog.igisam.com/app/uploads/2025/01/COVER_f-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "월스트리트가 예측한 2025년 투자 전망을 알아봅니다",
+  "summary": "2025년, 투자 대가들은 어떤 시장 변화를 예측할까요?",
+  "tags": [
+   "주거",
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/wall-street-2025-investment-outlook/",
+  "date": "2025-01-08",
+  "image": "https://blog.igisam.com/app/uploads/2025/01/patrick-weissenberger-uJhgEXPqSPk-unsplash-1024x684.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "팩토리얼 성수, CES 2025 혁신상 수상 스마트 오피스",
+  "summary": "CES 2025에서 혁신상을 받은 팩토리얼 성수의 스마트 운영 시스템을 통해 부동산 가치 변화의 가능성을 탐구합니다.",
+  "tags": [
+   "오피스",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%8c%a9%ed%86%a0%eb%a6%ac%ec%96%bc-%ec%84%b1%ec%88%98-ces-2025/",
+  "date": "2025-01-08",
+  "image": "https://blog.igisam.com/app/uploads/2025/01/팩토리얼-성수-OS-1024x683.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "오사카 5조 원 도시 재개발, 공원이 된 철도 부지",
+  "summary": "오사카에서 진행 중인 5조 원 규모의 도시 재개발 프로젝트 '그랜드 그린 오사카'.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/osaka-urban-redevelopment/",
+  "date": "2025-01-05",
+  "image": "https://blog.igisam.com/app/uploads/2025/01/GGNOsaka17110094ERA-1024x668.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "플레이스메이킹, 공간의 가치를 높이는 전략",
+  "summary": "플레이스메이킹은 공간의 쓰임과 맥락을 고려해 장소에 의미를 더하는 전략입니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/tokyo-london-singapore-placemaking-unfold1/",
+  "date": "2024-12-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/상가폴.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "플레이스메이킹을 완성하는 3가지 요소",
+  "summary": "플레이스메이킹에서 ‘브랜드와 경험’은 중요합니다.",
+  "tags": [
+   "개발",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/tokyo-london-singapore-placemaking-unfold2/",
+  "date": "2024-12-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/그림1-1024x575.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 금리인상, 상업용 부동산엔 어떤 파급력이 있을까?",
+  "summary": "일본의 금리 인상이 상업용 부동산 시장에 미치는 영향은?",
+  "tags": [
+   "금리·거시",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/japan-rate-hike-real-estate-impact/",
+  "date": "2024-12-04",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/cullen-cedric-uoEvw-2C-JM-unsplash-e1733291483639.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "엘름그린 & 드라그셋, 도시 공간을 바꾸는 현대미술",
+  "summary": "도시 공간과 사람의 관계를 미술로 풀어내는 엘름그린 & 드라그셋.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/elmgreen-dragset-public-art/",
+  "date": "2024-12-04",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/1732496442063_jw1U9T3WPu-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도쿄 음식 테마파크, 공간의 가치와 변화까지 한 번에",
+  "summary": "도쿄의 음식 테마파크는 단순한 외식 공간을 넘어 도시의 랜드마크로 자리잡고 있습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%8f%84%ec%bf%84-%ec%9d%8c%ec%8b%9d-%ed%85%8c%eb%a7%88%ed%8c%8c%ed%81%ac-%ea%b3%b5%ea%b0%84%ea%b0%80%ec%b9%98/",
+  "date": "2024-11-22",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/image-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "디큐브시티 리노베이션, 일과 삶을 잇는 도시 공간",
+  "summary": "디큐브시티 신도림이 리노베이션을 통해 일과 삶이 공존하는 복합 공간으로 탈바꿈하고 있습니다.",
+  "tags": [
+   "리테일",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/dcubecity-redevelopment/",
+  "date": "2024-11-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/11/KakaoTalk_20251002_114442889.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "3D 프린터의 잠재력: 집과 호텔, 그리고 마트도 건설합니다.",
+  "summary": "3D 프린터가 어디까지 건축물을 만들어낼 수 있을까요?",
+  "tags": [
+   "호텔",
+   "자본시장",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/3d-printing-construction-homes-hotels-markets/",
+  "date": "2024-11-07",
+  "image": "https://blog.igisam.com/app/uploads/2024/11/image-9.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "전기차 화재 대응, 자산관리의 새로운 과제",
+  "summary": "전기차 보급이 확산되면서 화재 안전이 부동산 자산관리의 새로운 이슈로 떠오르고 있습니다.",
+  "tags": [
+   "주거",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/ev-fire-risk-asset-management/",
+  "date": "2024-10-31",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/maxim-hopman-lcysD7F8ycc-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "첼시부터 NFL까지: 스포츠 투자가 유망한 이유를 분석했습니다",
+  "summary": "스포츠 산업이 투자 시장의 핫스팟이 된 이유!",
+  "tags": [
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/capital-flows-into-sports-from-chelsea-to-nfl/",
+  "date": "2024-10-29",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/image-25.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "Gail’s Bakery, 영국 부동산의 입지 경쟁력을 높이다",
+  "summary": "영국 로컬 브랜드 Gail’s Bakery는 단순한 빵집을 넘어 부동산 자산의 가치를 높이는 요소로 작용하고 있습니다.",
+  "tags": [
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/gails-bakery-real-estate-value/",
+  "date": "2024-10-27",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/battersea_Sqaure_03.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "호텔 투자 늘리는 글로벌 투자자들, 그 이유를 분석합니다.",
+  "summary": "호텔 투자 시장이 다시 뜨고 있습니다.",
+  "tags": [
+   "호텔",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/why-global-investors-are-buying-hotels/",
+  "date": "2024-10-18",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/luxury_hotel_room_white_tone.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, GRESB 아시아 오피스 ESG 평가 1위",
+  "summary": "글로벌 ESG 평가기관 GRESB에서 이지스자산운용이 아시아 오피스 부문 1위를 기록했습니다.",
+  "tags": [
+   "오피스",
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/gresb-esg/",
+  "date": "2024-10-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/GRESB.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "충무로15빌딩, 이지스의 슬기로운 밸류애드 전략",
+  "summary": "충무로15빌딩이 이지스자산운용의 밸류애드 전략을 통해 도심형 오피스로 새롭게 탈바꿈했습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/chungmuro15-value-add/",
+  "date": "2024-10-14",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/내부_187.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "원그로브, 마곡을 대표하는 새로운 랜드마크",
+  "summary": "원그로브는 마곡의 업무·일상·도시 흐름을 어떻게 바꾸고 있을까요?",
+  "tags": [
+   "오피스",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ec%9b%90%ea%b7%b8%eb%a1%9c%eb%b8%8c-%eb%a7%88%ea%b3%a1-%eb%9e%9c%eb%93%9c%eb%a7%88%ed%81%ac-%ec%98%a4%ed%94%bc%ec%8a%a4/",
+  "date": "2024-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2024/09/one-grove2.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "데이터센터 폐열, 새로운 친환경 에너지로 주목",
+  "summary": "데이터센터에서 발생하는 폐열이 새로운 친환경 에너지원으로 주목받고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/data-center-waste-heat-energy/",
+  "date": "2024-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/에너지.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "워케이션, 일과 삶을 잇는 업무 방식",
+  "summary": "바다와 숲에서 일과 휴식을 병행하며 네트워킹을 강화하는 이지스자산운용의 워케이션 제도를 소개합니다.",
+  "tags": [],
+  "url": "https://blog.igisam.com/workation-work-culture/",
+  "date": "2024-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2024/10/KakaoTalk_20240920_095344261_12.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "꺼지지 않는 R의 공포, 리츠 자산이 주목받고 있습니다.",
+  "summary": "R의 공포 속에서도 대형 투자자들은 리츠(REITs) 자산에 주목하고 있습니다.",
+  "tags": [
+   "리츠",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/recession-fears-drive-interest-in-reits/",
+  "date": "2024-09-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/09/d-koi-_zFVwcKZh10-unsplash-1024x585.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "낙후한 도쿄역의 변신... 도쿄의 새 얼굴이 되다",
+  "summary": "도쿄역 재개발은 마루노우치와 야에스 일대의 초고층 빌딩과 복합시설을 통해 도심을 혁신하는 프로젝트입니다.",
+  "tags": [
+   "오피스",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%eb%82%a1%ec%9d%80-%ec%84%9c%ec%9a%b8%ec%97%ad%ea%b3%bc-%eb%b9%84%ea%b5%90-%eb%8f%84%ec%8b%ac-%ec%9e%ac%ea%b0%9c%eb%b0%9c%eb%a1%9c-%ed%99%9c%eb%a0%a5-%eb%90%98%ec%b0%be%ec%9d%80-%ec%9d%bc%eb%b3%b8/",
+  "date": "2024-09-22",
+  "image": "https://blog.igisam.com/app/uploads/2024/09/aIRwRbk6lkXwENRKj3MdvG5AZYA9pZbGExSTe1xE1Q5DDGbNh1EtLI9FgXiUg6C5AXmIN8hKzA3r1RG5JTErEyNkw5dq6vcQ9c-9ZBjfBagh26mA8oaY7IdDq0T1w2_RcPfOPAFaAI2wdkb46w2qOQ.webp",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 9기 신입사원 모집 안내",
+  "summary": "이지스자산운용이 9기 신입사원을 모집합니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/igisam-9th-recruitment/",
+  "date": "2024-09-12",
+  "image": "https://blog.igisam.com/app/uploads/2024/09/공채썸넬.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "태평로빌딩, ‘네이버 1784’ 사옥처럼 바뀝니다",
+  "summary": "이지스자산운용이 이지스밸류플러스리츠, 이지스레지던스리츠, 네이버클라우드, 네이버랩스, 삼우종합건축사사무소와 함께 ‘테크 컨버전스 공간 플랫폼 공동 개발’을 위…",
+  "tags": [
+   "오피스",
+   "주거",
+   "리츠"
+  ],
+  "url": "https://blog.igisam.com/%ed%83%9c%ed%8f%89%eb%a1%9c%eb%b9%8c%eb%94%a9-%eb%84%a4%ec%9d%b4%eb%b2%84-1784-%ec%82%ac%ec%98%a5%ec%b2%98%eb%9f%bc-%eb%b0%94%eb%80%9d%eb%8b%88%eb%8b%a4/",
+  "date": "2024-08-28",
+  "image": "https://blog.igisam.com/app/uploads/2024/08/테크-컨버전스-공간-플랫폼-공동-개발-MOU-체결식-사진2-1024x666.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "사모펀드들이 아파트에 투자하는 이유는 임대료에 있습니다.",
+  "summary": "​사모펀드들이 아파트 시장에 대규모 투자를 진행하는 이유는 무엇일까요?",
+  "tags": [
+   "오피스",
+   "주거",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/apartment-investment-boom-driven-by-rents/",
+  "date": "2024-08-27",
+  "image": "https://blog.igisam.com/app/uploads/2024/08/ricardo-gomez-angel-iYQT6PNToYo-unsplash-1024x824.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "남산스퀘어가 '이렇게' 새로워졌습니다",
+  "summary": "남산스퀘어가 새로운 공간으로 변화하고 있습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%eb%82%a8%ec%82%b0%ec%8a%a4%ed%80%98%ec%96%b4%ea%b0%80-%ec%9d%b4%eb%a0%87%ea%b2%8c-%ec%83%88%eb%a1%9c%ec%9b%8c%ec%a1%8c%ec%8a%b5%eb%8b%88%eb%8b%a4/",
+  "date": "2024-08-26",
+  "image": "https://blog.igisam.com/app/uploads/2024/08/001.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "뛰고 맡고 만진다! 일본의 몰입형 전시공간 3곳",
+  "summary": "일본에서 몰입형 전시가 진화하고 있습니다.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%9b%b0%ea%b3%a0-%eb%a7%a1%ea%b3%a0-%eb%a7%8c%ec%a7%84%eb%8b%a4-%ec%9d%bc%eb%b3%b8%ec%97%90%ec%84%9c-%eb%9c%a8%eb%8a%94-%eb%aa%b0%ec%9e%85%ed%98%95-%ec%a0%84%ec%8b%9c%ea%b3%b5%ea%b0%84/",
+  "date": "2024-08-21",
+  "image": "https://blog.igisam.com/app/uploads/2024/08/immersive-fort.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "전력 확보 전쟁에 뛰어든 투자 거인들의 행보를 알아봅니다.",
+  "summary": "​AI 기술의 발전으로 데이터센터 전력 수요가 급증하면서, 전력 인프라의 중요성이 부각되고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/why-big-money-is-chasing-electricity-assets/",
+  "date": "2024-08-13",
+  "image": "https://blog.igisam.com/app/uploads/2024/08/terry-vlisidis-WsEbnsnKbUE-unsplash-1024x678.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "1인 가구와 집값 상승, 코리빙을 밀어올리다",
+  "summary": "​1인 가구의 증가와 높은 주택 가격으로 인해 개인 공간과 공동 시설을 결합한 코리빙하우스가 새로운 주거 대안으로 떠오르고 있습니다.",
+  "tags": [
+   "주거",
+   "자본시장",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/why-solo-living-and-high-prices-fuel-co-living/",
+  "date": "2024-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/CK_tc00670000329-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "배터시 파워 스테이션, 런던을 다시 움직인 도시재생",
+  "summary": "런던 배터시 파워 스테이션은 폐쇄된 화력발전소를 주거·상업·문화가 결합된 도시 자산으로 재탄생시킨 대표 사례입니다.",
+  "tags": [
+   "데이터센터",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/%eb%b0%b0%ed%84%b0%ec%8b%9c-%ed%8c%8c%ec%9b%8c-%ec%8a%a4%ed%85%8c%ec%9d%b4%ec%85%98-%eb%9f%b0%eb%8d%98-%eb%8f%84%ec%8b%9c%ec%9e%ac%ec%83%9d/",
+  "date": "2024-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/SatWeb099-2000x1334-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용이 전망하는 2024 하반기 부동산 시장",
+  "summary": "이지스자산운용이 바라보는 2024 하반기 부동산 시장은 선택적 회복이 진행되는 국면입니다.",
+  "tags": [
+   "오피스",
+   "금리·거시",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/2024-h2-real-estate-outlook/",
+  "date": "2024-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/tokyo-1342657_1280.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "규제가 풀리는 지금, 리츠의 성장이 기대되는 이유",
+  "summary": "부동산 간접투자 상품인 리츠(REITs)가 규제 완화를 계기로 다시 주목받고 있습니다.",
+  "tags": [
+   "리츠",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/why-reits-are-growing-as-regulations-ease/",
+  "date": "2024-07-17",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/grant-ritchie-FBkrQhnLQoY-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "포르쉐와 벤틀리, 이제 ‘집’도 팝니다",
+  "summary": "고급차 브랜드 부동산, 브랜드 경험을 주거 공간으로 확장하는 전략을 살펴봅니다.",
+  "tags": [
+   "주거",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/luxury-car-branded-residence-by-unfold/",
+  "date": "2024-07-17",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/Bugatti-Room-4-1080x570-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "요즘 MZ는 이렇게 산다: 코리빙으로 본 주거 트렌드",
+  "summary": "코리빙이 MZ세대의 주거 트렌드로 떠오르고 있습니다.",
+  "tags": [
+   "리테일",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/co-living-housing-trends-mz-generation/",
+  "date": "2024-07-10",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/pixasquare-4ojhpgKpS68-unsplash-1024x1024.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "하라카도 하라주쿠, 도큐부동산의 창조시설 실험",
+  "summary": "하라카도 하라주쿠는 도큐부동산이 기획한 창조형 상업시설입니다.",
+  "tags": [
+   "리테일",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/harakado-harajuku-tokyu-unfold-by-igis-%eb%8f%84%ec%bf%84/",
+  "date": "2024-07-10",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/main2.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울 서순라길 로컬 콘텐츠가 만든 거리의 가치",
+  "summary": "서울에서 가장 '핫한 거리'로 떠오른 서순라길.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/seoul-seosunragil-gamseong-local-content-%ec%84%9c%ec%88%9c%eb%9d%bc%ea%b8%b8/",
+  "date": "2024-07-03",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/썸네일-1024x545.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "티마크 호텔 명동, 프리미엄 오피스로 전환되다",
+  "summary": "티마크 호텔 명동이 프리미엄 오피스로 리포지셔닝 되며, 유휴 호텔 자산의 새로운 활용 모델을 제시하고 있습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/tmark-hotel-office-conversion/",
+  "date": "2024-07-03",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/image-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "고금리에도 강한 카지노 리츠, 지금 주목해야 할 이유",
+  "summary": "고금리 기조 속에서도 성장세를 보이는 카지노 리츠.",
+  "tags": [
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/casino-reits-in-high-interest-rate-era/",
+  "date": "2024-06-28",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/chris-liverani-MJX7-BAdkt0-unsplash-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "츠타야 시부야 리뉴얼, 공간은 어떻게 변했을까",
+  "summary": "츠타야 시부야 리뉴얼로 24년 만에 '서점'을 버리고 '체험형 공간'으로 재탄생했습니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%8b%9c%eb%b6%80%ec%95%bc-%ec%b8%a0%ed%83%80%ec%95%bc-%eb%a6%ac%eb%89%b4%ec%96%bc-%ea%b3%b5%ea%b0%84%ec%a0%84%eb%9e%b5/",
+  "date": "2024-06-25",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/img-201911_2.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI 시대, 일자리를 지키기 위한 생존 전략을 알아봅니다",
+  "summary": "AI와 자동화가 일자리를 대체하는 시대.",
+  "tags": [],
+  "url": "https://blog.igisam.com/ai%ec%9d%98-%ec%9d%bc%ec%9e%90%eb%a6%ac-%ea%b3%b5%ec%8a%b5-%ec%82%b4%ec%95%84%eb%82%a8%ea%b8%b0-%ec%9c%84%ed%95%b4%ec%84%a0/",
+  "date": "2024-06-20",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/ben-sweet-2LowviVHZ-E-unsplash-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 첫 지속가능경영보고서 발간",
+  "summary": "이지스자산운용이 첫 지속가능경영보고서를 발간했습니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/sustainability-report-esg-2024/",
+  "date": "2024-06-20",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/지속가능경영보고서-이미지.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울 오피스와 호텔 앞에는 왜 조각품이 있을까?",
+  "summary": "서울의 오피스, 호텔, 병원 앞에 설치된 예술 작품들.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/facotorialseongsu-art-in-public-area-unfold/",
+  "date": "2024-06-18",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/DSC8372-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "AI와 로봇이 일하는 미래 물류센터, 현실이 됐습니다",
+  "summary": "AI와 로봇이 실제로 운영하는 물류센터가 현실이 되었습니다.",
+  "tags": [
+   "물류",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/ai-robot-powered-future-logistics-center/",
+  "date": "2024-06-11",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/image-9-1024x576.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "K-리츠 성장 전략, 국내 리츠 시장은 어디로 가는가",
+  "summary": "내 K-리츠 시장은 제도 변화와 투자자 인식 전환을 계기로 새로운 성장 국면에 접어들고 있습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리츠"
+  ],
+  "url": "https://blog.igisam.com/k-%eb%a6%ac%ec%b8%a0-%ec%84%b1%ec%9e%a5%ec%a0%84%eb%9e%b5/",
+  "date": "2024-06-05",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/박준우팀장님.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "박소영",
+  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "리츠",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%86%8c%ec%98%81/",
+  "date": "2024-06-05",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/프로필수정.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "인플레이션 시대, 미국인들이 맥도날드를 떠나는 이유",
+  "summary": "인플레이션 속 맥도날드가 더 이상 가성비가 아니라는 미국 소비자들.",
+  "tags": [
+   "금리·거시",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%af%b8%ea%b5%ad-%ec%9d%b8%ed%94%8c%eb%a0%88%ec%9d%b4%ec%85%98-%eb%a7%a5%eb%8f%84%eb%82%a0%eb%93%9c/",
+  "date": "2024-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2024/05/janet-ganbold-d6ZHUYuqTJ8-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "노먼 포스터의 건축 세계",
+  "summary": "하이테크 건축의 대가, 노먼포스터.",
+  "tags": [
+   "리츠",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/norman-foster-architecture-korea_unfold/",
+  "date": "2024-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2024/05/apple.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "팩토리얼 성수, 사용자 경험으로 진화한 3세대 오피스",
+  "summary": "오피스의 중심이 공간에서 사람으로 이동하고 있습니다.",
+  "tags": [
+   "오피스",
+   "자본시장",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/factorial-seongsu-3rd-gen-office/",
+  "date": "2024-05-17",
+  "image": "https://blog.igisam.com/app/uploads/2024/05/단체사진보정컷.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "블랙록의 첫 RWA 펀드 ‘BUIDL’, 무엇이 다른가",
+  "summary": "블랙록이 출시한 RWA 펀드 BUIDL.",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/blackrock-buidl-rwa-fund-overview-%eb%b8%94%eb%9e%99%eb%a1%9d/",
+  "date": "2024-05-09",
+  "image": "https://blog.igisam.com/app/uploads/2024/05/shubham-dhage-208asI7iZiU-unsplash-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 지역사회와 함께하는 지속가능한 길",
+  "summary": "이지스자산운용은 지역사회와 상생을 통해 지속가능한 부동산 가치를 만들어갑니다.",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/sustainable-investment-community/",
+  "date": "2024-04-26",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/joel-muniz-qvzjG2pF4bE-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 상장리츠 배당 안정성 강화 전략",
+  "summary": "이지스자산운용은 상장리츠 배당 안정성과 예측 가능성을 높이기 위한 전략을 강화하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "오피스"
+  ],
+  "url": "https://blog.igisam.com/listed-reits-dividend-strategy/",
+  "date": "2024-04-24",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/리츠로고.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "연남동, 조용한 주택가에서 핫플이 되기까지 연남동",
+  "summary": "연남동은 조용한 주택가에서 서울 대표 핫플레이스로 성장했습니다.",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/yeonnamdong-retail-trend-report/",
+  "date": "2024-04-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/1712025193217.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, K리츠에 주주서한을 전합니다",
+  "summary": "이지스자산운용은 리츠 시장의 대중화를 위해 개인 투자자와의 소통을 강화하고 있습니다.",
+  "tags": [
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/k%eb%a6%ac%ec%b8%a0-%ec%a3%bc%ec%a3%bc%ec%84%9c%ed%95%9c/",
+  "date": "2024-04-22",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/mediamodifier-S3Lig53867M-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이제 리츠를 볼 시간, 금리 인하와 함께 움직인다",
+  "summary": "금리 인하가 가시화되며 리츠(REITs)에 대한 기대가 커지고 있습니다.",
+  "tags": [
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/reits-opportunity-after-rate-cuts/",
+  "date": "2024-04-19",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/reits.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "10대들의 패션거리는 옛말! 시부야가 달라졌어요 시부야",
+  "summary": "도쿄 시부야는 지금 대대적인 재개발 중입니다.",
+  "tags": [
+   "오피스",
+   "리테일",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ec%8b%9c%eb%b6%80%ec%95%bc-shibuya-urban-redevelopment-by-igis/",
+  "date": "2024-04-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/Crowds-of-Pedestrians-at-Tokyo-Famous-Shibuya-Crossing-1024x681.jpeg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "금리가 내리면 전세가격은 어떻게 될까?",
+  "summary": "금리 인하 국면에서 전세시장은 다시 움직이기 시작했습니다.",
+  "tags": [
+   "주거",
+   "금리·거시",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ea%b8%88%eb%a6%ac-%ec%9d%b8%ed%95%98-%ec%9d%b4%ed%9b%84-%ec%a0%84%ec%84%b8%ea%b0%80%ea%b2%a9-%ec%a0%84%eb%a7%9d/",
+  "date": "2024-04-02",
+  "image": "https://blog.igisam.com/app/uploads/2024/04/thumsnail-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미국 오피스가 주거 공간으로 변신하고 있는 이유",
+  "summary": "빈 공간의 새로운 주인을 찾아드립니다.",
+  "tags": [
+   "오피스",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/mi-guk-opiseu-jugyeo-hyoseong/",
+  "date": "2024-03-26",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/brett-jordan-oIZI7ZnIn7Y-unsplash-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "아시아 투자자들이 AI 시대 데이터센터에 베팅하는 이유",
+  "summary": "AI 혁신이 데이터 수요를 폭발적으로 늘리면서, 아시아 주요 투자자들이 데이터센터 인프라에 대규모 자본을 투입하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%ec%95%84%ec%8b%9c%ec%95%84-%ed%88%ac%ec%9e%90%ec%9e%90-ai-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ed%88%ac%ec%9e%90%ec%9d%b4%ec%9c%a0/",
+  "date": "2024-03-20",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/ilgmyzin-agFmImWyPso-unsplash-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 서울역 메트로타워·서울로타워 인수",
+  "summary": "이지스자산운용이 서울역 인근 메트로타워와 서울로타워를 인수했습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/seoul-station-metro-seoullo-tower/",
+  "date": "2024-03-20",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/01-조감도_s.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "소니는 왜 도쿄 한복판에 공원을 만들었나",
+  "summary": "소니는 도쿄 긴자 한복판에 건물을 짓는 대신 공원을 만들었습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/sony-ginza-park-in-tokyo-unfold-by-igis/",
+  "date": "2024-03-19",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/Gsp-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 신재생에너지 인프라 펀드로 ESG 실천",
+  "summary": "이지스자산운용이 신재생에너지 인프라 펀드를 통해 ESG 경영을 실천합니다.",
+  "tags": [
+   "데이터센터",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/renewable-energy-infra-fund/",
+  "date": "2024-03-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/신재생에너지.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "전기차 대중화의 핵심, 충전 인프라 시장이 움직인다",
+  "summary": "전기차 보급이 본격화되면서 충전 인프라 시장이 새로운 성장동력으로 주목받고 있습니다.",
+  "tags": [],
+  "url": "https://blog.igisam.com/ev-charging-infrastructure-market/",
+  "date": "2024-03-07",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/ev충전소-썸넬.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "팩토리얼 성수, 사전 임대율 100% 달성",
+  "summary": "이지스자산운용이 기획한 팩토리얼 성수가 사전 임대율 100%를 달성했습니다.",
+  "tags": [
+   "오피스",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/factorial-seongsu-lease/",
+  "date": "2024-03-05",
+  "image": "https://blog.igisam.com/app/uploads/2024/03/팩토리얼.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "카지노 리츠가 경기 변동성을 이겨내는 법",
+  "summary": "카지노 리츠는 30년 장기 계약과 CPI 연동 임대료로 팬데믹에도 배당을 인상했습니다.",
+  "tags": [
+   "호텔",
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/%ec%b9%b4%ec%a7%80%eb%85%b8-%eb%a6%ac%ec%b8%a0-survive-market-volatility/",
+  "date": "2024-02-21",
+  "image": "https://blog.igisam.com/app/uploads/2024/02/ben-lambert-bYtIpXnzsQM-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "경기침체 속에도 살아남는 상업용 부동산, 리테일의 비밀",
+  "summary": "금리 인상과 경기침체 속에서도 가치가 오히려 올라가는 부동산이 있습니다.",
+  "tags": [
+   "리테일",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/recession-proof-real-estate/",
+  "date": "2024-02-16",
+  "image": "https://blog.igisam.com/app/uploads/2024/02/제목-없음.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 IT대기업 3곳을 통해 본 오피스 트렌드",
+  "summary": "일본 IT기업 후지쯔, NEC, 히타치의 오피스 리뉴얼 사례를 통해 일본 오피스 트렌드와 변화하는 업무 공간 전략을 살펴봅니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%bc%eb%b3%b8-%ec%98%a4%ed%94%bc%ec%8a%a4-%ed%8a%b8%eb%a0%8c%eb%93%9c/",
+  "date": "2024-02-16",
+  "image": "https://blog.igisam.com/app/uploads/2024/02/lycs-architecture-U2BI3GMnSSE-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스 8기 신입사원, 자산관리 부문 배치",
+  "summary": "이지스자산운용은 8기 신입사원을 자산관리 부문에 우선 배치했습니다.",
+  "tags": [
+   "오피스"
+  ],
+  "url": "https://blog.igisam.com/asset-management-newcomer-training/",
+  "date": "2024-02-16",
+  "image": "https://blog.igisam.com/app/uploads/2024/02/신입사원-현장-투어-교육-사진-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "금융시장을 흔든 비트코인 현물 ETF, 한 달 만에 38조원 몰렸다",
+  "summary": "비트코인 현물 ETF가 승인된 지 한 달.",
+  "tags": [
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/bitcoin-spot-etf-38-trillion-inflows-%eb%b9%84%ed%8a%b8%ec%bd%94%ec%9d%b8/",
+  "date": "2024-02-14",
+  "image": "https://blog.igisam.com/app/uploads/2024/02/2.thumbnail.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "CCRC와 라이프사이언스로 보는 헬스케어 리츠의 현재와 미래",
+  "summary": "노후 주거시설(CCRC)부터 라이프사이언스까지, 헬스케어 리츠는 어디에 투자하고 있을까요?",
+  "tags": [
+   "주거",
+   "리츠",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/healthcare-reits-ccrc-lifescience/",
+  "date": "2024-01-29",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/0.썸네일.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "더피나클 강남, LEED 골드 인증 획득",
+  "summary": "더피나클 강남 빌딩이 글로벌 친환경 건축물 인증인 LEED 골드 등급을 획득했습니다.",
+  "tags": [
+   "오피스",
+   "자본시장",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/leed-gold-green-building-gangnam/",
+  "date": "2024-01-26",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/0126_친환경건물인증.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "저렴한 대지, 한정된 수익시설… 주차빌딩의 난제",
+  "summary": "주차빌딩은 더 이상 단순한 자동차 보관소가 아닙니다.",
+  "tags": [
+   "오피스",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ec%a0%80%eb%a0%b4%ed%95%9c-%eb%b6%80%ec%a7%80-%ed%95%9c%ec%a0%95%eb%90%9c-%ec%88%98%ec%9d%b5-%ec%8b%9c%ec%84%a4-%ec%a3%bc%ec%b0%a8%eb%b9%8c%eb%94%a9-%ea%b2%bd%ec%a0%9c/",
+  "date": "2024-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/0126_주차빌딩.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "2024년 금 시장 전망",
+  "summary": "2024년 금 시장은 어떤 흐름을 보일까요?",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/20254%eb%85%84-%ea%b8%88-%ec%8b%9c%ec%9e%a5-%ec%a0%84%eb%a7%9d/",
+  "date": "2024-01-17",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/금-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스 2024 상업용 부동산 시장 전",
+  "summary": "이지스자산운용이 2024년 상업용 부동산 시장의 핵심 트렌드를 전망합니다.",
+  "tags": [
+   "금리·거시",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/2024-commercial-real-estate-outlook/",
+  "date": "2024-01-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/KakaoTalk_20240126_153730340_01-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스 인프라부문 오태석 대표 신규 선임",
+  "summary": "이지스자산운용이 인프라부문 대표를 신규 선임했습니다.",
+  "tags": [
+   "리츠",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/igisam-infra-head-appointment/",
+  "date": "2024-01-15",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/0126_오태석.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "완공까지 34년 걸렸다… 도쿄 '아자부다이힐스' 언폴드",
+  "summary": "34년간의 설득과 설계 끝에 완공된 도쿄 아자부다이힐스.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/azabudai-hills-redevelopment-unfodl-by-igis/",
+  "date": "2024-01-11",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/pc_20_office_20-1-1024x511.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "죽다 살아난 거리, 명동의 부활",
+  "summary": "명동이 다시 살아났습니다.",
+  "tags": [
+   "리테일",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/myeongdong-retail-recovery-%eb%aa%85%eb%8f%99-unfold-by-igis/",
+  "date": "2024-01-09",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/IMG.-13-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "월스트리트가 말하는 2024년 투자 전망에 대해서 알아봅니다",
+  "summary": "혼돈과 기회의 2024년.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/2024-investment-outlook-wall-street/",
+  "date": "2024-01-05",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/chris-li-6Y6OnwBKk-o-unsplash-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 도심형 프리미엄 실버타운 공급",
+  "summary": "이지스자산운용이 고령화 시대를 대비한 도심형 프리미엄 실버타운 개발을 본격화했습니다.",
+  "tags": [
+   "주거",
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/igisam-senior-housing-investment/",
+  "date": "2024-01-04",
+  "image": "https://blog.igisam.com/app/uploads/2024/01/사진1-KB골든라이프케어-평창-카운티-1층-로비-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "글로벌 큰손들이 일본 부동산에 몰리는 이유",
+  "summary": "금리 차, 엔저, 안정적인 수익률.",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/japan-real-estate-global-investors/",
+  "date": "2023-12-26",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/썸넬.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "부동산 시장을 흔드는 금리의 파동",
+  "summary": "부동산 시장은 금리 변화에 따라 서로 다른 파동을 만들어 왔습니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%eb%b6%80%eb%8f%99%ec%82%b0-%ea%b8%88%eb%a6%ac-%ed%8c%8c%eb%8f%99/",
+  "date": "2023-12-13",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/앵커링_썸넬.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "후암동 카페가 도시를 바꾸는 방식",
+  "summary": "후암동 카페는 어떻게 동네의 분위기와 도시 경험을 바꾸고 있을까요?",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%9b%84%ec%95%94%eb%8f%99-%ec%b9%b4%ed%8e%98-%eb%8f%84%ec%8b%9c-%ea%b3%b5%ea%b0%84-%eb%94%94%ec%9e%90%ec%9d%b8/",
+  "date": "2023-12-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/콤포트-서울-소월로를-통해-콤포트-서울로-들어온-보행자들이-바라보는-서울의-풍경-1024x478.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "도심 속 오아시스가 된 싱가포르 호텔",
+  "summary": "싱가포르 도시계획 가이드라인을 따르면서도 건축미와 공공성을 동시에 잡은 파크로얄 온 피커링 호텔.",
+  "tags": [
+   "호텔",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/singapore-hotel-parkroyal-urban-design-unfold-igis-%ec%8b%b1%ea%b0%80%ed%8f%ac%eb%a5%b4/",
+  "date": "2023-12-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/prsps_mediagallery_1facade.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본에는 운동 마니아를 위한 셰어하우스가 있다?",
+  "summary": "운동, 자전거, 창업, 만화… 일본의 셰어하우스가 진화하고 있습니다.",
+  "tags": [
+   "주거",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/japan-sharehouse-coliving-trends-unfold-igis/",
+  "date": "2023-12-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/IMGC1227-1200x800-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "위워크의 몰락, 국내 오피스 시장은 어떤 신호를 받고 있을까",
+  "summary": "팬데믹은 단지 계기였을 뿐, 진짜 문제는 위워크의 비즈니스 모델이었습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/wework-collapse-korea-office-market/",
+  "date": "2023-11-30",
+  "image": "https://blog.igisam.com/app/uploads/2023/11/image-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "달동네에서 뷰 맛집으로! 창신동의 재발견",
+  "summary": "70도 경사의 절벽, 낙산 성곽길, 외국인 리테일이 어우러진 창신동.",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%b0%bd%ec%8b%a0%eb%8f%99-changsin-hilltop-retail-revival-unfodl-igis/",
+  "date": "2023-11-20",
+  "image": "https://blog.igisam.com/app/uploads/2023/11/1-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "'도쿄의 연남동' 시모키타자와에 다녀왔습니다",
+  "summary": "도쿄 시모키타자와는 천편일률적인 도시개발을 거부하고, 주민과 함께 만든 동네입니다.",
+  "tags": [
+   "리테일",
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/shimokitazawa-local-redevelopment-unfold-igis/",
+  "date": "2023-11-03",
+  "image": "https://blog.igisam.com/app/uploads/2023/11/IMG-4341-1024x768.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "호주 임대시장 붕괴가 보내는 경고",
+  "summary": "호주 임대시장이 구조적 붕괴 국면에 접어들고 있습니다.",
+  "tags": [
+   "주거",
+   "금리·거시",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ed%98%b8%ec%a3%bc-%ec%9e%84%eb%8c%80%ec%8b%9c%ec%9e%a5/",
+  "date": "2023-11-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/11/KakaoTalk_20231101_105045925_01-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, GRESB 최고등급 획득",
+  "summary": "이지스자산운용의 다수 펀드가 글로벌 ESG 평가기관 GRESB 최고등급 (5 Star)을 획득했습니다.",
+  "tags": [
+   "리츠",
+   "자본시장",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/igisam-gresb-esg-top-rated/",
+  "date": "2023-11-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/11/image_1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "광화문광장 앞 '몰래 재단장' 교보빌딩 VS '대대적 공사' KT빌딩",
+  "summary": "광화문광장 앞 교보빌딩과 KT광화문빌딩은 각기 다른 리모델링 전략을 택했습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/gwanghwamun-building-remodeling-unfold-igis/",
+  "date": "2023-10-25",
+  "image": "https://blog.igisam.com/app/uploads/2023/10/2009년-조성된-첫-번째-광화문광장은-넓은-중앙분리대-같았지만-세종대로를-시민들의-이목이-모이는-공간으로-바꾸었다-1024x680.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "셀프스토리지 리츠, 57배 수익의 구조",
+  "summary": "셀프스토리지 리츠는 어떻게 57배 수익을 만들어냈을까요?",
+  "tags": [
+   "주거",
+   "리츠",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%85%80%ed%94%84%ec%8a%a4%ed%86%a0%eb%a6%ac%ec%a7%80-%eb%a6%ac%ec%b8%a0-57%eb%b0%b0-%ec%88%98%ec%9d%b5-%ec%a0%84%eb%9e%b5/",
+  "date": "2023-10-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/10/KakaoTalk_20231023_141017266_01.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용이 말하는 오피스 빌딩의 미래",
+  "summary": "이지스자산운용은 오피스 빌딩의 미래를 ‘사람 중심의 공간’으로 정의합니다.",
+  "tags": [
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/human-centered-office-strategy/",
+  "date": "2023-10-16",
+  "image": "https://blog.igisam.com/app/uploads/2023/10/image-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미국 장기국채, 월가가 보내는 경고",
+  "summary": "미국 장기국채 금리 움직임이 월가의 새로운 경고 신호로 해석되고 있습니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%eb%af%b8%ea%b5%ad-%ec%9e%a5%ea%b8%b0-%ea%b5%ad%ec%b1%84-%ec%9b%94%ea%b0%80-%ea%b2%bd%ea%b3%a0/",
+  "date": "2023-10-05",
+  "image": "https://blog.igisam.com/app/uploads/2023/10/KakaoTalk_20231005_132332461_02.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "미디어로 기능하는 마켓과 편의점이 뜬다",
+  "summary": "오프라인 매장이 단순 유통을 넘어 광고 플랫폼과 체험 공간으로 진화하고 있습니다.",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/retail-media-experience-store-unfold-igis/",
+  "date": "2023-09-27",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/digital-img01-signage-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, LG CNS와 사업 협력",
+  "summary": "이지스자산운용과 LG CNS가 디지털 인프라, 도심형 물류 사업 등 전략적 MOU 체결을 통해 부동산 혁신을 선도합니다.",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/igisam-lgcns-smartcity-mou/",
+  "date": "2023-09-26",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/1-향상됨-SR-1-1024x592.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김현아·송현아·남현아... 한국형 아웃렛의 진화",
+  "summary": "현대백화점그룹의 김포·송도·남양주 아울렛, 일명 ‘현아 시리즈’는 교외형 쇼핑몰의 공식을 어떻게 바꿨을까요?",
+  "tags": [
+   "리테일",
+   "금리·거시",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/korean-premium-outlet-evolution-unfold-igis/",
+  "date": "2023-09-22",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/KakaoTalk_20230922_143054956.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스밸류플러스리츠, 신용등급 A- 획득",
+  "summary": "이지스자산운용의 상장 리츠인 이지스밸류플러스리츠가 신용등급 A-를 획득했습니다.",
+  "tags": [
+   "리츠",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%b4%ec%a7%80%ec%8a%a4%eb%b0%b8%eb%a5%98%ed%94%8c%eb%9f%ac%ec%8a%a4%eb%a6%ac%ec%b8%a0-%ec%8b%a0%ec%9a%a9%eb%93%b1%ea%b8%89/",
+  "date": "2023-09-21",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/AKR20230921109600002_01_i_P4.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 8기 신입사원 모집",
+  "summary": "이지스자산운용 8기 신입사원을 모집합니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/recruit-2024-igisam-new-hires/",
+  "date": "2023-09-16",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/1.-그래픽-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "끝나지 않은 중국 부동산 위기, 그 뿌리는 더 깊다",
+  "summary": "헝다 이후도, 정부 개입 이후도 상황은 나아지지 않았습니다.",
+  "tags": [
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/%ec%a4%91%ea%b5%ad-%eb%b6%80%eb%8f%99%ec%82%b0-%ec%9c%84%ea%b8%b0/",
+  "date": "2023-09-14",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/0.썸네일.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "일본 스타벅스와 무인양품이 동네 명소가 된 비결",
+  "summary": "프랜차이즈 매장도 더는 복붙 시대가 아닙니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/regional-retail-strategy-japan-unfold-igis-%ec%8a%a4%ed%83%80%eb%b2%85%ec%8a%a4/",
+  "date": "2023-09-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/img-concept-store-detail-1789-04-1024x683.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "고령화에 투자하고 싶다면, 헬스케어 리츠를 주목하세",
+  "summary": "시니어 하우징, 전문간호시설, 병원까지.",
+  "tags": [
+   "리츠",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/healthcare-reits-aging-investment-%ed%97%ac%ec%8a%a4%ec%bc%80%ec%96%b4/",
+  "date": "2023-08-22",
+  "image": "https://blog.igisam.com/app/uploads/2023/08/KakaoTalk_20230822_173411073_02.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "대체투자의 경쟁력, 이제는 데이터와 AI다",
+  "summary": "높은 금리와 불확실성이 이어지는 지금, 데이터와 AI는 대체투자의 새로운 경쟁력이 되고 있습니다.",
+  "tags": [
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/ai-data-alternative-investment-edge/",
+  "date": "2023-07-28",
+  "image": "https://blog.igisam.com/app/uploads/2023/07/KakaoTalk_20230725_160623259.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "핫플 같지 않은 핫플, 금호동 금호동 언폴드",
+  "summary": "달동네에서 힙플레이스로!",
+  "tags": [
+   "리테일",
+   "주거",
+   "개발"
+  ],
+  "url": "https://blog.igisam.com/kumho-local-retail-trend-unfold-igis/",
+  "date": "2023-07-18",
+  "image": "https://blog.igisam.com/app/uploads/2023/07/키친오늘-1024x1024.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "4년 만에 돌아온 티파니 뉴욕 매장 ‘랜드마크’①",
+  "summary": "티파니 뉴욕 본점은 리노베이션을 통해 브랜드의 정체성을 공간으로 확장했습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "리테일"
+  ],
+  "url": "https://blog.igisam.com/%ed%8b%b0%ed%8c%8c%eb%8b%88-%eb%89%b4%ec%9a%95-%eb%a7%a4%ec%9e%a5/",
+  "date": "2023-07-05",
+  "image": "https://blog.igisam.com/app/uploads/2023/07/01.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "4년 만에 돌아온 티파니 뉴욕 매장 ‘랜드마크’②",
+  "summary": "티파니 뉴욕 플래그십 스토어 ‘랜드마크’ 내부를 층별로 탐험해보세요.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/tiffany-ny-landmark-renovation-inside-tour-2-igis/",
+  "date": "2023-07-05",
+  "image": "https://blog.igisam.com/app/uploads/2023/07/Landmark-SE-Footer-1-Desktop.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "세기말 감성의 화려한 부활, Y2K",
+  "summary": "리테일 업계의 대세가 된 레트로",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%84%b8%ea%b8%b0%eb%a7%90-%ea%b0%90%ec%84%b1%ec%9d%98-%ed%99%94%eb%a0%a4%ed%95%9c-%eb%b6%80%ed%99%9c-y2k/",
+  "date": "2023-07-03",
+  "image": "https://blog.igisam.com/app/uploads/2023/07/팝콘_수정.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "국민연금은 왜 ‘틈새 부동산’에 투자할까",
+  "summary": "국민연금은 왜 전통 자산이 아닌 틈새 부동산에 주목할까요?",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "오피스"
+  ],
+  "url": "https://blog.igisam.com/%ea%b5%ad%eb%af%bc%ec%97%b0%ea%b8%88-%ed%8b%88%ec%83%88-%eb%b6%80%eb%8f%99%ec%82%b0-%ed%88%ac%ec%9e%90/",
+  "date": "2023-06-28",
+  "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230628_152859057_02.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "생성형 AI 시대, 투자자들이 데이터센터에 주목하는 세가지 이유",
+  "summary": "생성형 AI가 이끄는 디지털 혁신 시대, 데이터센터는 핵심 인프라로 떠오르고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/how-to-invest-in-data-centers/",
+  "date": "2023-06-14",
+  "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230614_104149482.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이제는 힙당이다, 신당동이 뜨는 이유 3가지",
+  "summary": "신당의 새 시대를 연 리테일 공간들",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ed%9e%99%eb%8b%b9%ec%9c%bc%eb%a1%9c-%ea%b0%91%eb%8b%88%eb%8b%a4-%ec%8b%a0%eb%8b%b9%eb%8f%99%ec%9d%b4-%eb%9c%a8%eb%8a%94-%ec%9d%b4%ec%9c%a0-3/",
+  "date": "2023-06-08",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/주신당-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 데이터센터 전문 인력 영입",
+  "summary": "이지스자산운용이 데이터센터 자산운용 역량 강화를 위해 전문 인력을 영입했습니다.",
+  "tags": [
+   "데이터센터",
+   "오피스",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/igisam-data-center-specialist/",
+  "date": "2023-06-01",
+  "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230523_145938738-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 대체증권투자파트",
+  "summary": "리츠 투자의 길을 제시하다!",
+  "tags": [
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%eb%8c%80%ec%b2%b4%ec%a6%9d%ea%b6%8c%ed%88%ac%ec%9e%90%ed%8c%8c%ed%8a%b8/",
+  "date": "2023-05-16",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용의 리츠 인사이트가 다른 이유",
+  "summary": "이지스자산운용은 단순한 부동산 수익률이 아닌, 리츠의 구조와 운용 전략까지 고려한 인사이트를 제공합니다.",
+  "tags": [
+   "리츠",
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%eb%a6%ac%ec%b8%a0-%ec%9d%b8%ec%82%ac%ec%9d%b4%ed%8a%b8/",
+  "date": "2023-05-12",
+  "image": "https://blog.igisam.com/app/uploads/2023/05/KakaoTalk_20230502_110911316.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "운동도 재미있어야 하지! 이색 운동 시설들",
+  "summary": "운동하러 헬스장 가세요?",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/fitness-trend-%ec%9a%b4%eb%8f%99%ec%97%b4%ed%92%8d-unfold-igis/",
+  "date": "2023-05-12",
+  "image": "https://blog.igisam.com/app/uploads/2023/05/2.-F45-3.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "리츠분석, 복잡해 보이지만 핵심만 알면 충분합니다",
+  "summary": "리츠 분석, 어렵게 느껴지셨나요?",
+  "tags": [
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/reits-analysis-made-simple/",
+  "date": "2023-04-28",
+  "image": "https://blog.igisam.com/app/uploads/2023/04/썸넬.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "왕 크니까 왕 좋아! 초대형 리테일 열풍",
+  "summary": "경험이 곧 소비가 되는 시대!",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%99%95-%ed%81%ac%eb%8b%88%ea%b9%8c-%ec%99%95-%ec%a2%8b%ec%95%84-%ec%b4%88%eb%8c%80%ed%98%95-%eb%a6%ac%ed%85%8c%ec%9d%bc-%ec%97%b4%ed%92%8d/",
+  "date": "2023-04-21",
+  "image": "https://blog.igisam.com/app/uploads/2023/04/대구-미래농원.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "‘골목 매장’으로 3조 몸값 된 뷰티 브랜드, 이솝②",
+  "summary": "한국 매장에는 한국적인 디자인",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ea%b3%a8%eb%aa%a9-%eb%a7%a4%ec%9e%a5%ec%9c%bc%eb%a1%9c-3%ec%a1%b0-%eb%aa%b8%ea%b0%92-%eb%90%9c-%ed%99%94%ec%9e%a5%ed%92%88-%eb%b8%8c%eb%9e%9c%eb%93%9c-%ec%9d%b4%ec%86%9d%e2%91%a1/",
+  "date": "2023-04-19",
+  "image": "https://blog.igisam.com/app/uploads/2023/04/26-Aesop-Dongping-Road-3.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "‘골목 매장’으로 3조 몸값 된 뷰티 브랜드, 이솝①",
+  "summary": "글로벌 이솝 매장들은 동네 분위기에 녹아드는 건축 디자인으로 유명합니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ea%b3%a8%eb%aa%a9-%eb%a7%a4%ec%9e%a5%ec%9c%bc%eb%a1%9c-3%ec%a1%b0-%eb%aa%b8%ea%b0%92-%eb%90%9c-%ed%99%94%ec%9e%a5%ed%92%88-%eb%b8%8c%eb%9e%9c%eb%93%9c-%ec%9d%b4%ec%86%9d%e2%91%a0/",
+  "date": "2023-04-19",
+  "image": "https://blog.igisam.com/app/uploads/2023/04/5-이솝-제품-진열대_RE.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "한국의 셀프 스토리지는 해외와 어떻게 다를까?",
+  "summary": "공간의 아웃소싱.",
+  "tags": [
+   "주거",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ed%95%9c%ea%b5%ad%ed%98%95-%ec%85%80%ed%94%84-%ec%8a%a4%ed%86%a0%eb%a6%ac%ec%a7%80/",
+  "date": "2023-04-07",
+  "image": "https://blog.igisam.com/app/uploads/2023/04/그림2.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "피팅룸은 어떻게 브랜드 경험이 되는가",
+  "summary": "피팅룸은 어떻게 브랜드 경험의 핵심 공간이 되었을까요?",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ed%94%bc%ed%8c%85%eb%a3%b8-%ea%b3%b5%ea%b0%84-%eb%a7%88%ec%bc%80%ed%8c%85-%ec%a0%84%eb%9e%b5/",
+  "date": "2023-03-31",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/아더에러.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "더비비드",
+  "summary": "더비비드는 조선일보 사내 벤처로 시작하여 2020년 5월에 설립된 미디어커머스 회사입니다.네이버와 카카오, 다양한 소셜 플랫폼에서 콘텐츠 비즈니스와 커머스 비…",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%8d%94%eb%b9%84%eb%b9%84%eb%93%9c/",
+  "date": "2023-03-30",
+  "image": "",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "애플 스토어는 스토어가 아닙니다 ②",
+  "summary": "날로 진화하는 공간 경험⋯ 이게 애플의 수준입니다",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%95%a0%ed%94%8c-%ec%8a%a4%ed%86%a0%ec%96%b4%eb%8a%94-%ec%8a%a4%ed%86%a0%ec%96%b4%ea%b0%80-%ec%95%84%eb%8b%99%eb%8b%88%eb%8b%a4%e2%91%a1/",
+  "date": "2023-03-24",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/apple_nso-tower-theater-la_balcony-view_06222021-1024x576.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "애플 스토어는 스토어가 아닙니다 ①",
+  "summary": "초현실적일 만큼 우아한 리테일 공간의 등장",
+  "tags": [
+   "리테일",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/%ec%95%a0%ed%94%8c-%ec%8a%a4%ed%86%a0%ec%96%b4%eb%8a%94-%ec%8a%a4%ed%86%a0%ec%96%b4%ea%b0%80-%ec%95%84%eb%8b%99%eb%8b%88%eb%8b%a4%e2%91%a0/",
+  "date": "2023-03-24",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/Apple-Fifth-Avenue_2006-1024x573.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "무신사 임원, 이지스자산운용에 합류",
+  "summary": "무신사 임원이 이지스자산운용에 합류하며 새로운 도전을 시작합니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%eb%ac%b4%ec%8b%a0%ec%82%ac-%ec%9e%84%ec%9b%90-%ec%9d%b4%ec%a7%80%ec%8a%a4/",
+  "date": "2023-03-06",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/KakaoTalk_20230302_170241073_01-1024x786.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "'같은 종로인데...' 핫한 익선동 VS 스산한 대로변",
+  "summary": "같은 역을 공유한다고 상권의 속성까지 같은 건 아닙니다",
+  "tags": [
+   "호텔",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ea%b0%99%ec%9d%80-%ec%a2%85%eb%a1%9c%ec%9d%b8%eb%8d%b0-%eb%b6%90%eb%b9%84%eb%8a%94-%ec%9d%b5%ec%84%a0%eb%8f%99-vs-%ea%b3%b5%ec%8b%a4-%eb%ac%b8%ec%a0%9c-%ec%95%93%eb%8a%94-%ec%a2%85%ea%b0%81/",
+  "date": "2023-02-02",
+  "image": "https://blog.igisam.com/app/uploads/2023/02/그림4.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "티키타카",
+  "summary": "엄마 뱃속에서부터 축구를 사랑한 축구 마니아.",
+  "tags": [],
+  "url": "https://blog.igisam.com/editor/%ed%8b%b0%ed%82%a4%ed%83%80%ec%b9%b4/",
+  "date": "2023-01-30",
+  "image": "https://blog.igisam.com/app/uploads/2023/01/3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "축구 구단이 이렇게 돈을 번다고요?",
+  "summary": "뉴욕 증시에 상장된 세계적인 축구 구단 맨체스터 유나이티드.",
+  "tags": [
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/manchester-united-revenue-streams/",
+  "date": "2023-01-26",
+  "image": "https://blog.igisam.com/app/uploads/2023/01/8562090476_bfbf834208_o-1.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "서울에서 가장 주목받는 지역 성수, 한번에 정리해 드립니다",
+  "summary": "서울에서 가장 주목받는 지역 '성수'는 왜 이렇게 성장했을까요?",
+  "tags": [
+   "금리·거시",
+   "자본시장",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%84%9c%ec%9a%b8-%ec%a3%bc%eb%aa%a9%eb%b0%9b%eb%8a%94-%ec%a7%80%ec%97%ad-%ec%84%b1%ec%88%98-%ec%a0%95%eb%a6%ac/",
+  "date": "2023-01-26",
+  "image": "https://blog.igisam.com/app/uploads/2023/01/그림2-2.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스는 공채에서 무엇을 보고 뽑을까?",
+  "summary": "이지스자산운용은 단순히 잘하는 사람보다, 함께 오래 성장할 수 있는 사람을 찾습니다.",
+  "tags": [],
+  "url": "https://blog.igisam.com/igisam-recruitment-values/",
+  "date": "2022-12-22",
+  "image": "https://blog.igisam.com/app/uploads/2022/12/IMG_2314-1024x759.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "친환경이 수익이 되는 시대: 그린 프리미엄",
+  "summary": "ESG, 지속가능성, 탄소 감축 등 '착한 투자'가 돈이 되는 시대입니다.",
+  "tags": [
+   "자본시장",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/the-green-premium-does-exist/",
+  "date": "2022-12-05",
+  "image": "https://blog.igisam.com/app/uploads/2022/12/0.썸네일_그린.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "연금계좌 리츠 투자, 어느 정도가 적정할까?",
+  "summary": "연금계좌에서 리츠 비중을 고민 중이라면, 이 글이 답이 될 수 있습니다.",
+  "tags": [
+   "리츠",
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/how-much-reits-in-your-pension-account/",
+  "date": "2022-12-02",
+  "image": "https://blog.igisam.com/app/uploads/2022/12/0.썸네일3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "BREIT 자금이탈, 대체투자 시장의 변화 신호일까",
+  "summary": "개인 투자자를 위한 비상장 리츠 BREIT, 지금은 자금이탈이 이어지고 있습니다.",
+  "tags": [
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/breit-retail-investors-face-redemptions/",
+  "date": "2022-11-28",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일-1.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 아시아 부동산 AUM 2위 달성",
+  "summary": "이지스자산운용이 아시아 부동산 자산운용사 중 운용자산(AUM) 기준 2위를 기록했습니다.",
+  "tags": [
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/igisam-top2-aum-in-asia/",
+  "date": "2022-11-25",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일-2.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 입사 1년, 그들이 말하는 진짜 이야기",
+  "summary": "이지스자산운용에 입사한 지 1년이 된 구성원들에게 물었습니다.",
+  "tags": [
+   "데이터센터",
+   "물류",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/igisam-1year-newcomer-review/",
+  "date": "2022-11-21",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/IMG_9735-1-1-1024x682.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "에어비앤비 공동 창업자가 뛰어든 신사업",
+  "summary": "뒷마당에 집 하나 놓아드려야겠어요.",
+  "tags": [
+   "호텔",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ec%97%90%ec%96%b4%eb%b9%84%ec%95%a4%eb%b9%84-%ea%b3%b5%eb%8f%99-%ec%b0%bd%ec%97%85%ec%9e%90%ea%b0%80-%eb%9b%b0%ec%96%b4%eb%93%a0-%ec%8b%a0%ec%82%ac%ec%97%85/",
+  "date": "2022-11-17",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/그림1-3-2.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "숙박계의 미슐랭, 파인 스테이",
+  "summary": "오직 머물기 위해 떠날 가치가 있는 공간.",
+  "tags": [
+   "호텔",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/%ed%8c%8c%ec%9d%b8-%ec%8a%a4%ed%85%8c%ec%9d%b4-fine-stay-trend-korea-unfold-by-igis/",
+  "date": "2022-11-11",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/10446257295e7ac6cde5436.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "리츠 유상증자, 기회일까 위험일까",
+  "summary": "리츠 유상증자는 투자자에게 기회일까요, 위험일까요?",
+  "tags": [
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/%eb%a6%ac%ec%b8%a0-%ec%9c%a0%ec%83%81%ec%a6%9d%ec%9e%90-%ea%b8%b0%ed%9a%8c-%ec%9c%84%ed%97%98/",
+  "date": "2022-11-10",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일3.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 왜 지금 주식·채권 투자에 나섰을까?",
+  "summary": "이지스자산운용이 주식·채권 등 전통 자산 투자를 본격화합니다.",
+  "tags": [
+   "금리·거시",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/traditional-asset-strategy-igisam/",
+  "date": "2022-11-08",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/배너3-1-e1668147634177.png",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용, 예비 창업가를 위한 소셜벤처 공모전 시작",
+  "summary": "이지스자산운용이 공간·도시·금융을 주제로 한 소셜벤처 공모전 '이지스 임팩트 스테이지'를 시작했습니다.",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/igisam-social-venture-contest/",
+  "date": "2022-11-08",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/104457-RVS03290-scaled-e1668142090879.jpg",
+  "added": "2026-12-08"
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "한국인이 사랑하는 월배당 리츠, 리얼티인컴",
+  "summary": "미국 리츠 중에서도 한국인이 특히 선호하는 리얼티인컴.",
+  "tags": [
+   "리테일",
+   "리츠",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/realty-income-the-monthly-dividend-favorite-%eb%a6%ac%ec%96%bc%ed%8b%b0%ec%9d%b8%ec%bb%b4/",
+  "date": "2022-11-08",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/리얼티인컴.png",
+  "added": "2026-12-08"
+ }
+]
