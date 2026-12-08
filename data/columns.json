@@ -1,65 +1,6 @@
 [
  {
   "source": "이지스 언폴드",
-  "title": "사람을 붙잡는 공간의 설계법",
-  "summary": "공간은 단순한 물리적 장소를 넘어, 사람의 경험과 행동을 설계합니다.",
-  "tags": [
-   "호텔",
-   "오피스",
-   "개발"
-  ],
-  "url": "https://blog.igisam.com/unfold/space_design/",
-  "date": "2026-12-08",
-  "image": "",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "AI가 그리는 새로운 인프라의 지도",
-  "summary": "AI 시대의 경쟁력은 기술과 이를 구현하고 확장하는 인프라의 결합에서 만들어집니다.",
-  "tags": [
-   "데이터센터",
-   "자본시장"
-  ],
-  "url": "https://blog.igisam.com/unfold/ai_infrastructure/",
-  "date": "2026-12-08",
-  "image": "",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "글로벌 자본시장의 다음 목적지",
-  "summary": "금리와 인플레이션, 글로벌 자본의 흐름은 시장 환경과 방향성을 가늠하는 핵심 요소입니다.",
-  "tags": [
-   "오피스",
-   "금리·거시",
-   "자본시장"
-  ],
-  "url": "https://blog.igisam.com/unfold/global_capital/",
-  "date": "2026-12-08",
-  "image": "",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "변화하는 도시, 살아남는 리테일",
-  "summary": "도시와 상권, 그리고 오프라인 공간은 끊임없이 변화하고 있습니다.",
-  "tags": [
-   "오피스",
-   "리테일",
-   "개발"
-  ],
-  "url": "https://blog.igisam.com/unfold/future_retail/",
-  "date": "2026-12-08",
-  "image": "",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
   "title": "창원NC파크, 야구장은 어떻게 도시를 바꿀까",
   "summary": "창원 NC 파크는 도심의 기존 경기장 부지에 들어서 경기 전후 관중을 주변 상권으로 이끌었습니다.",
   "tags": [
@@ -71,22 +12,22 @@
   "date": "2026-12-07",
   "image": "https://blog.igisam.com/app/uploads/2026/11/thumb_11-1024x791.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
-  "title": "유지연",
-  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "title": "조성익 | 홍익대 건축도시대학 교수, TRU건축사사무소 대표",
+  "summary": "홍익대 건축도시대학 교수, TRU건축사사무소 대표 건축가 조성익.",
   "tags": [
-   "호텔",
-   "오피스",
+   "주거",
+   "개발",
    "도시·공간"
   ],
-  "url": "https://blog.igisam.com/editor/%ec%9c%a0%ec%a7%80%ec%97%b0/",
-  "date": "2026-12-01",
-  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "url": "https://blog.igisam.com/editor/%ec%a1%b0%ec%84%b1%ec%9d%b5/",
+  "date": "2026-12-07",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/sungik_cho.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -99,7 +40,7 @@
   "date": "2026-11-23",
   "image": "https://blog.igisam.com/app/uploads/2026/11/66ac2bca-a520-4cba-8ea2-6fb04d9686e4.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -113,7 +54,22 @@
   "date": "2026-11-23",
   "image": "https://blog.igisam.com/app/uploads/2026/11/charlesdeluvio-Lks7vei-eAg-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "머니네버슬립 | 글로벌 금융 인사이트 미디어",
+  "summary": "머니네버슬립은 미국 주식을 중심으로 글로벌 금융 시장의 흐름과 투자 인사이트를 전달하는 금융 콘텐츠 미디어로, UNFOLD와 협업하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "오피스",
+   "자본시장"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%a8%b8%eb%8b%88%eb%84%a4%eb%b2%84%ec%8a%ac%eb%a6%bd/",
+  "date": "2026-11-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/머슬-로고-1024x1024.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -126,7 +82,7 @@
   "date": "2026-11-12",
   "image": "https://blog.igisam.com/app/uploads/2026/11/황혼의-현대식-데이터센터.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -141,7 +97,7 @@
   "date": "2026-10-29",
   "image": "https://blog.igisam.com/app/uploads/2026/10/dominic-kurniawan-suryaputra-r6zeytfsEIs-unsplash-1024x684.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -155,7 +111,22 @@
   "date": "2026-10-27",
   "image": "https://blog.igisam.com/app/uploads/2026/10/mru_np-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "송영대 | Sou Fujimoto Architects 시니어 디자이너",
+  "summary": "Sou Fujimoto Architects 시니어 디자이너 송영대.",
+  "tags": [
+   "호텔",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%86%a1%ec%98%81%eb%8c%80/",
+  "date": "2026-10-27",
+  "image": "https://blog.igisam.com/app/uploads/2025/12/ydsong.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -169,7 +140,7 @@
   "date": "2026-10-16",
   "image": "https://blog.igisam.com/app/uploads/2026/10/트윈트리타워.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -182,7 +153,7 @@
   "date": "2026-10-07",
   "image": "https://blog.igisam.com/app/uploads/2026/10/18_08_14_Third_Space_City_JMS-086.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -193,7 +164,37 @@
   "date": "2026-10-07",
   "image": "https://blog.igisam.com/app/uploads/2026/10/image-3.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김양아 | 경험·공간 전략 전문가,『감각의 설계자들』저자",
+  "summary": "김양아는 글로벌 브랜드의 공간 경험과 비즈니스 전략을 설계해온 전문가로, UNFOLD를 통해 도시·공간·브랜드 인사이트를 전합니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b9%80%ec%96%91%ec%95%84/",
+  "date": "2026-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2025/11/yanga_kim.jpg",
+  "added": "2026-12-08",
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이기훈",
+  "summary": "이지스자산운용 브랜드마케팅팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "오피스",
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ea%b8%b0%ed%9b%88/",
+  "date": "2026-10-07",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/2021060401.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -208,7 +209,7 @@
   "date": "2026-09-22",
   "image": "https://blog.igisam.com/app/uploads/2026/09/IMG_8089-1024x791.jpeg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -221,7 +222,7 @@
   "date": "2026-09-18",
   "image": "https://blog.igisam.com/app/uploads/2026/09/conny-schneider-s8JOKMUiyo4-unsplash-1024x629.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -235,7 +236,7 @@
   "date": "2026-09-09",
   "image": "https://blog.igisam.com/app/uploads/2026/09/benjamin-davies-Oja2ty_9ZLM-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -250,7 +251,7 @@
   "date": "2026-09-02",
   "image": "https://blog.igisam.com/app/uploads/2026/09/soho-house-tokyo.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -265,7 +266,7 @@
   "date": "2026-09-02",
   "image": "https://blog.igisam.com/app/uploads/2026/09/ChatGPT-Image-2026년-9월-2일-오후-02_51_33.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -279,7 +280,7 @@
   "date": "2026-08-21",
   "image": "https://blog.igisam.com/app/uploads/2026/08/austin-distel-gUIJ0YszPig-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -292,7 +293,7 @@
   "date": "2026-08-11",
   "image": "https://blog.igisam.com/app/uploads/2026/08/META-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -305,7 +306,7 @@
   "date": "2026-08-10",
   "image": "https://blog.igisam.com/app/uploads/2026/08/aix-en-provence-thumb-1024x791.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -320,7 +321,22 @@
   "date": "2026-07-31",
   "image": "https://blog.igisam.com/app/uploads/2026/07/2_thumb-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "헤르츠앤컴퍼니",
+  "summary": "브랜드 및 플랫폼에 맞춘 콘텐츠를 기획하고 제작하는 콘텐츠 & 에디토리얼 컨설턴시.",
+  "tags": [
+   "데이터센터",
+   "주거",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ed%97%a4%eb%a5%b4%ec%b8%a0/",
+  "date": "2026-07-31",
+  "image": "https://blog.igisam.com/app/uploads/2026/03/Hertz_logo_rec.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -335,7 +351,7 @@
   "date": "2026-07-30",
   "image": "https://blog.igisam.com/app/uploads/2026/07/immuno-milk.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -350,7 +366,7 @@
   "date": "2026-07-27",
   "image": "https://blog.igisam.com/app/uploads/2026/07/thumb_1-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -365,7 +381,7 @@
   "date": "2026-07-24",
   "image": "https://blog.igisam.com/app/uploads/2026/07/고양-삼송-데이터센터-전경-사진-1024x768.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -380,22 +396,7 @@
   "date": "2026-07-24",
   "image": "https://blog.igisam.com/app/uploads/2026/07/언폴드-소셜아이어워드-블로그-최고대상.png",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "헤르츠앤컴퍼니",
-  "summary": "브랜드 및 플랫폼에 맞춘 콘텐츠를 기획하고 제작하는 콘텐츠 & 에디토리얼 컨설턴시.",
-  "tags": [
-   "데이터센터",
-   "주거",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%ed%97%a4%eb%a5%b4%ec%b8%a0/",
-  "date": "2026-07-22",
-  "image": "https://blog.igisam.com/app/uploads/2026/03/Hertz_logo_rec.png",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -409,7 +410,7 @@
   "date": "2026-07-20",
   "image": "https://blog.igisam.com/app/uploads/2026/07/양자-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -423,7 +424,7 @@
   "date": "2026-07-07",
   "image": "https://blog.igisam.com/app/uploads/2026/07/santa_barbara_cho_2026.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -438,7 +439,7 @@
   "date": "2026-06-23",
   "image": "https://blog.igisam.com/app/uploads/2026/06/008_thumb-1024x617.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -453,7 +454,7 @@
   "date": "2026-06-19",
   "image": "https://blog.igisam.com/app/uploads/2026/06/planet-volumes-LTJGCRNEw7g-unsplash-1024x748.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -468,7 +469,7 @@
   "date": "2026-06-11",
   "image": "https://blog.igisam.com/app/uploads/2026/06/anirudh-PSDEqr7lE7k-unsplash-1024x706.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -482,7 +483,7 @@
   "date": "2026-05-28",
   "image": "https://blog.igisam.com/app/uploads/2026/05/zurich_sungikcho_unfold.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -497,7 +498,7 @@
   "date": "2026-05-21",
   "image": "https://blog.igisam.com/app/uploads/2026/05/FullSizeRender-2.jpeg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -511,7 +512,21 @@
   "date": "2026-05-21",
   "image": "https://blog.igisam.com/app/uploads/2026/05/그림1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "얼랩 | 도시·부동산 마케터, 소비자 관점의 개발 인사이트",
+  "summary": "얼랩은 건설사 마케터로 도시와 부동산이 소비자에게 어떤 의미의 자산이 될 수 있는지를 탐구하는 인사이트를 UNFOLD에 기고하고 있습니다.",
+  "tags": [
+   "개발",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%96%bc%eb%9e%a9/",
+  "date": "2026-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2025/09/urlab-e1758209741349.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -524,7 +539,7 @@
   "date": "2026-05-15",
   "image": "https://blog.igisam.com/app/uploads/2026/05/vibecoding.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -539,7 +554,7 @@
   "date": "2026-05-06",
   "image": "https://blog.igisam.com/app/uploads/2026/05/doyama_cho-1024x791.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -554,7 +569,7 @@
   "date": "2026-04-24",
   "image": "https://blog.igisam.com/app/uploads/2026/04/japan-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -569,7 +584,7 @@
   "date": "2026-04-21",
   "image": "https://blog.igisam.com/app/uploads/2026/04/illust_thumb-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -583,7 +598,7 @@
   "date": "2026-04-13",
   "image": "https://blog.igisam.com/app/uploads/2026/04/013_thumbnail-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -596,7 +611,7 @@
   "date": "2026-04-06",
   "image": "https://blog.igisam.com/app/uploads/2026/04/image-3.jpeg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -611,7 +626,22 @@
   "date": "2026-04-01",
   "image": "https://blog.igisam.com/app/uploads/2026/04/mipim.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "박소영",
+  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "데이터센터",
+   "리츠",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%86%8c%ec%98%81/",
+  "date": "2026-04-01",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/프로필수정.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -626,7 +656,7 @@
   "date": "2026-03-31",
   "image": "https://blog.igisam.com/app/uploads/2026/03/hamina-conference-room-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -640,7 +670,7 @@
   "date": "2026-03-24",
   "image": "https://blog.igisam.com/app/uploads/2026/03/시트리니-리서치.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -655,7 +685,7 @@
   "date": "2026-03-18",
   "image": "https://blog.igisam.com/app/uploads/2026/03/kim003-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -669,7 +699,7 @@
   "date": "2026-03-12",
   "image": "https://blog.igisam.com/app/uploads/2026/03/cho_4_dusseldorf-1024x791.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -683,7 +713,7 @@
   "date": "2026-03-10",
   "image": "https://blog.igisam.com/app/uploads/2026/03/claudio-schwarz-ON2HazEg5rE-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -698,7 +728,7 @@
   "date": "2026-03-04",
   "image": "https://blog.igisam.com/app/uploads/2026/03/mita-64_re-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -712,7 +742,7 @@
   "date": "2026-02-27",
   "image": "https://blog.igisam.com/app/uploads/2026/02/금-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -727,7 +757,7 @@
   "date": "2026-02-20",
   "image": "https://blog.igisam.com/app/uploads/2026/02/electric-1024x678.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -742,7 +772,7 @@
   "date": "2026-02-09",
   "image": "https://blog.igisam.com/app/uploads/2026/02/28_nintendo_tadao_ando-1024x699.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -756,22 +786,7 @@
   "date": "2026-02-06",
   "image": "https://blog.igisam.com/app/uploads/2026/02/data1-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "머니네버슬립 | 글로벌 금융 인사이트 미디어",
-  "summary": "머니네버슬립은 미국 주식을 중심으로 글로벌 금융 시장의 흐름과 투자 인사이트를 전달하는 금융 콘텐츠 미디어로, UNFOLD와 협업하고 있습니다.",
-  "tags": [
-   "데이터센터",
-   "오피스",
-   "자본시장"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%a8%b8%eb%8b%88%eb%84%a4%eb%b2%84%ec%8a%ac%eb%a6%bd/",
-  "date": "2026-02-06",
-  "image": "https://blog.igisam.com/app/uploads/2023/09/머슬-로고-1024x1024.png",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -785,7 +800,7 @@
   "date": "2026-01-30",
   "image": "https://blog.igisam.com/app/uploads/2026/01/illust_cho-1024x568.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -799,7 +814,7 @@
   "date": "2026-01-28",
   "image": "https://blog.igisam.com/app/uploads/2026/01/Luma-Arles_thumb-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -814,7 +829,7 @@
   "date": "2026-01-23",
   "image": "https://blog.igisam.com/app/uploads/2026/01/mori_2026-1024x613.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -829,151 +844,7 @@
   "date": "2026-01-23",
   "image": "https://blog.igisam.com/app/uploads/2026/01/VGC_mori.jpg",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "조성익 | 홍익대 건축도시대학 교수, TRU건축사사무소 대표",
-  "summary": "홍익대 건축도시대학 교수, TRU건축사사무소 대표 건축가 조성익.",
-  "tags": [
-   "주거",
-   "개발",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%a1%b0%ec%84%b1%ec%9d%b5/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/11/sungik_cho.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "전종현 – 디자인·건축 저널리스트",
-  "summary": "전종현은 디자인·건축 저널리스트이자 에디터로, 다수의 디자인·공간 매체에서의 편집 경험을 바탕으로 산업과 공간을 읽는 시선을 UNFOLD에 기고하고 있습니다.",
-  "tags": [
-   "리테일",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%a0%84%ec%a2%85%ed%98%84/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2023/03/junjonghyun-portrait.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "뉴스레터 팝콘 – 리테일·공간 트렌드 인사이트",
-  "summary": "뉴스레터 팝콘은 리테일 프롭테크 기업 스위트스팟이 운영하는 트렌드 뉴스레터로, 떠오르는 리테일 공간과 소비 트렌드를 큐레이션해 UNFOLD에 전합니다.",
-  "tags": [
-   "리테일",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%ed%8c%9d%ec%bd%98/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2023/03/e3a56e1b-f637-42dc-8426-9065430d76c8.png",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "이지스자산운용 전략리서치실 – 상업용 부동산 시장 분석",
-  "summary": "이지스자산운용 전략리서치실은 국내외 상업용 부동산 시장의 구조적 변화를 분석하며, 자산별 리스크와 투자 환경을 진단하는 전략 인사이트를 UNFOLD에 제공합니다.",
-  "tags": [
-   "물류",
-   "해외"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%ed%88%ac%ec%9e%90%ec%a0%84%eb%9e%b5%ec%8b%a4/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "정희선 – 소비·산업 트렌드 애널리스트",
-  "summary": "정희선은 소비와 산업 트렌드를 분석해온 트렌드 애널리스트로, 『도쿄 트렌드 인사이트』 등 다수의 저서를 통해 일본 시장의 변화를 기록해왔으며, 그 인사이트를…",
-  "tags": [
-   "호텔",
-   "리테일",
-   "주거"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%a0%95%ed%9d%ac%ec%84%a0/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2023/09/그림5.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "방승환 – 스마트시티·도시계획 전문가",
-  "summary": "방승환은 도시계획과 설계, 스마트시티를 전공한 전문가로 LG CNS에서 스마트시티 분야를 담당하며, 도시와 공간을 기반으로 한 인사이트를 UNFOLD에 기고하…",
-  "tags": [
-   "호텔",
-   "오피스",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%b0%a9%ec%8a%b9%ed%99%98/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2023/09/방승환-사진.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "배문성 – 『부동산을 공부할 결심』저자 · 부동산 투자 분석",
-  "summary": "배문성은 『부동산을 공부할 결심』의 저자이자 금융투자업계 실무 경험과 연구를 바탕으로, 금리와 유동성 관점에서 부동산 시장을 해석하는 전문가로 UNFOLD에…",
-  "tags": [
-   "금리·거시"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%b0%b0%eb%ac%b8%ec%84%b1/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2023/12/배문성_크롭.png",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "김효진 – 건축 미술작품 및 아 컨설턴트 · Ground A",
-  "summary": "김효진은 건축물 미술작품 및 아트 컨설팅 전문 기업 그라운드에이(Ground A)의 대표로, 상업·주거 공간의 맥락에 맞는 미술 작품을 통해 공간의 개성과 자…",
-  "tags": [
-   "호텔",
-   "오피스",
-   "주거"
-  ],
-  "url": "https://blog.igisam.com/editor/%ea%b9%80%ed%9a%a8%ec%a7%84/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2024/06/profile.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "박종민 – 건축가 · Foster + Partners",
-  "summary": "박종민은 영국 Foster + Partners에서 활동 중인 건축가로, 런던을 기반으로 건축·도시·문화·예술을 관찰하며 동시대 공간의 맥락과 변화를 기록하는…",
-  "tags": [
-   "오피스",
-   "리테일",
-   "주거"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%a2%85%eb%af%bc/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2024/07/박종민-프로필.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "고성연 – 저널리스트 · 에디터",
-  "summary": "고성연은 비즈니스·산업·문화의 경계를 넘나들며 글을 써온 저널리스트이자 에디터로, 글로벌 경제지와 라이프스타일 미디어 경험을 바탕으로 동시대 산업과 문화의 흐…",
-  "tags": [
-   "도시·공간",
-   "해외"
-  ],
-  "url": "https://blog.igisam.com/editor/%ea%b3%a0%ec%84%b1%ec%97%b0/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2024/12/Porto_LuIz-I-by-SY-Ko-768x1024.jpg",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -988,79 +859,7 @@
   "date": "2026-01-23",
   "image": "https://blog.igisam.com/app/uploads/2024/12/KakaoTalk_20241223_151105721.jpg",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "박태원 – 광운대학교 도시계획부동산학과 교수",
-  "summary": "박태원은 광운대학교 도시계획부동산학과 교수로, 도시설계와 부동산 개발·정책을 연구해온 전문가이며 공공과 시장의 관점에서 도시의 구조와 변화를 해석하는 인사이트…",
-  "tags": [
-   "개발",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%b0%95%ed%83%9c%ec%9b%90/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/04/image051.png",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "심희준 – 건축가 · 건축공방 대표",
-  "summary": "심희준은 독일과 유럽에서 건축 실무를 쌓은 건축가로, 건축과 도시의 구조를 국제적 관점에서 해석하는 인사이트를 UNFOLD에 기고하고 있습니다.",
-  "tags": [
-   "도시·공간",
-   "해외"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%8b%ac%ed%9d%ac%ec%a4%80/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/06/Hee-Jun-Sim.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "얼랩 | 도시·부동산 마케터, 소비자 관점의 개발 인사이트",
-  "summary": "얼랩은 건설사 마케터로 도시와 부동산이 소비자에게 어떤 의미의 자산이 될 수 있는지를 탐구하는 인사이트를 UNFOLD에 기고하고 있습니다.",
-  "tags": [
-   "개발",
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%96%bc%eb%9e%a9/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/09/urlab-e1758209741349.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "김양아 | 경험·공간 전략 전문가,『감각의 설계자들』저자",
-  "summary": "김양아는 글로벌 브랜드의 공간 경험과 비즈니스 전략을 설계해온 전문가로, UNFOLD를 통해 도시·공간·브랜드 인사이트를 전합니다.",
-  "tags": [
-   "오피스",
-   "도시·공간",
-   "해외"
-  ],
-  "url": "https://blog.igisam.com/editor/%ea%b9%80%ec%96%91%ec%95%84/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/11/yanga_kim.jpg",
-  "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "송영대 | Sou Fujimoto Architects 시니어 디자이너",
-  "summary": "Sou Fujimoto Architects 시니어 디자이너 송영대.",
-  "tags": [
-   "호텔",
-   "도시·공간",
-   "해외"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%86%a1%ec%98%81%eb%8c%80/",
-  "date": "2026-01-23",
-  "image": "https://blog.igisam.com/app/uploads/2025/12/ydsong.jpg",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1075,7 +874,7 @@
   "date": "2026-01-05",
   "image": "https://blog.igisam.com/app/uploads/2026/01/christophe-hautier-902vnYeoWS4-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1089,7 +888,7 @@
   "date": "2025-12-26",
   "image": "https://blog.igisam.com/app/uploads/2025/12/002.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1103,7 +902,7 @@
   "date": "2025-12-23",
   "image": "https://blog.igisam.com/app/uploads/2025/12/005-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1117,7 +916,7 @@
   "date": "2025-12-23",
   "image": "https://blog.igisam.com/app/uploads/2025/12/67f53b5d0357cd4910e6d392_figure-01.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1132,7 +931,7 @@
   "date": "2025-12-12",
   "image": "https://blog.igisam.com/app/uploads/2025/12/shiroiya_new2_thumb-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1147,7 +946,7 @@
   "date": "2025-12-09",
   "image": "https://blog.igisam.com/app/uploads/2025/12/hypha-stratford-may-1-1024x650.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1161,7 +960,7 @@
   "date": "2025-12-03",
   "image": "https://blog.igisam.com/app/uploads/2025/12/사진자료_추가-배포용1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1176,7 +975,7 @@
   "date": "2025-12-02",
   "image": "https://blog.igisam.com/app/uploads/2025/12/성수_iStock-2190379105_re-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1189,7 +988,7 @@
   "date": "2025-11-28",
   "image": "https://blog.igisam.com/app/uploads/2025/11/daria-nepriakhina-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1204,7 +1003,7 @@
   "date": "2025-11-27",
   "image": "https://blog.igisam.com/app/uploads/2025/11/센터필드-1024x785.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1219,7 +1018,7 @@
   "date": "2025-11-04",
   "image": "https://blog.igisam.com/app/uploads/2025/11/SALLE-DE-REUNION-MESSINE-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1232,7 +1031,7 @@
   "date": "2025-10-27",
   "image": "https://blog.igisam.com/app/uploads/2025/10/vishnu-mohanan-zs4gtT8thO0-unsplash-1024x769.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1247,7 +1046,22 @@
   "date": "2025-10-24",
   "image": "https://blog.igisam.com/app/uploads/2025/10/DJI_20230728080156_0395_D_re-1024x654.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "유지연",
+  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9c%a0%ec%a7%80%ec%97%b0/",
+  "date": "2025-09-26",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1262,7 +1076,7 @@
   "date": "2025-09-26",
   "image": "https://blog.igisam.com/app/uploads/2025/10/ogrvjpg.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1276,7 +1090,7 @@
   "date": "2025-09-26",
   "image": "https://blog.igisam.com/app/uploads/2025/09/jonathan-cooper-0O2Pp6-mOkY-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1291,7 +1105,7 @@
   "date": "2025-09-24",
   "image": "https://blog.igisam.com/app/uploads/2025/09/iStock-1277692645_re-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1306,7 +1120,7 @@
   "date": "2025-09-18",
   "image": "https://blog.igisam.com/app/uploads/2025/09/dokyo-yeog-mich-bijeuniseu-jigu-geonmul-bam-ilbon-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1321,22 +1135,21 @@
   "date": "2025-09-18",
   "image": "https://blog.igisam.com/app/uploads/2025/09/dmitrijs-tokyo-sH5flaPFkh0-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
-  "title": "이기훈",
-  "summary": "이지스자산운용 브랜드마케팅팀에서 UNFOLD를 운영하고 있습니다.",
+  "title": "박태원 – 광운대학교 도시계획부동산학과 교수",
+  "summary": "박태원은 광운대학교 도시계획부동산학과 교수로, 도시설계와 부동산 개발·정책을 연구해온 전문가이며 공공과 시장의 관점에서 도시의 구조와 변화를 해석하는 인사이트…",
   "tags": [
-   "오피스",
-   "도시·공간",
-   "해외"
+   "개발",
+   "도시·공간"
   ],
-  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ea%b8%b0%ed%9b%88/",
-  "date": "2025-09-18",
-  "image": "https://blog.igisam.com/app/uploads/2022/11/2021060401.jpg",
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ed%83%9c%ec%9b%90/",
+  "date": "2025-09-17",
+  "image": "https://blog.igisam.com/app/uploads/2025/04/image051.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1351,7 +1164,22 @@
   "date": "2025-09-17",
   "image": "https://blog.igisam.com/app/uploads/2025/09/seoul.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "정희선 – 소비·산업 트렌드 애널리스트",
+  "summary": "정희선은 소비와 산업 트렌드를 분석해온 트렌드 애널리스트로, 『도쿄 트렌드 인사이트』 등 다수의 저서를 통해 일본 시장의 변화를 기록해왔으며, 그 인사이트를…",
+  "tags": [
+   "호텔",
+   "리테일",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%a0%95%ed%9d%ac%ec%84%a0/",
+  "date": "2025-09-10",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/그림5.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1366,7 +1194,7 @@
   "date": "2025-09-10",
   "image": "https://blog.igisam.com/app/uploads/2025/09/about_project-01-e1757550231336-1024x621.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1381,7 +1209,22 @@
   "date": "2025-09-03",
   "image": "https://blog.igisam.com/app/uploads/2025/09/원센티널-전후-비교-사진.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "박종민 – 건축가 · Foster + Partners",
+  "summary": "박종민은 영국 Foster + Partners에서 활동 중인 건축가로, 런던을 기반으로 건축·도시·문화·예술을 관찰하며 동시대 공간의 맥락과 변화를 기록하는…",
+  "tags": [
+   "오피스",
+   "리테일",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%a2%85%eb%af%bc/",
+  "date": "2025-08-26",
+  "image": "https://blog.igisam.com/app/uploads/2024/07/박종민-프로필.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1394,7 +1237,7 @@
   "date": "2025-08-26",
   "image": "https://blog.igisam.com/app/uploads/2025/08/b_communitywebpage2.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1405,7 +1248,7 @@
   "date": "2025-08-22",
   "image": "https://blog.igisam.com/app/uploads/2025/08/alexander-tsang-g0m0fMB6fss-unsplash-1024x930.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1420,7 +1263,7 @@
   "date": "2025-08-07",
   "image": "https://blog.igisam.com/app/uploads/2025/08/public-1024x683.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1435,7 +1278,7 @@
   "date": "2025-08-04",
   "image": "https://blog.igisam.com/app/uploads/2025/08/frederic-koberl-kD4RV6_EtRA-unsplash-1024x684.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1448,7 +1291,7 @@
   "date": "2025-07-31",
   "image": "https://blog.igisam.com/app/uploads/2025/07/그림1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1463,7 +1306,7 @@
   "date": "2025-07-07",
   "image": "https://blog.igisam.com/app/uploads/2025/07/이지스자산운용-지속가능경영보고서-1024x683.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1478,7 +1321,7 @@
   "date": "2025-07-04",
   "image": "https://blog.igisam.com/app/uploads/2025/07/다운로드-1.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1492,7 +1335,21 @@
   "date": "2025-06-30",
   "image": "https://blog.igisam.com/app/uploads/2025/06/drawkit-illustrations-5xlHjrzQO54-unsplash-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "심희준 – 건축가 · 건축공방 대표",
+  "summary": "심희준은 독일과 유럽에서 건축 실무를 쌓은 건축가로, 건축과 도시의 구조를 국제적 관점에서 해석하는 인사이트를 UNFOLD에 기고하고 있습니다.",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%8b%ac%ed%9d%ac%ec%a4%80/",
+  "date": "2025-06-25",
+  "image": "https://blog.igisam.com/app/uploads/2025/06/Hee-Jun-Sim.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1507,7 +1364,7 @@
   "date": "2025-06-25",
   "image": "https://blog.igisam.com/app/uploads/2025/06/서리풀-1024x640.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1522,7 +1379,7 @@
   "date": "2025-06-23",
   "image": "https://blog.igisam.com/app/uploads/2025/06/plq-1024x681.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1537,7 +1394,7 @@
   "date": "2025-06-20",
   "image": "https://blog.igisam.com/app/uploads/2025/06/250418_MARUNOUCHI_新丸2.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1552,7 +1409,7 @@
   "date": "2025-06-20",
   "image": "https://blog.igisam.com/app/uploads/2025/06/canrary-wharf2.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1567,7 +1424,7 @@
   "date": "2025-06-15",
   "image": "https://blog.igisam.com/app/uploads/2025/06/240829_1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1582,7 +1439,7 @@
   "date": "2025-06-05",
   "image": "https://blog.igisam.com/app/uploads/2025/06/elias-maria-XRbI6aRb_IU-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1596,7 +1453,7 @@
   "date": "2025-05-14",
   "image": "https://blog.igisam.com/app/uploads/2025/05/us-china-trade-war-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1611,7 +1468,7 @@
   "date": "2025-05-14",
   "image": "https://blog.igisam.com/app/uploads/2025/05/P_KXC_PRJ_COL_001_N7437_kxweb-1920x1080-1.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1626,7 +1483,7 @@
   "date": "2025-05-10",
   "image": "https://blog.igisam.com/app/uploads/2025/05/전경-사진-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1641,7 +1498,21 @@
   "date": "2025-04-28",
   "image": "https://blog.igisam.com/app/uploads/2025/04/이오타-서울-조감도-1-1-1024x723.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 전략리서치실 – 상업용 부동산 시장 분석",
+  "summary": "이지스자산운용 전략리서치실은 국내외 상업용 부동산 시장의 구조적 변화를 분석하며, 자산별 리스크와 투자 환경을 진단하는 전략 인사이트를 UNFOLD에 제공합니다.",
+  "tags": [
+   "물류",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%ed%88%ac%ec%9e%90%ec%a0%84%eb%9e%b5%ec%8b%a4/",
+  "date": "2025-04-22",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1656,7 +1527,7 @@
   "date": "2025-04-22",
   "image": "https://blog.igisam.com/app/uploads/2025/04/fung-martin-1Hsu8a0cOck-unsplash-1024x500.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1671,7 +1542,7 @@
   "date": "2025-04-22",
   "image": "https://blog.igisam.com/app/uploads/2025/04/nobuyuki-konishi-_Y0e01LwR7M-unsplash-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1686,7 +1557,7 @@
   "date": "2025-04-22",
   "image": "https://blog.igisam.com/app/uploads/2025/04/ed-robertson-ON6Xw8XEUQ8-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1701,7 +1572,7 @@
   "date": "2025-04-17",
   "image": "https://blog.igisam.com/app/uploads/2025/04/eddie-junior-LbspFN-1YK0-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1715,7 +1586,7 @@
   "date": "2025-04-11",
   "image": "https://blog.igisam.com/app/uploads/2025/04/Ship_Providence_Bay_at_panama_canal-1024x682-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1730,7 +1601,7 @@
   "date": "2025-03-30",
   "image": "https://blog.igisam.com/app/uploads/2025/03/Woven-City-Photo-10-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1743,7 +1614,7 @@
   "date": "2025-03-27",
   "image": "https://blog.igisam.com/app/uploads/2025/03/main-2.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1758,7 +1629,7 @@
   "date": "2025-03-25",
   "image": "https://blog.igisam.com/app/uploads/2025/03/Millennium-Hilton-Seoul-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1773,7 +1644,7 @@
   "date": "2025-03-24",
   "image": "https://blog.igisam.com/app/uploads/2025/03/이지스자산운용-sk증권-연세대학교바이오헬스기술지주-mou-기념-사진-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1786,7 +1657,7 @@
   "date": "2025-03-21",
   "image": "https://blog.igisam.com/app/uploads/2025/03/Z4A7904-1536x1024-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1801,7 +1672,7 @@
   "date": "2025-03-12",
   "image": "https://blog.igisam.com/app/uploads/2025/03/고스기유-탈의실.jpeg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1816,7 +1687,7 @@
   "date": "2025-03-12",
   "image": "https://blog.igisam.com/app/uploads/2025/03/조감도안산데이터센터-1024x723.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1831,7 +1702,7 @@
   "date": "2025-03-11",
   "image": "https://blog.igisam.com/app/uploads/2025/03/rachael-ren-U94eGGi_1ZY-unsplash-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1844,7 +1715,7 @@
   "date": "2025-02-06",
   "image": "https://blog.igisam.com/app/uploads/2025/02/michael-dziedzic-qDG7XKJLKbs-unsplash-1024x804.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1859,7 +1730,7 @@
   "date": "2025-01-19",
   "image": "https://blog.igisam.com/app/uploads/2025/01/Grand-Hyatt-new.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1874,7 +1745,7 @@
   "date": "2025-01-10",
   "image": "https://blog.igisam.com/app/uploads/2025/01/COVER_f-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1889,7 +1760,7 @@
   "date": "2025-01-08",
   "image": "https://blog.igisam.com/app/uploads/2025/01/patrick-weissenberger-uJhgEXPqSPk-unsplash-1024x684.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1904,7 +1775,7 @@
   "date": "2025-01-08",
   "image": "https://blog.igisam.com/app/uploads/2025/01/팩토리얼-성수-OS-1024x683.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1919,7 +1790,7 @@
   "date": "2025-01-05",
   "image": "https://blog.igisam.com/app/uploads/2025/01/GGNOsaka17110094ERA-1024x668.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1934,7 +1805,7 @@
   "date": "2024-12-23",
   "image": "https://blog.igisam.com/app/uploads/2024/12/상가폴.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1949,7 +1820,21 @@
   "date": "2024-12-23",
   "image": "https://blog.igisam.com/app/uploads/2024/12/그림1-1024x575.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "고성연 – 저널리스트 · 에디터",
+  "summary": "고성연은 비즈니스·산업·문화의 경계를 넘나들며 글을 써온 저널리스트이자 에디터로, 글로벌 경제지와 라이프스타일 미디어 경험을 바탕으로 동시대 산업과 문화의 흐…",
+  "tags": [
+   "도시·공간",
+   "해외"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b3%a0%ec%84%b1%ec%97%b0/",
+  "date": "2024-12-04",
+  "image": "https://blog.igisam.com/app/uploads/2024/12/Porto_LuIz-I-by-SY-Ko-768x1024.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1963,7 +1848,7 @@
   "date": "2024-12-04",
   "image": "https://blog.igisam.com/app/uploads/2024/12/cullen-cedric-uoEvw-2C-JM-unsplash-e1733291483639.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1977,7 +1862,7 @@
   "date": "2024-12-04",
   "image": "https://blog.igisam.com/app/uploads/2024/12/1732496442063_jw1U9T3WPu-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -1992,7 +1877,7 @@
   "date": "2024-11-22",
   "image": "https://blog.igisam.com/app/uploads/2022/11/image-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2007,7 +1892,7 @@
   "date": "2024-11-15",
   "image": "https://blog.igisam.com/app/uploads/2024/11/KakaoTalk_20251002_114442889.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2022,7 +1907,7 @@
   "date": "2024-11-07",
   "image": "https://blog.igisam.com/app/uploads/2024/11/image-9.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2036,7 +1921,7 @@
   "date": "2024-10-31",
   "image": "https://blog.igisam.com/app/uploads/2024/10/maxim-hopman-lcysD7F8ycc-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2049,7 +1934,7 @@
   "date": "2024-10-29",
   "image": "https://blog.igisam.com/app/uploads/2024/10/image-25.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2063,7 +1948,7 @@
   "date": "2024-10-27",
   "image": "https://blog.igisam.com/app/uploads/2024/10/battersea_Sqaure_03.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2078,7 +1963,7 @@
   "date": "2024-10-18",
   "image": "https://blog.igisam.com/app/uploads/2024/10/luxury_hotel_room_white_tone.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2093,7 +1978,7 @@
   "date": "2024-10-15",
   "image": "https://blog.igisam.com/app/uploads/2024/10/GRESB.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2108,7 +1993,7 @@
   "date": "2024-10-14",
   "image": "https://blog.igisam.com/app/uploads/2024/10/내부_187.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2123,7 +2008,7 @@
   "date": "2024-10-07",
   "image": "https://blog.igisam.com/app/uploads/2024/09/one-grove2.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2138,7 +2023,7 @@
   "date": "2024-10-07",
   "image": "https://blog.igisam.com/app/uploads/2024/10/에너지.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2149,7 +2034,7 @@
   "date": "2024-10-07",
   "image": "https://blog.igisam.com/app/uploads/2024/10/KakaoTalk_20240920_095344261_12.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2164,7 +2049,7 @@
   "date": "2024-09-23",
   "image": "https://blog.igisam.com/app/uploads/2024/09/d-koi-_zFVwcKZh10-unsplash-1024x585.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2179,7 +2064,7 @@
   "date": "2024-09-22",
   "image": "https://blog.igisam.com/app/uploads/2024/09/aIRwRbk6lkXwENRKj3MdvG5AZYA9pZbGExSTe1xE1Q5DDGbNh1EtLI9FgXiUg6C5AXmIN8hKzA3r1RG5JTErEyNkw5dq6vcQ9c-9ZBjfBagh26mA8oaY7IdDq0T1w2_RcPfOPAFaAI2wdkb46w2qOQ.webp",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2193,7 +2078,7 @@
   "date": "2024-09-12",
   "image": "https://blog.igisam.com/app/uploads/2024/09/공채썸넬.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2208,7 +2093,7 @@
   "date": "2024-08-28",
   "image": "https://blog.igisam.com/app/uploads/2024/08/테크-컨버전스-공간-플랫폼-공동-개발-MOU-체결식-사진2-1024x666.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2223,7 +2108,7 @@
   "date": "2024-08-27",
   "image": "https://blog.igisam.com/app/uploads/2024/08/ricardo-gomez-angel-iYQT6PNToYo-unsplash-1024x824.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2237,7 +2122,7 @@
   "date": "2024-08-26",
   "image": "https://blog.igisam.com/app/uploads/2024/08/001.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2252,7 +2137,7 @@
   "date": "2024-08-21",
   "image": "https://blog.igisam.com/app/uploads/2024/08/immersive-fort.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2266,7 +2151,7 @@
   "date": "2024-08-13",
   "image": "https://blog.igisam.com/app/uploads/2024/08/terry-vlisidis-WsEbnsnKbUE-unsplash-1024x678.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2281,7 +2166,7 @@
   "date": "2024-07-31",
   "image": "https://blog.igisam.com/app/uploads/2024/07/CK_tc00670000329-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2296,7 +2181,7 @@
   "date": "2024-07-31",
   "image": "https://blog.igisam.com/app/uploads/2024/07/SatWeb099-2000x1334-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2311,7 +2196,7 @@
   "date": "2024-07-31",
   "image": "https://blog.igisam.com/app/uploads/2024/07/tokyo-1342657_1280.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2326,7 +2211,7 @@
   "date": "2024-07-17",
   "image": "https://blog.igisam.com/app/uploads/2024/07/grant-ritchie-FBkrQhnLQoY-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2341,7 +2226,7 @@
   "date": "2024-07-17",
   "image": "https://blog.igisam.com/app/uploads/2024/07/Bugatti-Room-4-1080x570-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2356,7 +2241,7 @@
   "date": "2024-07-10",
   "image": "https://blog.igisam.com/app/uploads/2024/07/pixasquare-4ojhpgKpS68-unsplash-1024x1024.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2371,7 +2256,21 @@
   "date": "2024-07-10",
   "image": "https://blog.igisam.com/app/uploads/2024/07/main2.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "뉴스레터 팝콘 – 리테일·공간 트렌드 인사이트",
+  "summary": "뉴스레터 팝콘은 리테일 프롭테크 기업 스위트스팟이 운영하는 트렌드 뉴스레터로, 떠오르는 리테일 공간과 소비 트렌드를 큐레이션해 UNFOLD에 전합니다.",
+  "tags": [
+   "리테일",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%ed%8c%9d%ec%bd%98/",
+  "date": "2024-07-03",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/e3a56e1b-f637-42dc-8426-9065430d76c8.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2384,7 +2283,7 @@
   "date": "2024-07-03",
   "image": "https://blog.igisam.com/app/uploads/2024/07/썸네일-1024x545.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2399,7 +2298,7 @@
   "date": "2024-07-03",
   "image": "https://blog.igisam.com/app/uploads/2024/07/image-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2413,7 +2312,21 @@
   "date": "2024-06-28",
   "image": "https://blog.igisam.com/app/uploads/2024/06/chris-liverani-MJX7-BAdkt0-unsplash-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "이지스자산운용 대체증권투자파트",
+  "summary": "리츠 투자의 길을 제시하다!",
+  "tags": [
+   "리츠",
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%eb%8c%80%ec%b2%b4%ec%a6%9d%ea%b6%8c%ed%88%ac%ec%9e%90%ed%8c%8c%ed%8a%b8/",
+  "date": "2024-06-28",
+  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2427,7 +2340,7 @@
   "date": "2024-06-25",
   "image": "https://blog.igisam.com/app/uploads/2024/06/img-201911_2.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2438,7 +2351,7 @@
   "date": "2024-06-20",
   "image": "https://blog.igisam.com/app/uploads/2024/06/ben-sweet-2LowviVHZ-E-unsplash-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2452,7 +2365,22 @@
   "date": "2024-06-20",
   "image": "https://blog.igisam.com/app/uploads/2024/06/지속가능경영보고서-이미지.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "김효진 – 건축 미술작품 및 아 컨설턴트 · Ground A",
+  "summary": "김효진은 건축물 미술작품 및 아트 컨설팅 전문 기업 그라운드에이(Ground A)의 대표로, 상업·주거 공간의 맥락에 맞는 미술 작품을 통해 공간의 개성과 자…",
+  "tags": [
+   "호텔",
+   "오피스",
+   "주거"
+  ],
+  "url": "https://blog.igisam.com/editor/%ea%b9%80%ed%9a%a8%ec%a7%84/",
+  "date": "2024-06-18",
+  "image": "https://blog.igisam.com/app/uploads/2024/06/profile.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2467,7 +2395,7 @@
   "date": "2024-06-18",
   "image": "https://blog.igisam.com/app/uploads/2024/06/DSC8372-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2481,7 +2409,7 @@
   "date": "2024-06-11",
   "image": "https://blog.igisam.com/app/uploads/2024/06/image-9-1024x576.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2496,22 +2424,21 @@
   "date": "2024-06-05",
   "image": "https://blog.igisam.com/app/uploads/2024/06/박준우팀장님.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
-  "title": "박소영",
-  "summary": "이지스자산운용 브랜드커뮤니케이션팀에서 UNFOLD를 운영하고 있습니다.",
+  "title": "전종현 – 디자인·건축 저널리스트",
+  "summary": "전종현은 디자인·건축 저널리스트이자 에디터로, 다수의 디자인·공간 매체에서의 편집 경험을 바탕으로 산업과 공간을 읽는 시선을 UNFOLD에 기고하고 있습니다.",
   "tags": [
-   "데이터센터",
-   "리츠",
+   "리테일",
    "도시·공간"
   ],
-  "url": "https://blog.igisam.com/editor/%eb%b0%95%ec%86%8c%ec%98%81/",
-  "date": "2024-06-05",
-  "image": "https://blog.igisam.com/app/uploads/2022/11/프로필수정.png",
+  "url": "https://blog.igisam.com/editor/%ec%a0%84%ec%a2%85%ed%98%84/",
+  "date": "2024-05-21",
+  "image": "https://blog.igisam.com/app/uploads/2023/03/junjonghyun-portrait.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2525,7 +2452,7 @@
   "date": "2024-05-21",
   "image": "https://blog.igisam.com/app/uploads/2024/05/janet-ganbold-d6ZHUYuqTJ8-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2540,7 +2467,7 @@
   "date": "2024-05-21",
   "image": "https://blog.igisam.com/app/uploads/2024/05/apple.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2555,7 +2482,7 @@
   "date": "2024-05-17",
   "image": "https://blog.igisam.com/app/uploads/2024/05/단체사진보정컷.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2570,7 +2497,7 @@
   "date": "2024-05-09",
   "image": "https://blog.igisam.com/app/uploads/2024/05/shubham-dhage-208asI7iZiU-unsplash-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2584,7 +2511,7 @@
   "date": "2024-04-26",
   "image": "https://blog.igisam.com/app/uploads/2024/04/joel-muniz-qvzjG2pF4bE-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2599,7 +2526,7 @@
   "date": "2024-04-24",
   "image": "https://blog.igisam.com/app/uploads/2024/04/리츠로고.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2613,7 +2540,7 @@
   "date": "2024-04-23",
   "image": "https://blog.igisam.com/app/uploads/2024/04/1712025193217.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2627,7 +2554,7 @@
   "date": "2024-04-22",
   "image": "https://blog.igisam.com/app/uploads/2024/04/mediamodifier-S3Lig53867M-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2641,7 +2568,7 @@
   "date": "2024-04-19",
   "image": "https://blog.igisam.com/app/uploads/2024/04/reits.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2656,7 +2583,20 @@
   "date": "2024-04-15",
   "image": "https://blog.igisam.com/app/uploads/2024/04/Crowds-of-Pedestrians-at-Tokyo-Famous-Shibuya-Crossing-1024x681.jpeg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "배문성 – 『부동산을 공부할 결심』저자 · 부동산 투자 분석",
+  "summary": "배문성은 『부동산을 공부할 결심』의 저자이자 금융투자업계 실무 경험과 연구를 바탕으로, 금리와 유동성 관점에서 부동산 시장을 해석하는 전문가로 UNFOLD에…",
+  "tags": [
+   "금리·거시"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%b0%eb%ac%b8%ec%84%b1/",
+  "date": "2024-04-02",
+  "image": "https://blog.igisam.com/app/uploads/2023/12/배문성_크롭.png",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2671,7 +2611,7 @@
   "date": "2024-04-02",
   "image": "https://blog.igisam.com/app/uploads/2024/04/thumsnail-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2686,7 +2626,7 @@
   "date": "2024-03-26",
   "image": "https://blog.igisam.com/app/uploads/2024/03/brett-jordan-oIZI7ZnIn7Y-unsplash-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2700,7 +2640,7 @@
   "date": "2024-03-20",
   "image": "https://blog.igisam.com/app/uploads/2024/03/ilgmyzin-agFmImWyPso-unsplash-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2715,7 +2655,7 @@
   "date": "2024-03-20",
   "image": "https://blog.igisam.com/app/uploads/2024/03/01-조감도_s.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2730,7 +2670,7 @@
   "date": "2024-03-19",
   "image": "https://blog.igisam.com/app/uploads/2024/03/Gsp-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2744,7 +2684,7 @@
   "date": "2024-03-15",
   "image": "https://blog.igisam.com/app/uploads/2024/03/신재생에너지.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2755,7 +2695,7 @@
   "date": "2024-03-07",
   "image": "https://blog.igisam.com/app/uploads/2024/03/ev충전소-썸넬.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2770,7 +2710,7 @@
   "date": "2024-03-05",
   "image": "https://blog.igisam.com/app/uploads/2024/03/팩토리얼.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2785,7 +2725,7 @@
   "date": "2024-02-21",
   "image": "https://blog.igisam.com/app/uploads/2024/02/ben-lambert-bYtIpXnzsQM-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2800,7 +2740,7 @@
   "date": "2024-02-16",
   "image": "https://blog.igisam.com/app/uploads/2024/02/제목-없음.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2815,7 +2755,7 @@
   "date": "2024-02-16",
   "image": "https://blog.igisam.com/app/uploads/2024/02/lycs-architecture-U2BI3GMnSSE-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2828,7 +2768,7 @@
   "date": "2024-02-16",
   "image": "https://blog.igisam.com/app/uploads/2024/02/신입사원-현장-투어-교육-사진-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2841,7 +2781,7 @@
   "date": "2024-02-14",
   "image": "https://blog.igisam.com/app/uploads/2024/02/2.thumbnail.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2856,7 +2796,7 @@
   "date": "2024-01-29",
   "image": "https://blog.igisam.com/app/uploads/2024/01/0.썸네일.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2871,7 +2811,22 @@
   "date": "2024-01-26",
   "image": "https://blog.igisam.com/app/uploads/2024/01/0126_친환경건물인증.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "방승환 – 스마트시티·도시계획 전문가",
+  "summary": "방승환은 도시계획과 설계, 스마트시티를 전공한 전문가로 LG CNS에서 스마트시티 분야를 담당하며, 도시와 공간을 기반으로 한 인사이트를 UNFOLD에 기고하…",
+  "tags": [
+   "호텔",
+   "오피스",
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%b0%a9%ec%8a%b9%ed%99%98/",
+  "date": "2024-01-23",
+  "image": "https://blog.igisam.com/app/uploads/2023/09/방승환-사진.jpg",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2886,7 +2841,7 @@
   "date": "2024-01-23",
   "image": "https://blog.igisam.com/app/uploads/2024/01/0126_주차빌딩.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2901,7 +2856,7 @@
   "date": "2024-01-17",
   "image": "https://blog.igisam.com/app/uploads/2024/01/금-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2915,7 +2870,7 @@
   "date": "2024-01-15",
   "image": "https://blog.igisam.com/app/uploads/2024/01/KakaoTalk_20240126_153730340_01-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2930,7 +2885,7 @@
   "date": "2024-01-15",
   "image": "https://blog.igisam.com/app/uploads/2024/01/0126_오태석.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2945,7 +2900,7 @@
   "date": "2024-01-11",
   "image": "https://blog.igisam.com/app/uploads/2024/01/pc_20_office_20-1-1024x511.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2960,7 +2915,7 @@
   "date": "2024-01-09",
   "image": "https://blog.igisam.com/app/uploads/2024/01/IMG.-13-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2974,7 +2929,7 @@
   "date": "2024-01-05",
   "image": "https://blog.igisam.com/app/uploads/2024/01/chris-li-6Y6OnwBKk-o-unsplash-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -2989,7 +2944,7 @@
   "date": "2024-01-04",
   "image": "https://blog.igisam.com/app/uploads/2024/01/사진1-KB골든라이프케어-평창-카운티-1층-로비-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3004,7 +2959,7 @@
   "date": "2023-12-26",
   "image": "https://blog.igisam.com/app/uploads/2023/12/썸넬.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3018,7 +2973,7 @@
   "date": "2023-12-13",
   "image": "https://blog.igisam.com/app/uploads/2023/12/앵커링_썸넬.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3032,7 +2987,7 @@
   "date": "2023-12-01",
   "image": "https://blog.igisam.com/app/uploads/2023/12/콤포트-서울-소월로를-통해-콤포트-서울로-들어온-보행자들이-바라보는-서울의-풍경-1024x478.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3046,7 +3001,7 @@
   "date": "2023-12-01",
   "image": "https://blog.igisam.com/app/uploads/2023/12/prsps_mediagallery_1facade.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3061,7 +3016,7 @@
   "date": "2023-12-01",
   "image": "https://blog.igisam.com/app/uploads/2023/12/IMGC1227-1200x800-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3076,7 +3031,7 @@
   "date": "2023-11-30",
   "image": "https://blog.igisam.com/app/uploads/2023/11/image-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3090,7 +3045,7 @@
   "date": "2023-11-20",
   "image": "https://blog.igisam.com/app/uploads/2023/11/1-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3105,7 +3060,7 @@
   "date": "2023-11-03",
   "image": "https://blog.igisam.com/app/uploads/2023/11/IMG-4341-1024x768.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3120,7 +3075,7 @@
   "date": "2023-11-01",
   "image": "https://blog.igisam.com/app/uploads/2023/11/KakaoTalk_20231101_105045925_01-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3135,7 +3090,7 @@
   "date": "2023-11-01",
   "image": "https://blog.igisam.com/app/uploads/2023/11/image_1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3149,7 +3104,7 @@
   "date": "2023-10-25",
   "image": "https://blog.igisam.com/app/uploads/2023/10/2009년-조성된-첫-번째-광화문광장은-넓은-중앙분리대-같았지만-세종대로를-시민들의-이목이-모이는-공간으로-바꾸었다-1024x680.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3164,7 +3119,7 @@
   "date": "2023-10-23",
   "image": "https://blog.igisam.com/app/uploads/2023/10/KakaoTalk_20231023_141017266_01.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3178,7 +3133,7 @@
   "date": "2023-10-16",
   "image": "https://blog.igisam.com/app/uploads/2023/10/image-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3193,7 +3148,7 @@
   "date": "2023-10-05",
   "image": "https://blog.igisam.com/app/uploads/2023/10/KakaoTalk_20231005_132332461_02.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3208,7 +3163,7 @@
   "date": "2023-09-27",
   "image": "https://blog.igisam.com/app/uploads/2023/09/digital-img01-signage-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3223,7 +3178,7 @@
   "date": "2023-09-26",
   "image": "https://blog.igisam.com/app/uploads/2023/09/1-향상됨-SR-1-1024x592.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3238,7 +3193,7 @@
   "date": "2023-09-22",
   "image": "https://blog.igisam.com/app/uploads/2023/09/KakaoTalk_20230922_143054956.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3253,7 +3208,7 @@
   "date": "2023-09-21",
   "image": "https://blog.igisam.com/app/uploads/2023/09/AKR20230921109600002_01_i_P4.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3267,7 +3222,7 @@
   "date": "2023-09-16",
   "image": "https://blog.igisam.com/app/uploads/2023/09/1.-그래픽-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3280,7 +3235,7 @@
   "date": "2023-09-14",
   "image": "https://blog.igisam.com/app/uploads/2023/09/0.썸네일.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3294,7 +3249,7 @@
   "date": "2023-09-01",
   "image": "https://blog.igisam.com/app/uploads/2023/09/img-concept-store-detail-1789-04-1024x683.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3308,7 +3263,7 @@
   "date": "2023-08-22",
   "image": "https://blog.igisam.com/app/uploads/2023/08/KakaoTalk_20230822_173411073_02.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3321,7 +3276,7 @@
   "date": "2023-07-28",
   "image": "https://blog.igisam.com/app/uploads/2023/07/KakaoTalk_20230725_160623259.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3336,7 +3291,7 @@
   "date": "2023-07-18",
   "image": "https://blog.igisam.com/app/uploads/2023/07/키친오늘-1024x1024.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3351,7 +3306,7 @@
   "date": "2023-07-05",
   "image": "https://blog.igisam.com/app/uploads/2023/07/01.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3365,7 +3320,7 @@
   "date": "2023-07-05",
   "image": "https://blog.igisam.com/app/uploads/2023/07/Landmark-SE-Footer-1-Desktop.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3379,7 +3334,7 @@
   "date": "2023-07-03",
   "image": "https://blog.igisam.com/app/uploads/2023/07/팝콘_수정.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3394,7 +3349,7 @@
   "date": "2023-06-28",
   "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230628_152859057_02.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3409,7 +3364,7 @@
   "date": "2023-06-14",
   "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230614_104149482.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3424,7 +3379,7 @@
   "date": "2023-06-08",
   "image": "https://blog.igisam.com/app/uploads/2022/11/주신당-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3439,21 +3394,7 @@
   "date": "2023-06-01",
   "image": "https://blog.igisam.com/app/uploads/2023/06/KakaoTalk_20230523_145938738-1.jpg",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "이지스자산운용 대체증권투자파트",
-  "summary": "리츠 투자의 길을 제시하다!",
-  "tags": [
-   "리츠",
-   "금리·거시"
-  ],
-  "url": "https://blog.igisam.com/editor/%ec%9d%b4%ec%a7%80%ec%8a%a4%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9-%eb%8c%80%ec%b2%b4%ec%a6%9d%ea%b6%8c%ed%88%ac%ec%9e%90%ed%8c%8c%ed%8a%b8/",
-  "date": "2023-05-16",
-  "image": "https://blog.igisam.com/app/uploads/2022/11/color_썸네일3.png",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3468,7 +3409,7 @@
   "date": "2023-05-12",
   "image": "https://blog.igisam.com/app/uploads/2023/05/KakaoTalk_20230502_110911316.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3483,7 +3424,7 @@
   "date": "2023-05-12",
   "image": "https://blog.igisam.com/app/uploads/2023/05/2.-F45-3.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3497,7 +3438,7 @@
   "date": "2023-04-28",
   "image": "https://blog.igisam.com/app/uploads/2023/04/썸넬.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3511,7 +3452,7 @@
   "date": "2023-04-21",
   "image": "https://blog.igisam.com/app/uploads/2023/04/대구-미래농원.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3525,7 +3466,7 @@
   "date": "2023-04-19",
   "image": "https://blog.igisam.com/app/uploads/2023/04/26-Aesop-Dongping-Road-3.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3539,7 +3480,7 @@
   "date": "2023-04-19",
   "image": "https://blog.igisam.com/app/uploads/2023/04/5-이솝-제품-진열대_RE.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3554,7 +3495,20 @@
   "date": "2023-04-07",
   "image": "https://blog.igisam.com/app/uploads/2023/04/그림2.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "source": "이지스 언폴드",
+  "title": "더비비드",
+  "summary": "더비비드는 조선일보 사내 벤처로 시작하여 2020년 5월에 설립된 미디어커머스 회사입니다.네이버와 카카오, 다양한 소셜 플랫폼에서 콘텐츠 비즈니스와 커머스 비…",
+  "tags": [
+   "도시·공간"
+  ],
+  "url": "https://blog.igisam.com/editor/%eb%8d%94%eb%b9%84%eb%b9%84%eb%93%9c/",
+  "date": "2023-04-07",
+  "image": "",
+  "added": "2026-12-08",
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3569,20 +3523,7 @@
   "date": "2023-03-31",
   "image": "https://blog.igisam.com/app/uploads/2023/03/아더에러.jpg",
   "added": "2026-12-08",
-  "v": 2
- },
- {
-  "source": "이지스 언폴드",
-  "title": "더비비드",
-  "summary": "더비비드는 조선일보 사내 벤처로 시작하여 2020년 5월에 설립된 미디어커머스 회사입니다.네이버와 카카오, 다양한 소셜 플랫폼에서 콘텐츠 비즈니스와 커머스 비…",
-  "tags": [
-   "도시·공간"
-  ],
-  "url": "https://blog.igisam.com/editor/%eb%8d%94%eb%b9%84%eb%b9%84%eb%93%9c/",
-  "date": "2023-03-30",
-  "image": "",
-  "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3596,7 +3537,7 @@
   "date": "2023-03-24",
   "image": "https://blog.igisam.com/app/uploads/2023/03/apple_nso-tower-theater-la_balcony-view_06222021-1024x576.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3611,7 +3552,7 @@
   "date": "2023-03-24",
   "image": "https://blog.igisam.com/app/uploads/2023/03/Apple-Fifth-Avenue_2006-1024x573.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3624,7 +3565,7 @@
   "date": "2023-03-06",
   "image": "https://blog.igisam.com/app/uploads/2023/03/KakaoTalk_20230302_170241073_01-1024x786.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3638,7 +3579,7 @@
   "date": "2023-02-02",
   "image": "https://blog.igisam.com/app/uploads/2023/02/그림4.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3646,10 +3587,10 @@
   "summary": "엄마 뱃속에서부터 축구를 사랑한 축구 마니아.",
   "tags": [],
   "url": "https://blog.igisam.com/editor/%ed%8b%b0%ed%82%a4%ed%83%80%ec%b9%b4/",
-  "date": "2023-01-30",
+  "date": "2023-01-26",
   "image": "https://blog.igisam.com/app/uploads/2023/01/3.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3662,7 +3603,7 @@
   "date": "2023-01-26",
   "image": "https://blog.igisam.com/app/uploads/2023/01/8562090476_bfbf834208_o-1.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3677,7 +3618,7 @@
   "date": "2023-01-26",
   "image": "https://blog.igisam.com/app/uploads/2023/01/그림2-2.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3688,7 +3629,7 @@
   "date": "2022-12-22",
   "image": "https://blog.igisam.com/app/uploads/2022/12/IMG_2314-1024x759.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3702,7 +3643,7 @@
   "date": "2022-12-05",
   "image": "https://blog.igisam.com/app/uploads/2022/12/0.썸네일_그린.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3717,7 +3658,7 @@
   "date": "2022-12-02",
   "image": "https://blog.igisam.com/app/uploads/2022/12/0.썸네일3.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3731,7 +3672,7 @@
   "date": "2022-11-28",
   "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일-1.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3744,7 +3685,7 @@
   "date": "2022-11-25",
   "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일-2.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3759,7 +3700,7 @@
   "date": "2022-11-21",
   "image": "https://blog.igisam.com/app/uploads/2022/11/IMG_9735-1-1-1024x682.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3774,7 +3715,7 @@
   "date": "2022-11-17",
   "image": "https://blog.igisam.com/app/uploads/2022/11/그림1-3-2.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3788,7 +3729,7 @@
   "date": "2022-11-11",
   "image": "https://blog.igisam.com/app/uploads/2022/11/10446257295e7ac6cde5436.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3802,7 +3743,7 @@
   "date": "2022-11-10",
   "image": "https://blog.igisam.com/app/uploads/2022/11/0.썸네일3.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3816,7 +3757,7 @@
   "date": "2022-11-08",
   "image": "https://blog.igisam.com/app/uploads/2022/11/배너3-1-e1668147634177.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3829,7 +3770,7 @@
   "date": "2022-11-08",
   "image": "https://blog.igisam.com/app/uploads/2022/11/104457-RVS03290-scaled-e1668142090879.jpg",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
  },
  {
   "source": "이지스 언폴드",
@@ -3844,6 +3785,34 @@
   "date": "2022-11-08",
   "image": "https://blog.igisam.com/app/uploads/2022/11/리얼티인컴.png",
   "added": "2026-12-08",
-  "v": 2
+  "v": 3
+ },
+ {
+  "url": "https://blog.igisam.com/unfold/space_design/",
+  "skip": true,
+  "v": 3,
+  "date": "",
+  "title": ""
+ },
+ {
+  "url": "https://blog.igisam.com/unfold/ai_infrastructure/",
+  "skip": true,
+  "v": 3,
+  "date": "",
+  "title": ""
+ },
+ {
+  "url": "https://blog.igisam.com/unfold/global_capital/",
+  "skip": true,
+  "v": 3,
+  "date": "",
+  "title": ""
+ },
+ {
+  "url": "https://blog.igisam.com/unfold/future_retail/",
+  "skip": true,
+  "v": 3,
+  "date": "",
+  "title": ""
  }
 ]
