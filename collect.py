@@ -36,7 +36,8 @@ for _k in ("GEMINI_API_KEY", "ANTHROPIC_API_KEY", "KAKAO_REST_KEY", "ECOS_KEY", 
 # 설정
 # ============================================================
 # 무료: 구글 Gemini API 무료 등급 (GEMINI_API_KEY). 한도에 걸리면 두 번째 모델로 재시도
-GEMINI_MODELS = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"]
+# 빠른 Lite 모델을 먼저 쓰고(제목 판단엔 충분), 실패할 때만 더 큰 모델로
+GEMINI_MODELS = ["gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-3.8-flash"]
 # 유료(선택): Claude API 키(ANTHROPIC_API_KEY)가 있으면 이걸 우선 사용
 CLAUDE_MODEL = "claude-haiku-5-5"
 BATCH = 10                         # 한 번에 판단할 기사 수
@@ -57,18 +58,18 @@ ACTIONS = [w for _, _, ws in R.STATUS_RULES for w in ws] + ["매물", "입찰", 
 SYSTEM = """너는 한국 상업용 부동산 투자업계(오피스·물류·호텔·데이터센터·리테일·복합개발)의 딜 데이터 애널리스트다.
 뉴스 제목 목록을 받아 기사마다 아래 JSON 객체를 만든다. 출력은 JSON 배열만, 설명 없이.
 
-{"i": 번호,
- "notable": true/false,        // 국내 상업용 부동산 업계 실무자(운용사·리츠·증권·자문사)가 주목할 딜/개발인가
- "why": "판단 이유 10자 내외",
- "type": "deal" | "dev" | null, // deal=매매·인수·매각, dev=개발·인허가·착공·준공
- "status": "매각 추진" | "입찰" | "우선협상자 선정" | "딜클로징" | "매입" | "인허가" | "착공" | "준공" | "개발 추진" | null,
- "asset": "핵심 자산의 고유명" | null,
- "asset_type": "오피스" | "물류" | "호텔" | "데이터센터" | "리테일" | "복합" | "기타",
- "query": "카카오맵에서 이 자산을 찾을 검색어" | null,
- "region": "시·구 수준 위치 (예: 서울 종로구)" | null,
- "amount": 거래금액(억 원, 숫자) | null,
- "buyer": "매수자/개발 주체" | null,
- "seller": "매도자" | null}
+{"i": 번호, "notable": true 또는 false, "why": "판단 이유 10자 내외", "type": "deal" 또는 "dev" 또는 null,
+ "status": "...", "asset": "..." 또는 null, "asset_type": "...", "query": "..." 또는 null,
+ "region": "..." 또는 null, "amount": 숫자 또는 null, "buyer": "..." 또는 null, "seller": "..." 또는 null}
+
+항목 설명:
+- notable: 국내 상업용 부동산 업계 실무자(운용사·리츠·증권·자문사)가 주목할 딜/개발인가
+- type: deal=매매·인수·매각, dev=개발·인허가·착공·준공
+- status: 매각 추진 / 입찰 / 우선협상자 선정 / 딜클로징 / 매입 / 인허가 / 착공 / 준공 / 개발 추진 중 하나
+- asset: 핵심 자산의 고유명, asset_type: 오피스 / 물류 / 호텔 / 데이터센터 / 리테일 / 복합 / 기타
+- query: 카카오맵에서 이 자산을 찾을 검색어, region: 시·구 수준 위치 (예: 서울 종로구)
+- amount: 거래금액(억 원, 숫자만), buyer: 매수자 또는 개발 주체, seller: 매도자
+반드시 올바른 JSON만 출력한다. 주석(//)이나 설명 문장을 넣지 않는다.
 
 판단 규칙:
 - notable=false: 해외 자산(美·日·中 등), 주거(아파트·오피스텔), 개인·연예인·재벌가 개인 투자라도 기관 거래가 아니면 제외하지 말고 금액 1,000억 이상이면 true, 그 미만 개인 거래는 false. 지자체 소규모 공공시설, 단순 시황·통계·전망 기사, 주식·실적 기사는 false.
@@ -88,12 +89,12 @@ def llm(user, max_tokens=6000):
     return gemini(user, max_tokens)
 
 
-def post_json(url, body, headers, tries=4):
+def post_json(url, body, headers, tries=4, timeout=90):
     data = json.dumps(body).encode()
     for attempt in range(tries):
         req = urllib.request.Request(url, data=data, headers={"content-type": "application/json", **headers})
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "ignore")[:300]
@@ -116,7 +117,7 @@ def gemini(user, max_tokens):
     for model in sorted(GEMINI_MODELS, key=lambda m: m != WORKING.get("gemini")):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            resp = post_json(url, body, {"x-goog-api-key": key}, tries=3)
+            resp = post_json(url, body, {"x-goog-api-key": key}, tries=2)
             cand = (resp.get("candidates") or [{}])[0]
             parts = cand.get("content", {}).get("parts")
             if not parts:
@@ -141,7 +142,14 @@ def parse_json_array(text):
     a, b = text.find("["), text.rfind("]")
     if a < 0 or b < 0:
         raise ValueError("JSON 배열 없음")
-    return json.loads(text[a:b + 1])
+    raw = text[a:b + 1]
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        fixed = re.sub(r"//[^\n\"]*(?=\n)", "", raw)          # // 주석 제거
+        fixed = re.sub(r",\s*([}\]])", r"\1", fixed)          # 끝 쉼표 제거
+        fixed = re.sub(r"\bTrue\b", "true", re.sub(r"\bFalse\b", "false", re.sub(r"\bNone\b", "null", fixed)))
+        return json.loads(fixed)
 
 
 def akey(a):
