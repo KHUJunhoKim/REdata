@@ -393,7 +393,7 @@ document.getElementById("fTag").addEventListener("click", e => {
   ctag = b.dataset.v; drawCols();
 });
 getJSON("columns.json").then(c => {
-  COLS = Array.isArray(c) ? c : [];
+  COLS = (Array.isArray(c) ? c : []).filter(x => !x.skip && x.title);
   const tags = [...new Set(COLS.flatMap(x => x.tags || []))];
   document.getElementById("fTag").innerHTML = `<button class="on" data-v="all">전체</button>` +
     tags.map(t => `<button data-v="${esc(t)}">${esc(t)}</button>`).join("");
