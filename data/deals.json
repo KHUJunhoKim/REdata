@@ -1,5 +1,102 @@
 [
  {
+  "id": "7787337b33",
+  "name": "푸르미르 호텔",
+  "type": "dev",
+  "status": "인허가",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.208957,
+  "lng": 126.984797,
+  "addr": "경기 화성시 병점구 효행로 480",
+  "place": "호텔 푸르미르",
+  "date": "2026-12-11",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "경기도 화성시 '푸르미르 호텔 요양원 변경 인허가' 승인",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE9MR2w5QW40UUNmSFRqN3hUa2lmemhYMkpBLVFGNmI4cXBBeG5zTUN3a1AwYkRCeFhVWl9Nc1J6UnI3YmpOdkRzckwwc2lmVFo0UW8xcTNHX2ZIWVNfMjRmam9ZVVRIOGRBUDhqc0Zn0gFyQVVfeXFMUEk2aEZtY1R2eVRUdmxGUFpDaGJDLXR6S3pyRVJReFJMOXdwS0lvbG5yeVR5MHU5T2JFVHdVY3FFbC1pdjZsSHJJUzVyVGUzZk9vblVDczRDS05wUkpTNUZNSnQwYW5Sc2s5M1pIU0JKMlpR?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "화성 푸르미르호텔 용도변경 인허가 승인...\"호텔 유지·요양원 신축 검토\"",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE9QbEhSRzJFMXdmRzFZZnFYOFZEdm9BV0YzQi1DQUVYR2ZhNWNoOVZTem9VRWxVdHRWLWk4NTNmOUNmN3FWODNYOVZMRnVvVksxRmpuVXViaGNocXl2?oc=5",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
+  "id": "5bf04ff633",
+  "name": "비제바노 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "넥슨 2세",
+  "seller": "비제바노",
+  "lat": 37.503705,
+  "lng": 127.02532,
+  "addr": "서울 강남구 강남대로 464",
+  "place": "비제바노빌딩",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "비제바노 강남 빌딩, 넥슨 2세에 매각",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBKUG5FcG9rNUxSTTNtMVM5M0JIYVBWMl9MTmJRNEtZV1VQQ003VFBVZ0xCWER6NzQxalN3SmlVU2F2WGJxaXlwd3dKXzRGbU50NzRna0FEcnRFRm5POEg0TS1pN3drbE0wRFRuZDAwNFNGRlNQQ3c?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "afe0b4857f",
+  "name": "센터필드",
+  "type": "deal",
+  "status": "매입",
+  "asset": "복합",
+  "amt": 10000,
+  "buyer": "이마트",
+  "seller": "신세계",
+  "lat": 37.503582,
+  "lng": 127.041647,
+  "addr": "서울 강남구 테헤란로 231",
+  "place": "센터필드",
+  "date": "2026-12-11",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "이마트, 1조500억원 들여 동서울터미널·센터필드 지분 인수…“본사 이전·배당수익 두 마리 토끼 노린다”",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTFBRRUhDeUo4WXh5M21QZENEcVhMTTRvVkdLazZaVDROV05Lb19BMFp4dkJhQXdCd1ZtY2RUSnNZX0pQXzF1ZzF1TXFFbVBvdjg4MXI0eGY4Vk5kdVBFOVYtbmNlYUo3WWQ5WDZz0gFvQVVfeXFMUGFxNE5fcmtVYVd3OHJYYmkwaHZZcjNYVlpuenp5OVhRRzk0OUN4NDhQM3JyeXhwUHFpM2g0U2MwNEJFeFpiVlhpTWl3RmNnQ05yUHZ5V2ZWRGtFSHU4Tkt5c1YxeC1pVkhneDlYUWt3?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "센터필드 매각 대신 계열사 이전…신세계, 1조원대 자산 재배치",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE9ZWnhhREJlbmdSYnREdzI4QVJvNkFOcHFPa0ItcUh0Z1JlbzJOZlRTVVdXSGVLbUxpQWRDZGU5T0haY0t3ejdvdjZQdU02WGJyUFFidkJ5SS15MkI5ZEFmQ0hlSVlNdmVCOWFDVQ?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "이마트, 동서울터미널·센터필드 지분 인수에 1조500억원 투입",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE5hVUtsSTVKaEgxekt2dkJIOWEya3A0UUdxWnViWHFVXzU5RXFJZ3NZTXdqV1BxNHlLR2NaLUcwNkxLWjYyZXVlX3MxQWlQR3RZWFFCRWYxV1NVSl9xQ254X1BTZlY?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "이마트, 동서울터미널·센터필드 지분 1조500억원에 인수",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE5DM2ZWSWtVdl8tX0FlU1FfQXFCR1pTNHZLZEYxeFB3T1IwbXNZcmkyY2JSZXBFS1ozTDEtYTRQSlpLclVTQXFMM0tMdlRwVEptYVpBWlFMNUNvc3kwbnJ3X3h6cHZxWUJaR0txS21kUFhMZklK?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "이마트, 1조 500억 원 규모 동서울터미널 및 센터필드 지분 인수",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1HNVNoR1J6MExOcXhtOW1RYUpNdGJreXhHWUNvZEd3RUpwcm5HaXlvUkc0NHFJVVVQT05XMVBGZ2QzcFd2dWh0TFJKamZNU1ZIVnkxelBtS00zeW5Obm9uRjhXZ0l4cE5sTG1HaQ?oc=5",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
   "id": "02bc3a5d57",
   "name": "울산 미포산단 AI 데이터센터",
   "type": "dev",
@@ -30,6 +127,127 @@
     "title": "7조 투자유치 울산 AI데이터센터, 인허가 대폭 줄인다(종합)",
     "url": "https://news.google.com/articles/CBMijgFBVV95cUxNbmNEcjlqMmpVZnRBS0VfU2VSQzFZbFBhVEhHc3dBcTNPTVo0NHNLZWJUQkdESkZiZ1BwUnlsRUR4RnZlVHFubnE1RkZwcFJHUFVFMG1Sandndkx3NVVOMkpqb0tkM0lhLWdRUmFYVVN4aXBjUEhkWklQQ1JLQ1JxMWUtVjJMdjc2SVpXbFdn?oc=5",
     "date": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "7879d2bd89",
+  "name": "로즈데일빌딩",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 2700,
+  "buyer": "스틱얼터너티브",
+  "seller": "",
+  "lat": 37.487327,
+  "lng": 127.103142,
+  "addr": "서울 강남구 광평로 280",
+  "place": "로즈데일오피스텔",
+  "date": "2026-12-10",
+  "first": "2026-12-08",
+  "precise": true,
+  "links": [
+   {
+    "title": "[KHARN칸] 쿠시먼앤드웨이크필드, 수서 로즈데일빌딩 매각자문 완료",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTE94a1hCWlFkZW4tUWpIR0xGUXFXVWVfNXpSWXhVdGxuMFB2WGJ5OURJRi1tZ3lkMUNFNy1rYjFrMC1jVHhxdGFsWnpXRk1venFnUUp5ZV9R?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "쿠시먼, '구분소유' 수서 로즈데일빌딩 2700억원 매각 자문 완료",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE9vd2JDanNTN3JLdWtxYjdCOUV3UmRucDlZeTZneUtTT1ViUzJnSmpKazEtTEZNQVRtOXlUTzc4MHB6aTVYVGVNU1B4Smlndm5YUktqRUc5bDJxRGlKUkxTcA?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "쿠시먼앤드웨이크필드, 수서동 로즈데일빌딩 매각 자문 완료",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTFAwbmIza1BsUXh1Zks3LUNfeEhqWXdFSGFpZkRXOWNmSTlpaTQ5T0JadUNGcDNHSGlBQm9wVHYwT2tGUkNzVFZ5a1I1MTlfRFZEZmFvdFBRa1RuNnfSAWBBVV95cUxNbWZTMXBNeEI1V1AwNURPU3RXalZCSk9ZU2Fqb1FzWlM0LWVaclZJeThPNmdiemFfYW04aGpLSllEVHUxZmZDTUVRQmZ4SUtsX3RFZnJ5ZkhBaU0tV180bE8?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "스틱얼터너티브, 수서 로즈데일빌딩 2700억원에 인수",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE5md010alZsTFZiaEIwUHFPYndfRHBsZU5kXy1JOTZjUVhIYUdCblBXX2lsMEhwejg4RXJYcDItZTFiWllYN3luckx3ZzU3ZXFXWUl0b3JGMGMwdw?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "쿠시먼, 수서 로즈데일빌딩 2700억원 매각자문 완료",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1SZlVmYWViTjhrNHR1T2FYaE1PVm84eVlNZEV5UlQ4aDJ0a1dsU3hQbm5mek1aU2FnVEFlTW9YTGNycUVSUnFqc1hobjRJSElKaHdVcHVXUUg4dw?oc=5",
+    "date": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "b9218b3b26",
+  "name": "여의도 글래드 호텔",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "호텔",
+  "amt": 2305,
+  "buyer": "계열사",
+  "seller": "DL이앤씨",
+  "lat": 37.527409,
+  "lng": 126.917265,
+  "addr": "서울 영등포구 의사당대로 16",
+  "place": "글래드 여의도",
+  "date": "2026-12-10",
+  "first": "2026-12-07",
+  "precise": true,
+  "links": [
+   {
+    "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
+    "url": "https://news.google.com/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "빚 4590억 줄이고도···DL, 알짜 호텔·화학 자산 매각 '속도'",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBwTFZwb3ZxY1ktUHVDdlJuVmVnbXZ1a2hZdTRtOUlESWRZNm0xWFRPZW5YRWhXTkJHSC1nc2FSbTRVeWhGd2lGemc5OGRjd2hYZ3hFamxma0FSRmxpTzAwekozaFhTNk1lc2V0Rk1YcHluUk5jSEHSAXZBVV95cUxQcExWcG92cWNZLVB1Q3ZSblZlZ212dWtoWXU0bTlJRElkWTZtMVhUT2VuWEVoV05CR0gtZ3NhUm00VXloRndpRnpnOThkY3doWGd4RWpsZmtBUkZsaU8wMHpKM2hYUzZNZXNldEZNWHB5blJOY0hB?oc=5",
+    "date": "2026-12-07"
+   }
+  ]
+ },
+ {
+  "id": "7c0d278078",
+  "name": "스위스그랜드호텔",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.590003,
+  "lng": 126.934744,
+  "addr": "서울 서대문구 연희로 353",
+  "place": "스위스그랜드호텔(구 그랜드힐튼호텔) 전기차충전소",
+  "date": "2026-12-10",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "친일재산 처분대금 환수법 시행…스위스그랜드호텔 1300가구 개발 ‘촉각’",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTFA4Z20ybXlpbXlqc3M4d3pTYU1hNl9WdmFDdTFhb1IzUWw5ejM2b0FCQllMZEo4blIyclhCeHN0T0RuODQzTDNLMjZWTlczZm1mMHlNcWcxaXVIZw?oc=5",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
+  "id": "fc2d03528f",
+  "name": "현대차 리츠",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "코람코자산신탁",
+  "seller": "현대자동차그룹",
+  "lat": 37.514016,
+  "lng": 126.933986,
+  "addr": "서울 동작구 노량진로 53",
+  "place": "현대자동차 남부하이테크센터",
+  "date": "2026-12-10",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "코람코, '현대차 리츠' 연 7% 이상 배당 설계…\"딜클로징 목전\"",
+    "url": "https://news.google.com/articles/CBMiUkFVX3lxTE82Q2NvdUJWZUFxZlY4NG92STY4N08yR0VvRlRMd0tUc0NrYzhvMnBjTUJKT204VUNHOTM1WDh4M05EVGlQWGZzNXU1SWhSQkNrOGc?oc=5",
+    "date": "2026-12-10"
    }
   ]
  },
@@ -68,50 +286,6 @@
   ]
  },
  {
-  "id": "137a8204e3",
-  "name": "수서 로즈데일빌딩",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "오피스",
-  "amt": 2700,
-  "buyer": "스틱얼터너티브",
-  "seller": "",
-  "lat": 37.487327,
-  "lng": 127.103142,
-  "addr": "서울 강남구 광평로 280",
-  "place": "로즈데일오피스텔",
-  "date": "2026-12-09",
-  "first": "2026-12-08",
-  "precise": true,
-  "links": [
-   {
-    "title": "쿠시먼, '구분소유' 수서 로즈데일빌딩 2700억원 매각 자문 완료",
-    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE9vd2JDanNTN3JLdWtxYjdCOUV3UmRucDlZeTZneUtTT1ViUzJnSmpKazEtTEZNQVRtOXlUTzc4MHB6aTVYVGVNU1B4Smlndm5YUktqRUc5bDJxRGlKUkxTcA?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "쿠시먼앤드웨이크필드, 수서동 로즈데일빌딩 매각 자문 완료",
-    "url": "https://news.google.com/articles/CBMiW0FVX3lxTFAwbmIza1BsUXh1Zks3LUNfeEhqWXdFSGFpZkRXOWNmSTlpaTQ5T0JadUNGcDNHSGlBQm9wVHYwT2tGUkNzVFZ5a1I1MTlfRFZEZmFvdFBRa1RuNnfSAWBBVV95cUxNbWZTMXBNeEI1V1AwNURPU3RXalZCSk9ZU2Fqb1FzWlM0LWVaclZJeThPNmdiemFfYW04aGpLSllEVHUxZmZDTUVRQmZ4SUtsX3RFZnJ5ZkhBaU0tV180bE8?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "스틱얼터너티브, 수서 로즈데일빌딩 2700억원에 인수",
-    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE5md010alZsTFZiaEIwUHFPYndfRHBsZU5kXy1JOTZjUVhIYUdCblBXX2lsMEhwejg4RXJYcDItZTFiWllYN3luckx3ZzU3ZXFXWUl0b3JGMGMwdw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "쿠시먼, 수서 로즈데일빌딩 2700억원 매각자문 완료",
-    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1SZlVmYWViTjhrNHR1T2FYaE1PVm84eVlNZEV5UlQ4aDJ0a1dsU3hQbm5mek1aU2FnVEFlTW9YTGNycUVSUnFqc1hobjRJSElKaHdVcHVXUUg4dw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "쿠시먼앤드웨이크필드, 수서 로즈데일빌딩 2700억원 매각 자문 완료",
-    "url": "https://news.google.com/articles/CBMiWEFVX3lxTE42N2h1YUV5SVVMeW9UdXZla2tkRGdmbk83eE5ObE84VEQ4M2JFQlZ2ZjVvbEVqSk9HV2VPb1JpRFBlQlBsS0M5UGVRX216MFk0MkxrUnpjOXE?oc=5",
-    "date": "2026-12-09"
-   }
-  ]
- },
- {
   "id": "644ad5914a",
   "name": "메종글래드 제주호텔",
   "type": "deal",
@@ -144,9 +318,9 @@
     "date": "2026-12-09"
    },
    {
-    "title": "빚 4590억 줄이고도···DL, 알짜 호텔·화학 자산 매각 '속도'",
-    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBwTFZwb3ZxY1ktUHVDdlJuVmVnbXZ1a2hZdTRtOUlESWRZNm0xWFRPZW5YRWhXTkJHSC1nc2FSbTRVeWhGd2lGemc5OGRjd2hYZ3hFamxma0FSRmxpTzAwekozaFhTNk1lc2V0Rk1YcHluUk5jSEHSAXZBVV95cUxQcExWcG92cWNZLVB1Q3ZSblZlZ212dWtoWXU0bTlJRElkWTZtMVhUT2VuWEVoV05CR0gtZ3NhUm00VXloRndpRnpnOThkY3doWGd4RWpsZmtBUkZsaU8wMHpKM2hYUzZNZXNldEZNWHB5blJOY0hB?oc=5",
-    "date": "2026-12-07"
+    "title": "파라다이스, 메종글래드 제주 인수...제주서 카지노 이어 호텔도 운영",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTFA1R005S0dQdnkyN1k2TExyYloxN3Fid0FZa29ZT2ZibVZ1X3lNNWlNLVhoeTF2dGFtYTFWaTdxeW90cGwzRkk2OGhZUnVkbk5yTUpISVpJX1oyVlM4aXVzLVJhbEdMZmgxQ180WQ?oc=5",
+    "date": "2026-12-09"
    },
    {
     "title": "파라다이스, 메종글래드 인수에 500억 출자…펀드 활용",
@@ -175,6 +349,11 @@
    {
     "title": "라미드그룹, 웅진그룹 렉스필드CC 인수 우선협상대상자 선정",
     "url": "https://news.google.com/articles/CBMib0FVX3lxTFBCMC14QUpPcnJWTlFtY0hXVm5WT3J0ZXNVb2tfLVVJZUlfa1F2eW9DVU1BRVZOY2hGSERra3g1emdYTldackdtalJlX05ZX29pNVBpZ2UySTFFVTZmUy1jN3pPdzRzNlQ4RVZwZnpWSQ?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "한국거래소, 웅진에 렉스필드CC 매각 추진 보도 조회공시 요구",
+    "url": "https://news.google.com/articles/CBMic0FVX3lxTE1uN0Jpck9IU3ZIRC1VSkxsMmU5Ui1DZDMza2NyUkNFYVgxMUtzODgwdU4wUExkWjc4WDlnZHR1TnVheGt1UEZza2xLUkc3b3ZFSC1MeHNrY0lUcXVUY3Y5MHlHMHF5dGVQM19pQUJGalItdjQ?oc=5",
     "date": "2026-12-09"
    },
    {
