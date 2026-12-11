@@ -1,5 +1,29 @@
 [
  {
+  "id": "ad5b353595",
+  "name": "제주 헬스케어타운",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 33.285497,
+  "lng": 126.555958,
+  "addr": "제주특별자치도 서귀포시 솔오름로20번길 12",
+  "place": "제주헬스케어타운리조트",
+  "date": "2026-12-12",
+  "first": "2026-12-12",
+  "precise": true,
+  "links": [
+   {
+    "title": "JDC·녹지 투자협약…제주 헬스케어타운 '2027년 재착공' 시동",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE95c0JreWVIM2h2VnA3WkY2TDhxZ05uMWNIcWNsQmVlYkY1ME9velg2VEdrTm9wVUlFS280MjVNLWRlcmRRQnl2akNZNzFGbDBPM0NkMTNTa0tvRzhPMmk1VVBGR25jRWgxdDlB?oc=5",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "7787337b33",
   "name": "푸르미르 호텔",
   "type": "dev",
@@ -19,6 +43,16 @@
    {
     "title": "경기도 화성시 '푸르미르 호텔 요양원 변경 인허가' 승인",
     "url": "https://news.google.com/articles/CBMibkFVX3lxTE9MR2w5QW40UUNmSFRqN3hUa2lmemhYMkpBLVFGNmI4cXBBeG5zTUN3a1AwYkRCeFhVWl9Nc1J6UnI3YmpOdkRzckwwc2lmVFo0UW8xcTNHX2ZIWVNfMjRmam9ZVVRIOGRBUDhqc0Zn0gFyQVVfeXFMUEk2aEZtY1R2eVRUdmxGUFpDaGJDLXR6S3pyRVJReFJMOXdwS0lvbG5yeVR5MHU5T2JFVHdVY3FFbC1pdjZsSHJJUzVyVGUzZk9vblVDczRDS05wUkpTNUZNSnQwYW5Sc2s5M1pIU0JKMlpR?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "화성 푸르미르호텔, 요양원 용도변경 건축허가 승인…인수 작업 본격화 전망",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE5YSldHSkI2NENGTkNncVU3NFVJcmVJbThGUkRKVmdiZXV1ajlsVkRvT2xubnhGNnhNeU0zZWhYOUo0cUl4OWFoSkNIV3U3RU5NVWRwUW5ERmwxYl82MnJPWUpKb28tSzh4U2NWZmhn?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "경기도 화성시 '푸르미르호텔 요양원 변경 인허가'승인…단국상의원 “요양원은 신축, 호텔은 유지 전략으로 변경”",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE5zWmlKdzN2RTJ5ci1nWVJWTHFtT21EYW1sald3NDRaeFBsQ2R2YThzRUk4OTZDYm43b0k5N05UaTFQbDVCMDlwVmRacmgzLTNJRWFFMkdzcEk1MmxrNU1ERU1XVk5ncnJnMlNv?oc=5",
     "date": "2026-12-11"
    },
    {
@@ -53,18 +87,18 @@
   ]
  },
  {
-  "id": "afe0b4857f",
-  "name": "센터필드",
+  "id": "e2c5735d0f",
+  "name": "동서울터미널",
   "type": "deal",
   "status": "매입",
   "asset": "복합",
-  "amt": 10000,
+  "amt": 7500,
   "buyer": "이마트",
-  "seller": "신세계",
-  "lat": 37.503582,
-  "lng": 127.041647,
-  "addr": "서울 강남구 테헤란로 231",
-  "place": "센터필드",
+  "seller": "신세계프라퍼티",
+  "lat": 37.534608,
+  "lng": 127.094188,
+  "addr": "서울 광진구 강변역로 50",
+  "place": "동서울종합터미널",
   "date": "2026-12-11",
   "first": "2026-12-10",
   "precise": true,
@@ -72,6 +106,16 @@
    {
     "title": "이마트, 1조500억원 들여 동서울터미널·센터필드 지분 인수…“본사 이전·배당수익 두 마리 토끼 노린다”",
     "url": "https://news.google.com/articles/CBMia0FVX3lxTFBRRUhDeUo4WXh5M21QZENEcVhMTTRvVkdLazZaVDROV05Lb19BMFp4dkJhQXdCd1ZtY2RUSnNZX0pQXzF1ZzF1TXFFbVBvdjg4MXI0eGY4Vk5kdVBFOVYtbmNlYUo3WWQ5WDZz0gFvQVVfeXFMUGFxNE5fcmtVYVd3OHJYYmkwaHZZcjNYVlpuenp5OVhRRzk0OUN4NDhQM3JyeXhwUHFpM2g0U2MwNEJFeFpiVlhpTWl3RmNnQ05yUHZ5V2ZWRGtFSHU4Tkt5c1YxeC1pVkhneDlYUWt3?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "이마트, 1조 영구채로 자회사 자산 매입… 한신평 \"재무개선 제한적\"",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9ocVB4TGpsbmFTYVhobjVrLW1FaVBpQlMtb0NDcUk3a1pZRlIwaWxPRTNqMkgyWGluRUZwR2tCeE9GRWNFYlhmLWJnNFNhbTNUWkpCaGc5MmxMRnJQdHFDZzJfUTJ4RktXcFQw?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "이마트, 본사 이전 동서울터미널 개발지 지분 7500억원에 샀다",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE0yNUdYcXZyaWdVT0dGbmdtMHE5ZVZ2TUROelpETTZJWTBCZW92a1RicXhIQktYSkxMSkh4cGYwenNVVWNTSVZUd0lJNFVQaGcyRzhOOFJLZUIyUlgtUWJ3djc1cC1tbXhFMnfSAW9BVV95cUxOd1c2ZWx2ZE1qT1oyLWpmOHdoeUNMMnNEMVdnaVBJOFhkaGFDOEs4UXJIQU16MHM3SXpNU3B0VnNPWGhRRlZKUTRoTTdMNkdXYnpWQmJlY3FKZkQ2QndKMlgyZ216Q1N0WnBQaTNVb0k?oc=5",
     "date": "2026-12-11"
    },
    {
@@ -83,16 +127,102 @@
     "title": "이마트, 동서울터미널·센터필드 지분 인수에 1조500억원 투입",
     "url": "https://news.google.com/articles/CBMiZEFVX3lxTE5hVUtsSTVKaEgxekt2dkJIOWEya3A0UUdxWnViWHFVXzU5RXFJZ3NZTXdqV1BxNHlLR2NaLUcwNkxLWjYyZXVlX3MxQWlQR3RZWFFCRWYxV1NVSl9xQ254X1BTZlY?oc=5",
     "date": "2026-12-10"
-   },
+   }
+  ]
+ },
+ {
+  "id": "4fe5860ce7",
+  "name": "마이티빌딩",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 700,
+  "buyer": "",
+  "seller": "TPG안젤로고든-마스턴",
+  "lat": 37.498257,
+  "lng": 127.060113,
+  "addr": "서울 강남구 도곡로 454",
+  "place": "알파마이티 대치빌딩",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
    {
-    "title": "이마트, 동서울터미널·센터필드 지분 1조500억원에 인수",
-    "url": "https://news.google.com/articles/CBMidEFVX3lxTE5DM2ZWSWtVdl8tX0FlU1FfQXFCR1pTNHZLZEYxeFB3T1IwbXNZcmkyY2JSZXBFS1ozTDEtYTRQSlpLclVTQXFMM0tMdlRwVEptYVpBWlFMNUNvc3kwbnJ3X3h6cHZxWUJaR0txS21kUFhMZklK?oc=5",
-    "date": "2026-12-10"
-   },
+    "title": "TPG안젤로고든-마스턴, 10일 명동 ‘마이티빌딩’ 700억에 매각 완료 .. 펀드레이징에 긍정적 영향 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE1vdEx0OUQ5dG9zUHFpMmhhcEpWS1hCYkMtOHpOZUN0OVFGdGJzVGg4ZzhUbk5ZQy1rZUZ6TWFGTTVmREE0OC1kVHlKRHlwRVJFcDYwdTE4cWVxNHM?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "8d62a5b1c5",
+  "name": "여수 경도",
+  "type": "dev",
+  "status": "준공",
+  "asset": "복합",
+  "amt": 148,
+  "buyer": "",
+  "seller": "",
+  "lat": 34.721782,
+  "lng": 127.721902,
+  "addr": "전남광주통합특별시 여수시 대경도길 2-2",
+  "place": "경도회관",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
    {
-    "title": "이마트, 1조 500억 원 규모 동서울터미널 및 센터필드 지분 인수",
-    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1HNVNoR1J6MExOcXhtOW1RYUpNdGJreXhHWUNvZEd3RUpwcm5HaXlvUkc0NHFJVVVQT05XMVBGZ2QzcFd2dWh0TFJKamZNU1ZIVnkxelBtS00zeW5Obm9uRjhXZ0l4cE5sTG1HaQ?oc=5",
-    "date": "2026-12-10"
+    "title": "광양경자청, 여수 경도 연륙교 국비 148억 원 확보…‘2028년 준공’ 속도 낸다",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE1Bd2JET0FlOXFZQzM3RWV3empkcm04Z3pZS2NUSEM0M1ZONHhRc1M5QWdLcTBFR1d3X2R3SVpMVjB5ZzlfOXNuaUQ1RlpXeVR2WExYXzByM0t3ZDdnUUxQQmtBMlQ?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "08ed1a1154",
+  "name": "서울 사옥",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 113,
+  "buyer": "",
+  "seller": "케이엠제약",
+  "lat": 37.567421,
+  "lng": 126.977873,
+  "addr": "서울 중구 세종대로 124",
+  "place": "서울신문 광화문사옥",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "케이엠제약,서울 사옥 113억 매각…R&D·글로벌 영업 확대 속도",
+    "url": "https://news.google.com/articles/CBMiwwFBVV95cUxPOXFfY0tWNFNHaHJtU05mRDlzSHUzMVRWMDQyZFBlcXNuN2pTMVdlQVZCVzVfeC0tQWRrWHptQzlPSWRTQm93WUJKMWRRQkxIa2MzdXVGaU5Wd3FzMWl6ZktYaTAtR0ZhMlprN1RGc2M2SUVmLVk4M2lqdkNhNnZ2LWZ6QUVEN1NOd3ZfdXVvS3BWT25rTXpVS2t1TWkwNmYzbGlXS09EQ1dxa3B0Y0FISFZ3dE5nYmxPb05OMDZnUXY3dGc?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "2cdb5ab110",
+  "name": "수택A구역",
+  "type": "dev",
+  "status": "인허가",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.598307,
+  "lng": 127.144247,
+  "addr": "경기 구리시 수택천로 7",
+  "place": "수택A구역재개발정비산업사무소",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "구리시 수택A구역, 최고 49층·3923세대·실 복합개발 추진… 민간 도심복합개발 첫 입안제안 수용",
+    "url": "https://news.google.com/articles/CBMiekFVX3lxTFBCUzhrRk5tYUJ1bVdETVlRRWFLYXU4ZUVKOU5IQlhoYW9MYnZZVmUtZXhSOHBqemRzTjE4TjduM09DOHNvMmQ2WWN5ejlqdmxuY0VvaVNkZjdFUUNTMmlLUkVQYzExQlFPejdkS2gzV3lRM2p1U2lxMUh3?oc=5",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -247,6 +377,30 @@
    {
     "title": "코람코, '현대차 리츠' 연 7% 이상 배당 설계…\"딜클로징 목전\"",
     "url": "https://news.google.com/articles/CBMiUkFVX3lxTE82Q2NvdUJWZUFxZlY4NG92STY4N08yR0VvRlRMd0tUc0NrYzhvMnBjTUJKT204VUNHOTM1WDh4M05EVGlQWGZzNXU1SWhSQkNrOGc?oc=5",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
+  "id": "1c6feddce2",
+  "name": "이노88타워",
+  "type": "deal",
+  "status": "입찰",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.576808,
+  "lng": 126.988924,
+  "addr": "서울 종로구 율곡로 88",
+  "place": "이노88타워 주차장",
+  "date": "2026-12-10",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "안국역 이노88타워 매각 흥행…호텔 운영사 등 6곳 참전",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE9qZFU1NzVkMldkYnd5QUE5TE9OQXRyaDBDc2dHRmoxSXNWUkJoUU4xUDM3THAxT1VDUUdJLV9vY3gyYzZaX3RWRHpfOHp0Sml3c1cyX0I2cnN0dw?oc=5",
     "date": "2026-12-10"
    }
   ]
